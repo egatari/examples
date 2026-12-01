@@ -641,13 +641,13 @@
    }
   },
   "s-2rcbx2:1": {
-   "file": "seg_2969243c8f78.m4a",
-   "dur": 5.384,
+   "file": "seg_319a4b04396a.m4a",
+   "dur": 5.688,
    "cues": [],
-   "digest": "2969243c8f78",
+   "digest": "319a4b04396a",
    "engine": "irodori",
    "kind": "tts",
-   "inputHash": "80dd313a152391faa179f9e0ba1ba2b9e42cc5c6143679897d72d828621541bf",
+   "inputHash": "918ac409c5604366591f259fb4b84ca3b58c59bacc243c7c468bed1b1a91ecd0",
    "recipe": {
     "engine": "irodori",
     "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
