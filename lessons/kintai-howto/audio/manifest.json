@@ -1,0 +1,1164 @@
+{
+ "segments": {
+  "s-itykm7:0": {
+   "file": "seg_2beddd44129a.m4a",
+   "dur": 7.715,
+   "cues": [],
+   "digest": "2beddd44129a",
+   "engine": "irodori",
+   "kind": "tts",
+   "inputHash": "27097ebb5cf1dfbc51b0416ff0f7816df67188299ca19ed5e699f17929067bae",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   }
+  },
+  "s-ezh22e:0": {
+   "file": "seg_eaf171aba7e9.m4a",
+   "dur": 2.403,
+   "cues": [],
+   "digest": "eaf171aba7e9",
+   "engine": "irodori",
+   "kind": "tts",
+   "inputHash": "312874b44a3dad3e1732241795efd9ad40d036f54cd4b8e746b96fdc9b0c2858",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   }
+  },
+  "s-ezh22e:1": {
+   "file": "seg_46b4697b859d.m4a",
+   "dur": 4.679,
+   "cues": [],
+   "digest": "46b4697b859d",
+   "engine": "irodori",
+   "kind": "tts",
+   "inputHash": "50a064254e993f6516756e5a045962f406de4193335262f1e9143005a77cea9e",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   }
+  },
+  "s-ezh22e:2": {
+   "file": "seg_a57155863e03.m4a",
+   "dur": 4.951,
+   "cues": [],
+   "digest": "a57155863e03",
+   "engine": "irodori",
+   "kind": "tts",
+   "inputHash": "884846ad3219d34237ebc9319cd37f072bb550f91752d3873c84c7e2494dd50f",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   }
+  },
+  "s-ezh22e:3": {
+   "file": "seg_c316009faee5.m4a",
+   "dur": 5.106,
+   "cues": [],
+   "digest": "c316009faee5",
+   "engine": "irodori",
+   "kind": "tts",
+   "inputHash": "a7199b65815050297eb58e1d28dcfff37f275b4b9e1f0ac6b3070ec9362e7300",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   }
+  },
+  "s-ezh22e:4": {
+   "file": "seg_6e46564bcc19.m4a",
+   "dur": 5.642,
+   "cues": [],
+   "digest": "6e46564bcc19",
+   "engine": "irodori",
+   "kind": "tts",
+   "inputHash": "b69eb61f613aae37e10a326a468498d434c0d3d46d0a02281ddb6d535a4fb493",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   }
+  },
+  "s-ezh22e:concl": {
+   "file": "seg_b8b921e4ad08.m4a",
+   "dur": 3.196,
+   "cues": [],
+   "digest": "b8b921e4ad08",
+   "engine": "irodori",
+   "kind": "tts",
+   "inputHash": "8d35e9bd515f8a64d0365e04116829e9a42a56e7a417b761d8226e375ca43e3f",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   }
+  },
+  "s-4papbw:0": {
+   "file": "seg_16098114adbc.m4a",
+   "dur": 2.161,
+   "cues": [],
+   "digest": "16098114adbc",
+   "engine": "irodori",
+   "kind": "tts",
+   "inputHash": "a0cd30fc388907d551498c1f387c0872933ece1ec9afc6676f0436a4cc064375",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   }
+  },
+  "s-4papbw:1": {
+   "file": "seg_dc365ec8b8da.m4a",
+   "dur": 2.802,
+   "cues": [],
+   "digest": "dc365ec8b8da",
+   "engine": "irodori",
+   "kind": "tts",
+   "inputHash": "f3b688d300e8920ee38c6020b87e0354f699df40be35e85468ee7e7090c7bcc4",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   }
+  },
+  "s-4papbw:2": {
+   "file": "seg_abcd2f49b0b3.m4a",
+   "dur": 3.671,
+   "cues": [],
+   "digest": "abcd2f49b0b3",
+   "engine": "irodori",
+   "kind": "tts",
+   "inputHash": "16d10deb4761fe807d810950975e418405cf0b2357cae42b2fa69e5ac6003c8a",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   }
+  },
+  "s-4papbw:3": {
+   "file": "seg_58b7535fbae7.m4a",
+   "dur": 2.294,
+   "cues": [],
+   "digest": "58b7535fbae7",
+   "engine": "irodori",
+   "kind": "tts",
+   "inputHash": "3aadd4fea85b3144832ba1cf05cda9b23269922c70b4b7f047ddaad906e6e497",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   }
+  },
+  "s-4papbw:4": {
+   "file": "seg_dc9bc9d6de52.m4a",
+   "dur": 2.776,
+   "cues": [],
+   "digest": "dc9bc9d6de52",
+   "engine": "irodori",
+   "kind": "tts",
+   "inputHash": "26588ccf48bca408f8319b2a116d4121f0fd2bac957c4e133660eaeb2f066a83",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   }
+  },
+  "s-4papbw:concl": {
+   "file": "seg_646646c44183.m4a",
+   "dur": 4.121,
+   "cues": [],
+   "digest": "646646c44183",
+   "engine": "irodori",
+   "kind": "tts",
+   "inputHash": "c3764c966631f74bcff46d25ea6b0ac1e281888997e3915e8bc28a24bd657dcd",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   }
+  },
+  "s-gyjtok:0": {
+   "file": "seg_6b0f0f2c22e7.m4a",
+   "dur": 2.82,
+   "cues": [],
+   "digest": "6b0f0f2c22e7",
+   "engine": "irodori",
+   "kind": "tts",
+   "inputHash": "b566a5172350a8d555d81363559bc73c4f51d041126e6107a47509b4b87481e2",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   }
+  },
+  "s-gyjtok:1": {
+   "file": "seg_cb4b9166036e.m4a",
+   "dur": 2.615,
+   "cues": [],
+   "digest": "cb4b9166036e",
+   "engine": "irodori",
+   "kind": "tts",
+   "inputHash": "66dc829d0f2d1bedd3e6bc2f5457c8996eafca7e72af4dd0e78c2df6e969dc4a",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   }
+  },
+  "s-gyjtok:2": {
+   "file": "seg_9b229de60d59.m4a",
+   "dur": 2.642,
+   "cues": [],
+   "digest": "9b229de60d59",
+   "engine": "irodori",
+   "kind": "tts",
+   "inputHash": "e69b693c00668a81313481f01e62bee4863819449486170cca52be4c6ab8170b",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   }
+  },
+  "s-gyjtok:3": {
+   "file": "seg_bf53e9db2ce3.m4a",
+   "dur": 2.735,
+   "cues": [],
+   "digest": "bf53e9db2ce3",
+   "engine": "irodori",
+   "kind": "tts",
+   "inputHash": "8333684d51636d49c52b4ecf66c8473dae4020ff1596bc70178ac9c95f9676bb",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   }
+  },
+  "s-gyjtok:4": {
+   "file": "seg_8d7e5d39a6f6.m4a",
+   "dur": 6.471,
+   "cues": [],
+   "digest": "8d7e5d39a6f6",
+   "engine": "irodori",
+   "kind": "tts",
+   "inputHash": "536f9680046d5e4fa13eff70fc572821d1323ec0f9974c302c966ad29e2dad73",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   }
+  },
+  "s-gyjtok:concl": {
+   "file": "seg_afc3196150ba.m4a",
+   "dur": 3.721,
+   "cues": [],
+   "digest": "afc3196150ba",
+   "engine": "irodori",
+   "kind": "tts",
+   "inputHash": "19c2f3575a289fd05b4d9cc408235f2b0143f32d35880f6ac920f73610428d2e",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   }
+  },
+  "s-chmmil:0": {
+   "file": "seg_b09325204985.m4a",
+   "dur": 3.382,
+   "cues": [],
+   "digest": "b09325204985",
+   "engine": "irodori",
+   "kind": "tts",
+   "inputHash": "52759dbc72faae5dcc8878cc18d0f167e6f8512b01ad24126dcc1810c9dc95ae",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   }
+  },
+  "s-chmmil:1": {
+   "file": "seg_e2ae11e43435.m4a",
+   "dur": 2.002,
+   "cues": [],
+   "digest": "e2ae11e43435",
+   "engine": "irodori",
+   "kind": "tts",
+   "inputHash": "a187865c85f3d17ddc639955c87c0108dd4511429eabafd94834e76db12a17a1",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   }
+  },
+  "s-chmmil:2": {
+   "file": "seg_5577d7cb0bce.m4a",
+   "dur": 8.1,
+   "cues": [],
+   "digest": "5577d7cb0bce",
+   "engine": "irodori",
+   "kind": "tts",
+   "inputHash": "5710ea2ab51b0949719638c18621ee92acb7b78a467694469a6dfac88115e44d",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   }
+  },
+  "s-chmmil:3": {
+   "file": "seg_b4b5a969ff09.m4a",
+   "dur": 1.505,
+   "cues": [],
+   "digest": "b4b5a969ff09",
+   "engine": "irodori",
+   "kind": "tts",
+   "inputHash": "1c2428bef8c48631eed7e7c4f131e501f715afe61345f4539d18cfae011d3c52",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   }
+  },
+  "s-chmmil:4": {
+   "file": "seg_bd2e15c9da1b.m4a",
+   "dur": 2.594,
+   "cues": [],
+   "digest": "bd2e15c9da1b",
+   "engine": "irodori",
+   "kind": "tts",
+   "inputHash": "c498e82d4b25fba8c7bc4fcb93b46b4e63da1e5ddb2eba7827d48e5162acc5f7",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   }
+  },
+  "s-chmmil:concl": {
+   "file": "seg_8a20e184ef44.m4a",
+   "dur": 2.733,
+   "cues": [],
+   "digest": "8a20e184ef44",
+   "engine": "irodori",
+   "kind": "tts",
+   "inputHash": "a66c2d051b86ae158f4c66e49a45efd5c5b28ec87e9e9a8b0f867091b2381a11",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   }
+  },
+  "s-zgxl7e:0": {
+   "file": "seg_ec4127f5ac83.m4a",
+   "dur": 2.449,
+   "cues": [],
+   "digest": "ec4127f5ac83",
+   "engine": "irodori",
+   "kind": "tts",
+   "inputHash": "54eebdaed730f027b29aba4dc37bf1083bdcdf94f94b08bec64cc2cb316a7862",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   }
+  },
+  "s-zgxl7e:1": {
+   "file": "seg_0776de61f0ae.m4a",
+   "dur": 3.536,
+   "cues": [],
+   "digest": "0776de61f0ae",
+   "engine": "irodori",
+   "kind": "tts",
+   "inputHash": "fb8ba193d89aaa2069cc44a39ae8813edb29c57bcd33cb9929a0af8496b01201",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   }
+  },
+  "s-zgxl7e:2": {
+   "file": "seg_6d5c1646ee0c.m4a",
+   "dur": 1.266,
+   "cues": [],
+   "digest": "6d5c1646ee0c",
+   "engine": "irodori",
+   "kind": "tts",
+   "inputHash": "e12c6a3bd01ce9ea88bd5104044665bfa453849fbb7143ecd04026b4e631b005",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   }
+  },
+  "s-zgxl7e:3": {
+   "file": "seg_0ac20a1a4f65.m4a",
+   "dur": 3.774,
+   "cues": [],
+   "digest": "0ac20a1a4f65",
+   "engine": "irodori",
+   "kind": "tts",
+   "inputHash": "af7b6f481b71ea78246572ccf88895b0e868893c43cb3474686bf4bbad6f7508",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   }
+  },
+  "s-zgxl7e:4": {
+   "file": "seg_9b327f9f4523.m4a",
+   "dur": 1.804,
+   "cues": [],
+   "digest": "9b327f9f4523",
+   "engine": "irodori",
+   "kind": "tts",
+   "inputHash": "74a1f720885c40508a1a889e8572e09474161588d0c4315ee3ce3cb1c7dbd466",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   }
+  },
+  "s-zgxl7e:concl": {
+   "file": "seg_c09341449787.m4a",
+   "dur": 2.748,
+   "cues": [],
+   "digest": "c09341449787",
+   "engine": "irodori",
+   "kind": "tts",
+   "inputHash": "88ea3594e86735e7b50d3d29749716f0bf8e8e681dec3e0404a990f4bd9d3203",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   }
+  },
+  "s-2rcbx2:0": {
+   "file": "seg_d61d2e25ae95.m4a",
+   "dur": 3.365,
+   "cues": [],
+   "digest": "d61d2e25ae95",
+   "engine": "irodori",
+   "kind": "tts",
+   "inputHash": "7457fd41b109d9a738df74fb2159cef3d9f4488475c6e0d25ff10c68efea0e00",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   }
+  },
+  "s-2rcbx2:1": {
+   "file": "seg_319a4b04396a.m4a",
+   "dur": 5.688,
+   "cues": [],
+   "digest": "319a4b04396a",
+   "engine": "irodori",
+   "kind": "tts",
+   "inputHash": "918ac409c5604366591f259fb4b84ca3b58c59bacc243c7c468bed1b1a91ecd0",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   }
+  },
+  "s-2rcbx2:2": {
+   "file": "seg_af604d3dbf28.m4a",
+   "dur": 3.45,
+   "cues": [],
+   "digest": "af604d3dbf28",
+   "engine": "irodori",
+   "kind": "tts",
+   "inputHash": "fc396f711d81fd7f61f04414d690330fb9a1021766d1d86bf46329bf77be5b4c",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   }
+  },
+  "s-2rcbx2:3": {
+   "file": "seg_ea38dc110952.m4a",
+   "dur": 4.624,
+   "cues": [],
+   "digest": "ea38dc110952",
+   "engine": "irodori",
+   "kind": "tts",
+   "inputHash": "46b453d06a26bb980843b5fee34d14847881eb1546abf5fb640eca31593eda39",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   }
+  },
+  "s-2rcbx2:concl": {
+   "file": "seg_dcc7081ead73.m4a",
+   "dur": 2.681,
+   "cues": [],
+   "digest": "dcc7081ead73",
+   "engine": "irodori",
+   "kind": "tts",
+   "inputHash": "642b1bdf15e8d682632da17af48044738db9ad296236d5444132f2b08b4eb492",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   }
+  },
+  "s-lyfncz:0": {
+   "file": "seg_27c847831073.m4a",
+   "dur": 4.436,
+   "cues": [],
+   "digest": "27c847831073",
+   "engine": "irodori",
+   "kind": "tts",
+   "inputHash": "05e15125fb16d7a2042e79868f86ca6626d4a3bf74eb6b10c60f28efc7277837",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   }
+  },
+  "s-lyfncz:1": {
+   "file": "seg_267a9c2c5cef.m4a",
+   "dur": 2.833,
+   "cues": [],
+   "digest": "267a9c2c5cef",
+   "engine": "irodori",
+   "kind": "tts",
+   "inputHash": "9c74e2b2b052f96e8e81a678ca340d3f7d946c024f0c10dfcad52c3c328da314",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   }
+  },
+  "s-lyfncz:2": {
+   "file": "seg_8d04bcee35aa.m4a",
+   "dur": 4.938,
+   "cues": [],
+   "digest": "8d04bcee35aa",
+   "engine": "irodori",
+   "kind": "tts",
+   "inputHash": "6d33255e07a8b98fb3de03550406634f28dc2f143bd72a90e5663072136e9720",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   }
+  },
+  "s-lyfncz:3": {
+   "file": "seg_566a047972b8.m4a",
+   "dur": 3.054,
+   "cues": [],
+   "digest": "566a047972b8",
+   "engine": "irodori",
+   "kind": "tts",
+   "inputHash": "790e12919e70a8f8c3b1acb3484a3ffc8c41e01a813e1b28e4cd8e415e0b3b7d",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   }
+  },
+  "s-lyfncz:concl": {
+   "file": "seg_9b58d2237e66.m4a",
+   "dur": 3.518,
+   "cues": [],
+   "digest": "9b58d2237e66",
+   "engine": "irodori",
+   "kind": "tts",
+   "inputHash": "5d637a0938e46c744b724c6221d29273ae09218a4a1e3874b1a5f23167f3afcf",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   }
+  },
+  "s-45i4fl:0": {
+   "file": "seg_b4e8cd764bba.m4a",
+   "dur": 2.849,
+   "cues": [],
+   "digest": "b4e8cd764bba",
+   "engine": "irodori",
+   "kind": "tts",
+   "inputHash": "26ed7c02b14e0adc1dccdd8c8e06edf97d73ff9225ccc89c45e25bd7df28f2ca",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   }
+  },
+  "s-45i4fl:1": {
+   "file": "seg_7e4d10809c97.m4a",
+   "dur": 6.104,
+   "cues": [],
+   "digest": "7e4d10809c97",
+   "engine": "irodori",
+   "kind": "tts",
+   "inputHash": "7066a8c6b67acd81cdb3a46e8d9df84f53e777dac5419d92b3134b65b7a8c1f9",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   }
+  },
+  "s-45i4fl:2": {
+   "file": "seg_18b868207bee.m4a",
+   "dur": 5.369,
+   "cues": [],
+   "digest": "18b868207bee",
+   "engine": "irodori",
+   "kind": "tts",
+   "inputHash": "77ddd38b0e39fb7ac1e834a39ee3e23da9362331c7c8fa1889c8cf51815de9fc",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   }
+  },
+  "s-45i4fl:concl": {
+   "file": "seg_cc03d309bacc.m4a",
+   "dur": 2.681,
+   "cues": [],
+   "digest": "cc03d309bacc",
+   "engine": "irodori",
+   "kind": "tts",
+   "inputHash": "5422da9e34371539637667b0b0ac37be916063617c03a63d82b84fdeb0259fce",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   }
+  },
+  "s-eqxmzd:0": {
+   "file": "seg_b88cc9cad5dc.m4a",
+   "dur": 2.188,
+   "cues": [],
+   "digest": "b88cc9cad5dc",
+   "engine": "irodori",
+   "kind": "tts",
+   "inputHash": "946cc0f5b496a1074a052b274d70105c40a19c929d2e5deb13e0fd0bf81080ca",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   }
+  },
+  "s-eqxmzd:1": {
+   "file": "seg_7607a446d3b9.m4a",
+   "dur": 4.287,
+   "cues": [],
+   "digest": "7607a446d3b9",
+   "engine": "irodori",
+   "kind": "tts",
+   "inputHash": "d7d38e699fe70bf4e24eb55c741d599cd77831c314c6ea16aeec886f0c7efbf9",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   }
+  },
+  "s-eqxmzd:2": {
+   "file": "seg_6a47e72267a0.m4a",
+   "dur": 4.145,
+   "cues": [],
+   "digest": "6a47e72267a0",
+   "engine": "irodori",
+   "kind": "tts",
+   "inputHash": "ce40428c421e766fba69433300bd2f5f81d01c4b342c6d4bdca71c330f72af38",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   }
+  },
+  "s-eqxmzd:3": {
+   "file": "seg_aad9bf732b57.m4a",
+   "dur": 3.186,
+   "cues": [],
+   "digest": "aad9bf732b57",
+   "engine": "irodori",
+   "kind": "tts",
+   "inputHash": "2f7625a61421903e184c40c438accdba59ddaeba2acb43b4150a65f15760b7ad",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   }
+  },
+  "s-eqxmzd:4": {
+   "file": "seg_a193abf636a1.m4a",
+   "dur": 2.798,
+   "cues": [],
+   "digest": "a193abf636a1",
+   "engine": "irodori",
+   "kind": "tts",
+   "inputHash": "9d08d22dd23dfdc6b4b85ed05f4cda7926617ee64af9aeda99314de922740e11",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   }
+  },
+  "s-eqxmzd:5": {
+   "file": "seg_67967cbfae95.m4a",
+   "dur": 2.385,
+   "cues": [],
+   "digest": "67967cbfae95",
+   "engine": "irodori",
+   "kind": "tts",
+   "inputHash": "7297ef4655dd80ea858c6fbd4d9d85580411a77b74d8e14fe2c02638bcf740ba",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   }
+  },
+  "s-eqxmzd:concl": {
+   "file": "seg_61c28bf97c27.m4a",
+   "dur": 4.916,
+   "cues": [],
+   "digest": "61c28bf97c27",
+   "engine": "irodori",
+   "kind": "tts",
+   "inputHash": "8ec300a8fa02c5f3301f99f78696b84b31ae591994eb7fa61ecb42e672a47493",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   }
+  },
+  "s-sczkxt:0": {
+   "file": "seg_9d58250ec0fc.m4a",
+   "dur": 1.237,
+   "cues": [],
+   "digest": "9d58250ec0fc",
+   "engine": "irodori",
+   "kind": "tts",
+   "inputHash": "e8e9a69b705cb25cc2a90cc529ef0ccf3c7867d5becef023d2046dd47740ca4b",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   }
+  },
+  "s-sczkxt:1": {
+   "file": "seg_9455002eea92.m4a",
+   "dur": 3.357,
+   "cues": [],
+   "digest": "9455002eea92",
+   "engine": "irodori",
+   "kind": "tts",
+   "inputHash": "0fcd0ae81632c67b6d2655da6b6c7e61a654daf400eebd68a9a77302b335cb8b",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   }
+  },
+  "s-sczkxt:2": {
+   "file": "seg_ca69cd849bd8.m4a",
+   "dur": 4.933,
+   "cues": [],
+   "digest": "ca69cd849bd8",
+   "engine": "irodori",
+   "kind": "tts",
+   "inputHash": "64794d8b524a3192098f33d7403594781e7fa01fba73e926574693f3cbbe4ecf",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   }
+  },
+  "s-sczkxt:3": {
+   "file": "seg_cb8efa6da625.m4a",
+   "dur": 3.057,
+   "cues": [],
+   "digest": "cb8efa6da625",
+   "engine": "irodori",
+   "kind": "tts",
+   "inputHash": "7d6628457506f147edcb5dc983242c775c89538199cac304efce95126ab04cbb",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   }
+  },
+  "s-sczkxt:4": {
+   "file": "seg_f035d92d8772.m4a",
+   "dur": 3.377,
+   "cues": [],
+   "digest": "f035d92d8772",
+   "engine": "irodori",
+   "kind": "tts",
+   "inputHash": "3102e27cf9e65c165d0505fb4f6cfe7a73e09821ec53b160ff59d0471a38469c",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   }
+  },
+  "s-sczkxt:concl": {
+   "file": "seg_b90c17efaca7.m4a",
+   "dur": 3.669,
+   "cues": [],
+   "digest": "b90c17efaca7",
+   "engine": "irodori",
+   "kind": "tts",
+   "inputHash": "fab973ea6b8d53fd4eb219586236cd7652e12d29148fafce0f73d4f5b9e80deb",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   }
+  }
+ }
+}

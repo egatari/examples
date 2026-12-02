@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ja" data-theme="default">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>勤怠システムの使い方</title>
+</head>
+<body>
+<div id="stage">
+
+<section class="slide cover noconcl static" id="s-itykm7">
+  <div class="venue">新しく入った社員の研修（架空の会社・A 食品）</div>
+  <h1>勤怠システムの使い方</h1>
+  <div class="au">総務部<br><span class="muted">会社・画面・人の名前は、すべて架空</span></div>
+</section>
+
+<section class="slide" id="s-ezh22e">
+  <h2>このシステムでできること</h2>
+  <div class="body">
+    <m-cards style="height:400px" layout="grid" per-step="1" aria-label="システムでできる 4 つのこと：打刻、申請、承認、締め">
+      <script type="application/json">{"cards":[
+        {"icon":"clock","title":"打刻","text":"出勤と退勤の時刻を記録する"},
+        {"icon":"file-text","title":"申請","text":"打刻の修正や休暇を申し出る"},
+        {"icon":"circle-check","title":"承認","text":"上長が申請を確かめて認める"},
+        {"icon":"calendar","title":"締め","text":"月末に 1 か月の勤務表を確定する","tone":"emph"}
+      ]}</script>
+    </m-cards>
+  </div>
+  <div class="concl"><span>勤務の記録は、すべてこのシステムで行う</span></div>
+</section>
+
+<section class="slide" id="s-4papbw">
+  <h2>1 か月の流れ</h2>
+  <div class="body">
+    <m-flow style="height:300px" aria-label="1 か月の流れ：毎日打刻する、漏れや休みは申請する、上長が承認する、月末に締める">
+      <script type="application/json">{"nodes":[
+        {"id":"a","label":"毎日\n打刻する","x":10,"y":80,"w":260,"h":140,"step":1},
+        {"id":"b","label":"漏れや休みは\n申請する","x":310,"y":80,"w":260,"h":140,"step":2},
+        {"id":"c","label":"上長が\n承認する","x":610,"y":80,"w":260,"h":140,"step":3,"tone":"term"},
+        {"id":"d","label":"月末に\n締める","x":910,"y":80,"w":260,"h":140,"step":4,"tone":"emph"}
+      ],"edges":[
+        {"from":"a","to":"b","step":2},{"from":"b","to":"c","step":3},{"from":"c","to":"d","step":4}
+      ]}</script>
+    </m-flow>
+  </div>
+  <div class="concl"><span>打刻、申請、承認、締めの順に回る</span></div>
+</section>
+
+<section class="slide" id="s-gyjtok">
+  <h2>出勤と退勤を打刻する</h2>
+  <div class="body">
+    <m-callout label-width="0.28" style="height:395px" aria-label="勤怠システムのホームの画面。出勤と退勤のボタン、今日の記録、打刻漏れの知らせ">
+      <img src="figs/home.png" alt="勤怠システムのホームの画面（架空）。時計の下に出勤と退勤のボタン、右に今日の記録、下に打刻漏れの知らせ" width="1120" height="655">
+      <script type="application/json">{"callouts":[
+        {"x":0.598,"y":0.48,"text":"着いたら\n「出勤」を押す","step":1},
+        {"x":0.598,"y":0.635,"text":"帰る前に\n「退勤」を押す","step":2},
+        {"x":0.655,"y":0.752,"text":"押した時刻が\n記録に出る","step":3},
+        {"x":0.82,"y":0.887,"text":"押し忘れは、\nここに知らせが出る","step":4}
+      ]}</script>
+    </m-callout>
+  </div>
+  <p class="source">画面：この見本のために描いた架空の画面</p>
+  <div class="concl"><span>出勤と退勤は、自分でその場で押す</span></div>
+</section>
+
+<section class="slide" id="s-chmmil">
+  <h2>打刻を忘れたら、修正を申請する</h2>
+  <div class="body">
+    <m-callout label-width="0.28" style="height:390px" aria-label="打刻の修正の申請の画面。日付、直す打刻と正しい時刻、理由、申請するのボタン">
+      <img src="figs/fix.png" alt="打刻の修正を申請する画面（架空）。日付、直す打刻、正しい時刻、理由の欄と、取り消す・申請するのボタン" width="1120" height="519">
+      <script type="application/json">{"callouts":[
+        {"x":0.715,"y":0.387,"text":"忘れた日を選ぶ","step":1},
+        {"x":0.893,"y":0.53,"text":"直す打刻と、\n正しい時刻を入れる","step":2,"box":[0.417,0.478,0.446,0.104]},
+        {"x":0.947,"y":0.672,"text":"理由を短く書く","step":3},
+        {"x":0.985,"y":0.857,"text":"「申請する」\nを押す","step":4}
+      ]}</script>
+    </m-callout>
+  </div>
+  <p class="source">画面：この見本のために描いた架空の画面</p>
+  <div class="concl"><span>上長が承認すると、記録が直る</span></div>
+</section>
+
+<section class="slide" id="s-zgxl7e">
+  <h2>休暇を申請する</h2>
+  <div class="body">
+    <m-callout label-width="0.28" style="height:395px" aria-label="休暇の申請の画面。休暇の種類と残りの日数、日付、単位、申請するのボタン">
+      <img src="figs/leave.png" alt="休暇を申請する画面（架空）。休暇の種類と残り 12.0 日、日付、単位（1 日・午前・午後）、メモの欄と、申請するのボタン" width="1120" height="575">
+      <script type="application/json">{"callouts":[
+        {"x":0.895,"y":0.35,"text":"種類を選ぶと、\n残りの日数が出る","step":1,"box":[0.417,0.303,0.268,0.094]},
+        {"x":0.715,"y":0.478,"text":"休む日を選ぶ","step":2},
+        {"x":0.755,"y":0.591,"text":"1 日か、\n午前・午後か","step":3},
+        {"x":0.985,"y":0.871,"text":"「申請する」\nを押す","step":4}
+      ]}</script>
+    </m-callout>
+  </div>
+  <p class="source">画面：この見本のために描いた架空の画面</p>
+  <div class="concl"><span>休む日が決まったら、早めに申請する</span></div>
+</section>
+
+<section class="slide" id="s-2rcbx2">
+  <h2>申請の状態を見る</h2>
+  <div class="body">
+    <m-callout label-width="0.28" style="height:360px" aria-label="自分の申請の一覧。承認待ち、差し戻し、承認済みの状態">
+      <img src="figs/mine.png" alt="自分の申請の一覧（架空）。承認待ちが 2 件、差し戻しが 1 件、承認済みが 1 件" width="1120" height="467">
+      <script type="application/json">{"callouts":[
+        {"x":0.79,"y":0.381,"text":"状態は、承認待ち・\n差し戻し・承認済み","step":1,"box":[0.693,0.45,0.096,0.44]},
+        {"x":0.97,"y":0.497,"text":"承認の前なら、\n取り下げられる","step":2},
+        {"x":0.963,"y":0.74,"text":"差し戻されたら、\n理由を見て出し直す","step":3}
+      ]}</script>
+    </m-callout>
+  </div>
+  <p class="source">画面：この見本のために描いた架空の画面</p>
+  <div class="concl"><span>差し戻しは、理由を見て出し直す</span></div>
+</section>
+
+<section class="slide" id="s-lyfncz">
+  <h2>上長が申請を承認する</h2>
+  <div class="body">
+    <m-callout label-width="0.28" style="height:395px" aria-label="上長の承認の画面。申請の中身と理由、コメント、差し戻す・承認するのボタン">
+      <img src="figs/approve.png" alt="承認を待っている申請の画面（架空）。社員 A の打刻の修正の中身と理由、コメントの欄、差し戻す・承認するのボタン" width="1120" height="545">
+      <script type="application/json">{"callouts":[
+        {"x":0.79,"y":0.352,"text":"申請の中身と\n理由を確かめる","step":1},
+        {"x":0.767,"y":0.546,"text":"差し戻すときは、\n理由を書く","step":2,"box":[0.651,0.622,0.136,0.11]},
+        {"x":0.97,"y":0.677,"text":"よければ\n「承認する」","step":3}
+      ]}</script>
+    </m-callout>
+  </div>
+  <p class="source">画面：この見本のために描いた架空の画面</p>
+  <div class="concl"><span>上長は、中身を確かめてから承認する</span></div>
+</section>
+
+<section class="slide" id="s-45i4fl">
+  <h2>月末に勤務表を締める</h2>
+  <div class="body">
+    <m-callout label-width="0.28" style="height:395px" aria-label="4 月の勤務表。退勤の打刻がない日に印が付き、下に締めを申請するのボタン">
+      <img src="figs/close.png" alt="4 月の勤務表の画面（架空）。29 日に退勤の打刻がないという印と、締めを申請するのボタン" width="1120" height="523">
+      <script type="application/json">{"callouts":[
+        {"x":0.964,"y":0.63,"text":"打刻のない日に\n印が付く","step":1},
+        {"x":0.985,"y":0.858,"text":"印の日を直してから\n「締めを申請する」","step":2}
+      ]}</script>
+    </m-callout>
+  </div>
+  <p class="source">画面：この見本のために描いた架空の画面</p>
+  <div class="concl"><span>印をなくしてから、締めを申請する</span></div>
+</section>
+
+<section class="slide" id="s-eqxmzd">
+  <h2>使うときの注意</h2>
+  <div class="body">
+    <ul>
+      <li>打刻は本人が押す。ほかの人の代わりに押さない</li>
+      <li>打刻を忘れたら、その週のうちに修正を申請する</li>
+      <li>休暇は、休む日の前の日までに申請する</li>
+      <li>締めの申請は、翌月の 3 日まで</li>
+      <li>分からないときは、総務部へ</li>
+    </ul>
+  </div>
+  <p class="source">決まりは、架空の会社 A 食品のもの</p>
+  <div class="concl"><span>本人が、その場で、期限までに</span></div>
+</section>
+
+<section class="slide" id="s-sczkxt">
+  <h2>ここまでのまとめ</h2>
+  <div class="body">
+    <ul>
+      <li>出勤と退勤は、毎日その場で打刻する</li>
+      <li>忘れた打刻と休暇は、申請して上長の承認を受ける</li>
+      <li>差し戻されたら、理由を見て出し直す</li>
+      <li>月末に、印をなくしてから締めを申請する</li>
+    </ul>
+  </div>
+  <div class="concl"><span>打刻、申請、承認、締めの順に使う</span></div>
+</section>
+
+</div>
+</body>
+</html>

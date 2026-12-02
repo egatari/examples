@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>架空の勤怠システムの画面</title>
+<!-- 見本のために描いた架空の画面。会社・人・数はすべて架空。shoot.mjs が 1 画面ずつ撮る -->
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Hiragino Sans","Noto Sans JP",sans-serif;color:#1f2733;background:#fff}
+.screen{width:1120px;display:none;flex-direction:column;background:#f3f5f8;overflow:hidden}
+body[data-show] .screen{display:none}
+.top{height:64px;background:#33506e;color:#fff;display:flex;align-items:center;padding:0 28px;font-size:26px;gap:16px}
+.top .who{margin-left:auto;font-size:22px;opacity:.9}
+.main{display:flex;flex:1;min-height:0}
+.nav{width:210px;background:#e2e7ee;padding:20px 12px;display:flex;flex-direction:column;gap:6px;font-size:23px}
+.nav div{padding:10px 16px;border-radius:6px;color:#334}
+.nav .on{background:#c3d0e0;font-weight:700}
+.page{flex:1;padding:26px 40px 44px;display:flex;flex-direction:column;gap:18px;min-width:0}
+h1{font-size:30px;font-weight:700}
+.card{background:#fff;border:1px solid #c9d1dc;border-radius:10px;padding:20px 26px}
+.row{display:flex;align-items:center;gap:20px}
+.lab{font-size:22px;color:#556;width:170px;flex:none}
+.field{font-size:24px;border:1px solid #9aa6b6;border-radius:6px;padding:8px 14px;background:#fff;min-width:260px}
+.sel::after{content:" ▾";color:#667}
+.btn{font-size:24px;border-radius:8px;padding:10px 26px;border:2px solid #33506e;color:#33506e;background:#fff;font-weight:700;display:inline-block}
+.btn.pri{background:#33506e;color:#fff}
+.btn.big{font-size:34px;padding:22px 0;width:250px;text-align:center}
+.btn.no{border-color:#a5462f;color:#a5462f}
+.warn{background:#fff4e0;border:1px solid #e0b060;border-radius:8px;padding:12px 20px;font-size:23px;display:flex;gap:20px;align-items:center}
+.warn a{color:#1f5fa8;text-decoration:underline}
+table{border-collapse:collapse;width:100%;font-size:22px;background:#fff}
+th,td{border-bottom:1px solid #d5dbe3;padding:8px 12px;text-align:left;white-space:nowrap}
+th{background:#e9edf2;font-weight:600;color:#445}
+.tag{display:inline-block;border-radius:14px;padding:2px 14px;font-size:20px;font-weight:700}
+.wait{background:#fff0c2;color:#7a5600}
+.ok{background:#dcefdc;color:#2c6a2c}
+.back{background:#f8dcd5;color:#8a3420}
+.miss{background:#fde2dc}
+.muted{color:#778}
+.fake{position:absolute;right:16px;bottom:10px;font-size:18px;color:#8893a0}
+.screen{position:relative}
+</style>
+</head>
+<body>
+
+<!-- 1 打刻（ホーム） -->
+<section class="screen" id="home">
+  <div class="top">勤怠システム（架空）<span class="who">営業部　社員 A</span></div>
+  <div class="main">
+    <div class="nav"><div class="on">ホーム</div><div>勤務表</div><div>申請</div><div>承認</div></div>
+    <div class="page">
+      <div class="card" style="width:520px;text-align:center">
+        <div style="font-size:24px;color:#556">4 月 14 日（水）</div>
+        <div style="font-size:72px;font-weight:700;letter-spacing:2px;margin:4px 0 14px">08:52</div>
+        <div style="display:flex;flex-direction:column;align-items:center;gap:18px">
+          <span class="btn big pri" style="padding:14px 0">出勤</span><span class="btn big" style="padding:14px 0">退勤</span>
+        </div>
+        <div style="font-size:24px;margin-top:18px;color:#334"><span id="rec">今日の記録　出勤 08:51　退勤 <span class="muted">—</span></span></div>
+      </div>
+      <div class="warn" style="align-self:flex-start">⚠ 4/13（火）の退勤の打刻がありません <a>修正を申請する</a></div>
+    </div>
+  </div>
+  <div class="fake">画面は架空</div>
+</section>
+
+<!-- 2 打刻の修正の申請 -->
+<section class="screen" id="fix">
+  <div class="top">勤怠システム（架空）<span class="who">営業部　社員 A</span></div>
+  <div class="main">
+    <div class="nav"><div>ホーム</div><div>勤務表</div><div class="on">申請</div><div>承認</div></div>
+    <div class="page">
+      <h1>打刻の修正を申請する</h1>
+      <div class="card" style="display:flex;flex-direction:column;gap:20px">
+        <div class="row"><span class="lab">日付</span><span class="field" style="min-width:300px">4 月 13 日（火）</span></div>
+        <div class="row"><span class="lab">直す打刻</span><span class="field sel" style="min-width:200px">退勤</span><span class="lab" style="width:auto">正しい時刻</span><span class="field" style="min-width:150px">18:30</span></div>
+        <div class="row"><span class="lab">理由</span><span class="field" style="min-width:560px">客先から直接帰宅したため</span></div>
+      </div>
+      <div class="row" style="justify-content:flex-end;gap:20px"><span class="btn">取り消す</span><span class="btn pri">申請する</span></div>
+    </div>
+  </div>
+  <div class="fake">画面は架空</div>
+</section>
+
+<!-- 3 休暇の申請 -->
+<section class="screen" id="leave">
+  <div class="top">勤怠システム（架空）<span class="who">営業部　社員 A</span></div>
+  <div class="main">
+    <div class="nav"><div>ホーム</div><div>勤務表</div><div class="on">申請</div><div>承認</div></div>
+    <div class="page">
+      <h1>休暇を申請する</h1>
+      <div class="card" style="display:flex;flex-direction:column;gap:20px">
+        <div class="row"><span class="lab">休暇の種類</span><span class="field sel" style="min-width:300px">年次有給休暇</span><span style="font-size:23px;color:#445;margin-left:24px">残り <b style="font-size:28px">12.0</b> 日</span></div>
+        <div class="row"><span class="lab">日付</span><span class="field" style="min-width:300px">4 月 28 日（水）</span></div>
+        <div class="row"><span class="lab">単位</span><span style="font-size:24px">◉ 1 日　　○ 午前　　○ 午後</span></div>
+        <div class="row"><span class="lab">メモ</span><span class="field muted" style="min-width:420px">（なくてもよい）</span></div>
+      </div>
+      <div class="row" style="justify-content:flex-end;gap:20px"><span class="btn">取り消す</span><span class="btn pri">申請する</span></div>
+    </div>
+  </div>
+  <div class="fake">画面は架空</div>
+</section>
+
+<!-- 4 自分の申請の一覧 -->
+<section class="screen" id="mine">
+  <div class="top">勤怠システム（架空）<span class="who">営業部　社員 A</span></div>
+  <div class="main">
+    <div class="nav"><div>ホーム</div><div>勤務表</div><div class="on">申請</div><div>承認</div></div>
+    <div class="page">
+      <h1>自分の申請</h1>
+      <table>
+        <tr><th>申請した日</th><th>内容</th><th>状態</th><th></th></tr>
+        <tr><td>4 月 14 日</td><td>打刻の修正　4/13 退勤 18:30</td><td><span class="tag wait">承認待ち</span></td><td><span class="btn" style="font-size:20px;padding:4px 14px">取り下げる</span></td></tr>
+        <tr><td>4 月 14 日</td><td>年次有給休暇　4/28　1 日</td><td><span class="tag wait">承認待ち</span></td><td><span class="btn" style="font-size:20px;padding:4px 14px">取り下げる</span></td></tr>
+        <tr><td>4 月 7 日</td><td>打刻の修正　4/6 出勤 08:40</td><td><span class="tag back">差し戻し</span></td><td style="color:#8a3420"><span id="why">理由を見る ›</span></td></tr>
+        <tr><td>4 月 2 日</td><td>年次有給休暇　4/9　午後</td><td><span class="tag ok">承認済み</span></td><td></td></tr>
+      </table>
+    </div>
+  </div>
+  <div class="fake">画面は架空</div>
+</section>
+
+<!-- 5 上長の承認 -->
+<section class="screen" id="approve">
+  <div class="top">勤怠システム（架空）<span class="who">営業部　課長 B</span></div>
+  <div class="main">
+    <div class="nav"><div>ホーム</div><div>勤務表</div><div>申請</div><div class="on">承認</div></div>
+    <div class="page">
+      <h1>承認を待っている申請（2 件）</h1>
+      <div class="card" style="display:flex;flex-direction:column;gap:14px">
+        <div style="font-size:24px"><span id="req"><b>社員 A</b>　打刻の修正　4/13（火）退勤 <span class="muted">—</span> → <b>18:30</b></span></div>
+        <div style="font-size:22px;color:#445">理由：客先から直接帰宅したため</div>
+        <div class="row"><span class="lab" style="width:auto">コメント</span><span class="field muted" style="min-width:440px">（差し戻すときは必ず書く）</span></div>
+        <div class="row" style="justify-content:flex-end;gap:20px"><span class="btn no">差し戻す</span><span class="btn pri">承認する</span></div>
+      </div>
+      <div class="card muted" style="font-size:22px;padding:14px 26px">社員 A　年次有給休暇　4 月 28 日（水）1 日 …</div>
+    </div>
+  </div>
+  <div class="fake">画面は架空</div>
+</section>
+
+<!-- 6 月末の締め -->
+<section class="screen" id="close">
+  <div class="top">勤怠システム（架空）<span class="who">営業部　社員 A</span></div>
+  <div class="main">
+    <div class="nav"><div>ホーム</div><div class="on">勤務表</div><div>申請</div><div>承認</div></div>
+    <div class="page" style="gap:14px">
+      <div class="row"><h1>勤務表　4 月</h1><span class="field sel" style="min-width:0;margin-left:16px;font-size:22px">4 月</span></div>
+      <table>
+        <tr><th>日</th><th>出勤</th><th>退勤</th><th>勤務時間</th><th>メモ</th></tr>
+        <tr><td>27（火）</td><td>08:55</td><td>17:40</td><td>7:45</td><td></td></tr>
+        <tr><td>28（水）</td><td colspan="3">年次有給休暇（1 日）</td><td></td></tr>
+        <tr class="miss"><td>29（木）</td><td>08:50</td><td>—</td><td>—</td><td style="color:#8a3420">退勤の打刻がない</td></tr>
+        <tr><td>30（金）</td><td>08:47</td><td>18:10</td><td>8:23</td><td></td></tr>
+      </table>
+      <div class="row" style="font-size:24px;gap:36px">
+        <span>勤務日数 <b>19</b> 日</span><span>休暇 <b>1</b> 日</span><span style="color:#8a3420">打刻のない日 <b>1</b> 日</span>
+        <span class="btn pri" style="margin-left:auto">締めを申請する</span>
+      </div>
+    </div>
+  </div>
+  <div class="fake">画面は架空</div>
+</section>
+
+<script>
+const id = new URLSearchParams(location.search).get('s');
+for (const s of document.querySelectorAll('.screen')) s.style.display = (!id || s.id === id) ? 'flex' : 'none';
+</script>
+</body>
+</html>
