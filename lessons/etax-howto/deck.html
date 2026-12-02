@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ja" data-theme="default">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>確定申告書等作成コーナーの使い方</title>
+</head>
+<body>
+<div id="stage">
+
+<section class="slide cover noconcl static" id="s-bqmcfg">
+  <div class="venue">非公式の操作ガイド（国税庁の手引きをもとに作成）</div>
+  <h1>確定申告書等作成コーナーの使い方</h1>
+  <div class="au">令和７年分・e-Tax で送る場合<br><span class="muted">画面は国税庁の手引きのもの。実際の画面と違うことがある</span></div>
+</section>
+
+<section class="slide" id="s-ckhwqk">
+  <h2>作成コーナーでできること</h2>
+  <div class="body">
+    <m-cards style="height:400px" layout="grid" per-step="1" aria-label="作成コーナーでできる 4 つのこと：自動の計算、e-Tax で送る、印刷して出す、途中で保存">
+      <script type="application/json">{"cards":[
+        {"icon":"calculator","title":"自動の計算","text":"金額を入れると、所得と税額を計算する"},
+        {"icon":"send","title":"e-Tax で送る","text":"マイナンバーカードで、そのまま送信する","tone":"emph"},
+        {"icon":"printer","title":"印刷して出す","text":"印刷して、郵送や持参でも出せる"},
+        {"icon":"device-floppy","title":"途中で保存","text":"入力をファイルに保存し、あとで続ける"}
+      ]}</script>
+    </m-cards>
+  </div>
+  <p class="source">出典：国税庁「令和７年分 パソコンご利用ガイド」1.1.1・4.1.1 をもとに作成</p>
+  <div class="concl"><span>画面の案内に沿って入れれば、申告書ができる</span></div>
+</section>
+
+<section class="slide" id="s-ur3yxe">
+  <h2>申告書を作って送るまでの流れ</h2>
+  <div class="body">
+    <m-flow style="height:300px" aria-label="流れ：事前確認、所得の入力、控除の入力、計算結果と還付、送信">
+      <script type="application/json">{"nodes":[
+        {"id":"a","label":"事前\n確認","x":0,"y":80,"w":210,"h":140,"step":1},
+        {"id":"b","label":"所得の\n入力","x":243,"y":80,"w":210,"h":140,"step":2},
+        {"id":"c","label":"控除の\n入力","x":486,"y":80,"w":210,"h":140,"step":3},
+        {"id":"d","label":"計算結果\nと還付","x":729,"y":80,"w":210,"h":140,"step":4,"tone":"term"},
+        {"id":"e","label":"送信","x":972,"y":80,"w":210,"h":140,"step":5,"tone":"emph"}
+      ],"edges":[
+        {"from":"a","to":"b","step":2},{"from":"b","to":"c","step":3},{"from":"c","to":"d","step":4},{"from":"d","to":"e","step":5}
+      ]}</script>
+    </m-flow>
+  </div>
+  <p class="source">出典：国税庁「令和７年分 パソコンご利用ガイド」2.1.1 をもとに作成</p>
+  <div class="concl"><span>確認、入力、計算、送信の順に進む</span></div>
+</section>
+
+<section class="slide" id="s-nrcj6y">
+  <h2>トップ画面で作成を始める</h2>
+  <div class="body">
+    <m-callout side="both" label-width="0.2" style="height:340px" aria-label="作成コーナーのトップ画面。作成開始と、保存データを利用して作成のボタン">
+      <img src="figs/top.png" alt="作成コーナーのトップ画面の、申告書等を作成するの欄。作成開始と、保存データを利用して作成のボタン" width="700" height="330">
+      <script type="application/json">{"callouts":[
+        {"x":0.065,"y":0.54,"text":"初めてなら\n「作成開始」","step":1},
+        {"x":0.975,"y":0.54,"text":"続きからなら\n「保存データを\n利用して作成」","step":2}
+      ]}</script>
+    </m-callout>
+  </div>
+  <p class="source">出典：国税庁「令和７年分 パソコンご利用ガイド」p.11 の画面を加工して作成（2026 年 12 月 1 日取得）</p>
+  <div class="concl"><span>初めては「作成開始」から</span></div>
+</section>
+
+<section class="slide" id="s-slvt6k">
+  <h2>提出の方法を選ぶ</h2>
+  <div class="body">
+    <m-callout side="left" label-width="0.28" style="height:400px" aria-label="税務署への提出方法の選択の画面。マイナンバーカードと読み取りの機器の質問、認証方法のボタン">
+      <img src="figs/method.png" alt="税務署への提出方法の選択の画面。マイナンバーカードを持っているか、読み取りの機器を持っているかの質問と、スマートフォンを使用する・IC カードリーダライタを使用するのボタン" width="1021" height="550">
+      <script type="application/json">{"callouts":[
+        {"x":0.025,"y":0.166,"text":"マイナンバー\nカードがあれば\n「はい」","step":1},
+        {"x":0.025,"y":0.361,"text":"読み取る機器が\nあれば「はい」","step":2},
+        {"x":0.015,"y":0.873,"text":"読み取り方を\n選ぶ","step":3}
+      ]}</script>
+    </m-callout>
+  </div>
+  <p class="source">出典：国税庁「令和７年分 パソコンご利用ガイド」p.12 の画面を加工して作成（2026 年 12 月 1 日取得）</p>
+  <div class="concl"><span>カードと機器があれば、e-Tax で送れる</span></div>
+</section>
+
+<section class="slide" id="s-zlrt3p">
+  <h2>申告する所得を選ぶ</h2>
+  <div class="body">
+    <m-callout label-width="0.28" style="height:400px" aria-label="申告する所得の選択の画面。給与、公的年金、退職金の印の欄">
+      <img src="figs/income-select.png" alt="申告する所得の選択の画面。給与、公的年金など、退職金の印の欄" width="710" height="410">
+      <script type="application/json">{"callouts":[
+        {"x":0.2,"y":0.27,"text":"給与があれば\n「給与」に印","step":1},
+        {"x":0.5,"y":0.455,"text":"年金もあれば、\nここにも印","step":2}
+      ]}</script>
+    </m-callout>
+  </div>
+  <p class="source">出典：国税庁「令和７年分 パソコンご利用ガイド」p.20 の画面を加工して作成（2026 年 12 月 1 日取得）</p>
+  <div class="concl"><span>申告する所得は、すべて選ぶ</span></div>
+</section>
+
+<section class="slide" id="s-yctwzb">
+  <h2>収入と所得を入れる</h2>
+  <div class="body">
+    <m-callout label-width="0.28" style="height:400px" aria-label="収入・所得の入力の画面。給与所得と公的年金等の欄">
+      <img src="figs/income.png" alt="収入・所得の入力の画面。選択された所得として、給与所得と公的年金等の欄が並ぶ" width="1074" height="520">
+      <script type="application/json">{"callouts":[
+        {"x":0.975,"y":0.505,"text":"「＞」を押して、\n源泉徴収票の\n金額を入れる","step":1},
+        {"x":0.975,"y":0.862,"text":"ほかの所得も\n同じように入れる","step":2}
+      ]}</script>
+    </m-callout>
+  </div>
+  <p class="source">出典：国税庁「令和７年分 パソコンご利用ガイド」p.21 の画面を加工して作成（2026 年 12 月 1 日取得）</p>
+  <div class="concl"><span>前の画面で選んだ所得が並ぶ</span></div>
+</section>
+
+<section class="slide" id="s-avfd2c">
+  <h2>控除を入れる</h2>
+  <div class="body">
+    <m-callout label-width="0.28" style="height:400px" aria-label="控除の入力の画面。寄附金控除の欄と、次へ、ここまでの入力内容を保存のボタン">
+      <img src="figs/deduction.png" alt="控除の入力の画面の下の方。ふるさと納税などの寄附金控除の欄と、戻る・次へ・ここまでの入力内容を保存のボタン" width="982" height="414">
+      <script type="application/json">{"callouts":[
+        {"x":0.97,"y":0.42,"text":"当てはまる控除の\n「＞」から入れる","step":1},
+        {"x":0.97,"y":0.75,"text":"終わったら\n「次へ」","step":2},
+        {"x":0.97,"y":0.9,"text":"途中で止める\nなら保存","step":3}
+      ]}</script>
+    </m-callout>
+  </div>
+  <p class="source">出典：国税庁「令和７年分 パソコンご利用ガイド」p.22 の画面を加工して作成（2026 年 12 月 1 日取得）</p>
+  <div class="concl"><span>医療費控除なども、この画面から入れる</span></div>
+</section>
+
+<section class="slide" id="s-qhhvup">
+  <h2>計算の結果を確かめる</h2>
+  <div class="body">
+    <m-callout label-width="0.28" style="height:300px" aria-label="計算結果の確認の画面。納付する金額と、訂正の案内">
+      <img src="figs/result.png" alt="計算結果の確認の画面の上の方。納付する金額 64,800 円（手引きの記入例）" width="916" height="300">
+      <script type="application/json">{"callouts":[
+        {"x":0.205,"y":0.62,"text":"納める額か、\n戻る額が出る","step":1},
+        {"x":0.7,"y":0.3,"text":"直すときは、\n項目ごとの\n訂正のボタン","step":2}
+      ]}</script>
+    </m-callout>
+  </div>
+  <p class="source">出典：国税庁「令和７年分 パソコンご利用ガイド」p.23 の画面を加工して作成（2026 年 12 月 1 日取得）。金額は手引きの記入例</p>
+  <div class="concl"><span>金額を確かめてから、次へ進む</span></div>
+</section>
+
+<section class="slide" id="s-cbxpul">
+  <h2>還付金の受け取り方を選ぶ</h2>
+  <div class="body">
+    <m-callout label-width="0.28" style="height:400px" aria-label="還付方法等の入力の画面。還付される金額と、還付金の受取方法">
+      <img src="figs/refund.png" alt="還付方法等の入力の画面。還付される金額 100,000 円（手引きの記入例）と、還付金の受取方法の 4 つの選択肢" width="1034" height="640">
+      <script type="application/json">{"callouts":[
+        {"x":0.25,"y":0.17,"text":"戻ってくる\n金額","step":1},
+        {"x":0.73,"y":0.7,"text":"受け取り方を\n選ぶ","step":2,"box":[0.025,0.644,0.677,0.356]}
+      ]}</script>
+    </m-callout>
+  </div>
+  <p class="source">出典：国税庁「令和７年分 パソコンご利用ガイド」p.24 の画面を加工して作成（2026 年 12 月 1 日取得）。金額は手引きの記入例</p>
+  <div class="concl"><span>口座は、申告する本人の名義のもの</span></div>
+</section>
+
+<section class="slide" id="s-dr5ofq">
+  <h2>送る前に申告書を確かめる</h2>
+  <div class="body">
+    <m-callout label-width="0.28" style="height:360px" aria-label="送信前の申告内容確認の画面。申告書等を表示するのボタンと次へ">
+      <img src="figs/review.png" alt="送信前の申告内容確認の画面の下の方。申告書等を表示する、戻る、次へ、ここまでの入力内容を保存のボタン" width="1028" height="441">
+      <script type="application/json">{"callouts":[
+        {"x":0.54,"y":0.35,"text":"申告書を表示し、\n中身を確かめる","step":1},
+        {"x":0.99,"y":0.75,"text":"誤りがなければ\n「次へ」","step":2}
+      ]}</script>
+    </m-callout>
+  </div>
+  <p class="source">出典：国税庁「令和７年分 パソコンご利用ガイド」p.28 の画面を加工して作成（2026 年 12 月 1 日取得）</p>
+  <div class="concl"><span>送る前に、申告書の形で確かめる</span></div>
+</section>
+
+<section class="slide" id="s-wbeiek">
+  <h2>申告書を送信する</h2>
+  <div class="body">
+    <m-callout label-width="0.28" style="height:260px" aria-label="送信の確認の窓。キャンセルと送信を実行するのボタン">
+      <img src="figs/send.png" alt="確定申告書データを送信しますが、よろしいですか、という確認の窓。キャンセルと送信を実行するのボタン" width="901" height="239">
+      <script type="application/json">{"callouts":[
+        {"x":0.99,"y":0.865,"text":"「送信を実行する」\nを押して待つ","step":1}
+      ]}</script>
+    </m-callout>
+    <p class="note" data-step="2">「正常に送信が完了しました」と出たら、控えと入力データを保存する。</p>
+  </div>
+  <p class="source">出典：国税庁「令和７年分 パソコンご利用ガイド」p.29 の画面を加工して作成（2026 年 12 月 1 日取得）</p>
+  <div class="concl"><span>送ったら、控えを必ず保存する</span></div>
+</section>
+
+<section class="slide" id="s-idzk3t">
+  <h2>使うときの注意</h2>
+  <div class="body">
+    <ul>
+      <li>このガイドは非公式。国税庁が作ったものではない</li>
+      <li>画面は令和７年分の手引きのもの。年分で変わることがある</li>
+      <li>送信のあとは、申告書の控えと入力データを保存する</li>
+      <li>分からないときは、作成コーナーのチャットボットやよくある質問へ</li>
+    </ul>
+  </div>
+  <p class="source">出典：国税庁「令和７年分 パソコンご利用ガイド」をもとに作成</p>
+  <div class="concl"><span>最新の案内は、国税庁のホームページで</span></div>
+</section>
+
+<section class="slide" id="s-3gms64">
+  <h2>ここまでのまとめ</h2>
+  <div class="body">
+    <ul>
+      <li>トップ画面の「作成開始」から始める</li>
+      <li>提出の方法を選び、所得と控除を入れる</li>
+      <li>計算の結果と還付の受け取り方を確かめる</li>
+      <li>申告書を確かめて送り、控えを保存する</li>
+    </ul>
+  </div>
+  <div class="concl"><span>確認、入力、計算、送信の順に使う</span></div>
+</section>
+
+</div>
+</body>
+</html>
