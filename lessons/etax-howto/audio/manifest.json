@@ -6,8 +6,6 @@
    "cues": [],
    "digest": "1d484b8bd923",
    "engine": "irodori",
-   "kind": "tts",
-   "inputHash": "bb4f892425ced7f88929097d779342afede4db535f2f0405acd7478f63b88106",
    "recipe": {
     "engine": "irodori",
     "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
@@ -18,6 +16,17 @@
     "seed": null,
     "dictionary": "97e68c938e29",
     "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "bb4f892425ced7f88929097d779342afede4db535f2f0405acd7478f63b88106",
+   "timing": {
+    "sha256": "d107a85e730717f0f0ad25cf17529a1facfb0ad1699db00c4d8ca3f3e6fe1dc3",
+    "turns": [
+     [
+      0.0,
+      14.012
+     ]
+    ]
    }
   },
   "s-ckhwqk:0": {
@@ -26,8 +35,6 @@
    "cues": [],
    "digest": "16188817c485",
    "engine": "irodori",
-   "kind": "tts",
-   "inputHash": "d7e61fdd6679879133c768ab4da50539c40aa606eb735224b224f7c826056603",
    "recipe": {
     "engine": "irodori",
     "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
@@ -38,6 +45,17 @@
     "seed": null,
     "dictionary": "97e68c938e29",
     "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "d7e61fdd6679879133c768ab4da50539c40aa606eb735224b224f7c826056603",
+   "timing": {
+    "sha256": "f2b275908983c5d6856860308786e4bf502839412a0e0c14fe1361be6a620a89",
+    "turns": [
+     [
+      0.0,
+      2.593
+     ]
+    ]
    }
   },
   "s-ckhwqk:1": {
@@ -46,8 +64,6 @@
    "cues": [],
    "digest": "f1d0ea6cb947",
    "engine": "irodori",
-   "kind": "tts",
-   "inputHash": "f7f76e2021cae8e271b6b00f0b1112a0ec3008677c956a5555c208f345aeffde",
    "recipe": {
     "engine": "irodori",
     "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
@@ -58,6 +74,17 @@
     "seed": null,
     "dictionary": "97e68c938e29",
     "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "f7f76e2021cae8e271b6b00f0b1112a0ec3008677c956a5555c208f345aeffde",
+   "timing": {
+    "sha256": "36a35be9815985055fef893c143be140b9d96161d6d37c0b3d9bd81bbfc77154",
+    "turns": [
+     [
+      0.0,
+      4.666
+     ]
+    ]
    }
   },
   "s-ckhwqk:2": {
@@ -66,8 +93,6 @@
    "cues": [],
    "digest": "c927f7788c82",
    "engine": "irodori",
-   "kind": "tts",
-   "inputHash": "e7ce6b8b15473d356b3172351059ebdeb72432ecba0ce2dbebcefa3322995b54",
    "recipe": {
     "engine": "irodori",
     "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
@@ -78,6 +103,17 @@
     "seed": null,
     "dictionary": "97e68c938e29",
     "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "e7ce6b8b15473d356b3172351059ebdeb72432ecba0ce2dbebcefa3322995b54",
+   "timing": {
+    "sha256": "de276cdb85769eec13979b62d1814c99c1c37a525a4ed04855eee30942e2351f",
+    "turns": [
+     [
+      0.0,
+      4.641
+     ]
+    ]
    }
   },
   "s-ckhwqk:3": {
@@ -86,8 +122,6 @@
    "cues": [],
    "digest": "72c0ffeb68a7",
    "engine": "irodori",
-   "kind": "tts",
-   "inputHash": "c7f168f096e1c9a49f2cc2a63e962ee9372e341b7cfb30f79a602dceee3532de",
    "recipe": {
     "engine": "irodori",
     "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
@@ -98,6 +132,17 @@
     "seed": null,
     "dictionary": "97e68c938e29",
     "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "c7f168f096e1c9a49f2cc2a63e962ee9372e341b7cfb30f79a602dceee3532de",
+   "timing": {
+    "sha256": "d0957c6c1e9b66a43ab6fe6a696d8e5951f05abc33b7bef4e662c73c9d8fb69c",
+    "turns": [
+     [
+      0.0,
+      3.777
+     ]
+    ]
    }
   },
   "s-ckhwqk:4": {
@@ -106,8 +151,6 @@
    "cues": [],
    "digest": "f2032f5bd579",
    "engine": "irodori",
-   "kind": "tts",
-   "inputHash": "e9611cb349b1cfd6c5f0c049d11ec40c9b513620ff291b7daed8a2270db234ae",
    "recipe": {
     "engine": "irodori",
     "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
@@ -118,6 +161,17 @@
     "seed": null,
     "dictionary": "97e68c938e29",
     "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "e9611cb349b1cfd6c5f0c049d11ec40c9b513620ff291b7daed8a2270db234ae",
+   "timing": {
+    "sha256": "95a7da7a051eb11bcb9247fadba8eefa1df24b35dbc02c5332afbab4e934f138",
+    "turns": [
+     [
+      0.0,
+      3.425
+     ]
+    ]
    }
   },
   "s-ckhwqk:concl": {
@@ -126,8 +180,6 @@
    "cues": [],
    "digest": "7f16cbd1ceaf",
    "engine": "irodori",
-   "kind": "tts",
-   "inputHash": "7c26b70624c847f078985ba46f2c71746941e6efc33c9dea3a510d2f33115630",
    "recipe": {
     "engine": "irodori",
     "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
@@ -138,6 +190,17 @@
     "seed": null,
     "dictionary": "97e68c938e29",
     "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "7c26b70624c847f078985ba46f2c71746941e6efc33c9dea3a510d2f33115630",
+   "timing": {
+    "sha256": "75972391c63533f0ade8065c6d437aa9defd0ea1cb75c20c0dab7ae921a661f9",
+    "turns": [
+     [
+      0.0,
+      3.362
+     ]
+    ]
    }
   },
   "s-ur3yxe:0": {
@@ -146,8 +209,6 @@
    "cues": [],
    "digest": "458e2f683b15",
    "engine": "irodori",
-   "kind": "tts",
-   "inputHash": "fbc3234ef9704b32cfa139809de55190d614bbd1bdbbed8755f704615c370c5a",
    "recipe": {
     "engine": "irodori",
     "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
@@ -158,6 +219,17 @@
     "seed": null,
     "dictionary": "97e68c938e29",
     "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "fbc3234ef9704b32cfa139809de55190d614bbd1bdbbed8755f704615c370c5a",
+   "timing": {
+    "sha256": "1ab1e617ffbc94d1524c5aa1f58d5a5e615ccec8bf498bb1565505e28b85b7c8",
+    "turns": [
+     [
+      0.0,
+      2.415
+     ]
+    ]
    }
   },
   "s-ur3yxe:1": {
@@ -166,8 +238,6 @@
    "cues": [],
    "digest": "3718f78369c6",
    "engine": "irodori",
-   "kind": "tts",
-   "inputHash": "f89b2225d56ea22b4598a5f44da14eb0d3adba0d890bcea3bef1910fcc9228b3",
    "recipe": {
     "engine": "irodori",
     "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
@@ -178,6 +248,17 @@
     "seed": null,
     "dictionary": "97e68c938e29",
     "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "f89b2225d56ea22b4598a5f44da14eb0d3adba0d890bcea3bef1910fcc9228b3",
+   "timing": {
+    "sha256": "1aced8b4be7f8d36cbc53a8c3a2b380f8c48d836d071d017e4110cb90384a3a4",
+    "turns": [
+     [
+      0.0,
+      2.54
+     ]
+    ]
    }
   },
   "s-ur3yxe:2": {
@@ -186,8 +267,6 @@
    "cues": [],
    "digest": "cc405ed0c4b6",
    "engine": "irodori",
-   "kind": "tts",
-   "inputHash": "3d41d4d72ac946f0badd38321ddb0f057c83a38ff78add93f3cbde2a7814ddc3",
    "recipe": {
     "engine": "irodori",
     "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
@@ -198,6 +277,17 @@
     "seed": null,
     "dictionary": "97e68c938e29",
     "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "3d41d4d72ac946f0badd38321ddb0f057c83a38ff78add93f3cbde2a7814ddc3",
+   "timing": {
+    "sha256": "d96ec15b4302b2cddc21119c78e3530aeb2a06b19a845a537d08847d58fbe4f5",
+    "turns": [
+     [
+      0.0,
+      2.424
+     ]
+    ]
    }
   },
   "s-ur3yxe:3": {
@@ -206,8 +296,6 @@
    "cues": [],
    "digest": "fe030769d12e",
    "engine": "irodori",
-   "kind": "tts",
-   "inputHash": "95ae4a25e942dc360a7667cdf918335a385c2c5b1d68e0ece3069fe0ae617236",
    "recipe": {
     "engine": "irodori",
     "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
@@ -218,6 +306,17 @@
     "seed": null,
     "dictionary": "97e68c938e29",
     "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "95ae4a25e942dc360a7667cdf918335a385c2c5b1d68e0ece3069fe0ae617236",
+   "timing": {
+    "sha256": "687ec6b1f4b19d06daff284cdce33b97b2cc093969ad7d1f8242e142cf3bcb55",
+    "turns": [
+     [
+      0.0,
+      2.484
+     ]
+    ]
    }
   },
   "s-ur3yxe:4": {
@@ -226,8 +325,6 @@
    "cues": [],
    "digest": "e26dec1895d0",
    "engine": "irodori",
-   "kind": "tts",
-   "inputHash": "bc7e047af8b9d0e71cc0c6a0e5331304e59975edd4a584b15ee1b6a2b9fd3129",
    "recipe": {
     "engine": "irodori",
     "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
@@ -238,6 +335,17 @@
     "seed": null,
     "dictionary": "97e68c938e29",
     "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "bc7e047af8b9d0e71cc0c6a0e5331304e59975edd4a584b15ee1b6a2b9fd3129",
+   "timing": {
+    "sha256": "b8737aefb13a248d8f3df3b6c1778e3a683fbc0dc4eb17e95df3d39ec1ef3c62",
+    "turns": [
+     [
+      0.0,
+      4.094
+     ]
+    ]
    }
   },
   "s-ur3yxe:5": {
@@ -246,8 +354,6 @@
    "cues": [],
    "digest": "73fdeddda878",
    "engine": "irodori",
-   "kind": "tts",
-   "inputHash": "2b0fa88858c94dd9db3f5633408f1cfc334623ea8fa2947c80e4401882ef39a5",
    "recipe": {
     "engine": "irodori",
     "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
@@ -258,6 +364,46 @@
     "seed": null,
     "dictionary": "97e68c938e29",
     "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "2b0fa88858c94dd9db3f5633408f1cfc334623ea8fa2947c80e4401882ef39a5",
+   "timing": {
+    "sha256": "d55b31086bb0eb7082e844e2dc27ddc0a88501068fb0705bf35f8b78478af1a3",
+    "turns": [
+     [
+      0.0,
+      2.081
+     ]
+    ]
+   }
+  },
+  "s-ur3yxe:6": {
+   "file": "seg_886c2ec30c24.m4a",
+   "dur": 5.435,
+   "cues": [],
+   "digest": "886c2ec30c24",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "22784a7249fddaa141e4360e98e9c0900525d8eb157e0f6cd239a2e42ca663a3",
+   "timing": {
+    "sha256": "ef44ef2c346cce098d096f3d22ab617fdaf4828de939af32b02f72314f055180",
+    "turns": [
+     [
+      0.0,
+      5.435
+     ]
+    ]
    }
   },
   "s-ur3yxe:concl": {
@@ -266,8 +412,6 @@
    "cues": [],
    "digest": "009c9f01b241",
    "engine": "irodori",
-   "kind": "tts",
-   "inputHash": "e30d7e8a638abd531f30b172ee5ac3405d754376847bc364b06d1a26b46257a7",
    "recipe": {
     "engine": "irodori",
     "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
@@ -278,6 +422,17 @@
     "seed": null,
     "dictionary": "97e68c938e29",
     "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "e30d7e8a638abd531f30b172ee5ac3405d754376847bc364b06d1a26b46257a7",
+   "timing": {
+    "sha256": "c0e59898039a6344e6d2d9183055ba21489164e7e6e4fb54e3dde9069feb26b0",
+    "turns": [
+     [
+      0.0,
+      4.213
+     ]
+    ]
    }
   },
   "s-nrcj6y:0": {
@@ -286,8 +441,6 @@
    "cues": [],
    "digest": "5d606f44f6d2",
    "engine": "irodori",
-   "kind": "tts",
-   "inputHash": "e67dce57afdc420aab153da63a21fefa118542b928adce399325ba70f858e4ff",
    "recipe": {
     "engine": "irodori",
     "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
@@ -298,6 +451,17 @@
     "seed": null,
     "dictionary": "97e68c938e29",
     "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "e67dce57afdc420aab153da63a21fefa118542b928adce399325ba70f858e4ff",
+   "timing": {
+    "sha256": "c914643e14cb16838297647236cfa6561336f206d4e0c84698449b5884f13a91",
+    "turns": [
+     [
+      0.0,
+      2.666
+     ]
+    ]
    }
   },
   "s-nrcj6y:1": {
@@ -306,8 +470,6 @@
    "cues": [],
    "digest": "7b2db9e7807d",
    "engine": "irodori",
-   "kind": "tts",
-   "inputHash": "82470faab373403fffb847763df64ea1b7d8eb2b44255c814c28dc19d14b7fe0",
    "recipe": {
     "engine": "irodori",
     "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
@@ -318,6 +480,17 @@
     "seed": null,
     "dictionary": "97e68c938e29",
     "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "82470faab373403fffb847763df64ea1b7d8eb2b44255c814c28dc19d14b7fe0",
+   "timing": {
+    "sha256": "bd199dd781c18a38ead5d63df405d2fd9705286a732fa45f32544969f8507ee2",
+    "turns": [
+     [
+      0.0,
+      3.523
+     ]
+    ]
    }
   },
   "s-nrcj6y:2": {
@@ -326,8 +499,6 @@
    "cues": [],
    "digest": "89f45033b0ed",
    "engine": "irodori",
-   "kind": "tts",
-   "inputHash": "6f564e8196e745c41d9239fc6509a9c30445c0eb18d0fd6d341d9cb2b9057d75",
    "recipe": {
     "engine": "irodori",
     "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
@@ -338,6 +509,17 @@
     "seed": null,
     "dictionary": "97e68c938e29",
     "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "6f564e8196e745c41d9239fc6509a9c30445c0eb18d0fd6d341d9cb2b9057d75",
+   "timing": {
+    "sha256": "64176752f7b5eab5f926c1c5c7b9ab615eeae48441c7fad6d4d894cd37c6499d",
+    "turns": [
+     [
+      0.0,
+      5.282
+     ]
+    ]
    }
   },
   "s-nrcj6y:concl": {
@@ -346,8 +528,6 @@
    "cues": [],
    "digest": "e3f96b770a12",
    "engine": "irodori",
-   "kind": "tts",
-   "inputHash": "48566b00bcd5bc5079af0edeafe91cfc0dcb0030248d999a3cd5960c637a0d61",
    "recipe": {
     "engine": "irodori",
     "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
@@ -358,6 +538,17 @@
     "seed": null,
     "dictionary": "97e68c938e29",
     "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "48566b00bcd5bc5079af0edeafe91cfc0dcb0030248d999a3cd5960c637a0d61",
+   "timing": {
+    "sha256": "9e87199699398ee1cf2cf3ebaa06597bb0280b57b496a170f5b0513bc6e97632",
+    "turns": [
+     [
+      0.0,
+      2.705
+     ]
+    ]
    }
   },
   "s-slvt6k:0": {
@@ -366,8 +557,6 @@
    "cues": [],
    "digest": "dee3965b2ee6",
    "engine": "irodori",
-   "kind": "tts",
-   "inputHash": "0fc7d40b3ea0ab1090dec030bfa4fb352abe504b3ccd04053221c495bde2334f",
    "recipe": {
     "engine": "irodori",
     "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
@@ -378,6 +567,17 @@
     "seed": null,
     "dictionary": "97e68c938e29",
     "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "0fc7d40b3ea0ab1090dec030bfa4fb352abe504b3ccd04053221c495bde2334f",
+   "timing": {
+    "sha256": "0bac5bb27e5e7f15f780803ea0fa184af49813c6ba099bd7afe3701fd8df560a",
+    "turns": [
+     [
+      0.0,
+      2.835
+     ]
+    ]
    }
   },
   "s-slvt6k:1": {
@@ -386,8 +586,6 @@
    "cues": [],
    "digest": "2050f1b16ca5",
    "engine": "irodori",
-   "kind": "tts",
-   "inputHash": "15ba6b730cefcfbad93434ad9bce1ee69d42cafe972c376e1d98681ab8039723",
    "recipe": {
     "engine": "irodori",
     "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
@@ -398,6 +596,17 @@
     "seed": null,
     "dictionary": "97e68c938e29",
     "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "15ba6b730cefcfbad93434ad9bce1ee69d42cafe972c376e1d98681ab8039723",
+   "timing": {
+    "sha256": "72833ddfc0b71279de356dd3142e09e6e4aea7f508eddcd47f168aecdf10e012",
+    "turns": [
+     [
+      0.0,
+      2.798
+     ]
+    ]
    }
   },
   "s-slvt6k:2": {
@@ -406,8 +615,6 @@
    "cues": [],
    "digest": "24496d70d7ec",
    "engine": "irodori",
-   "kind": "tts",
-   "inputHash": "b79ae4434ba551bb4d434fdf3e2bd7f0c8cc8ed28acc85c6307e26be7c9d1042",
    "recipe": {
     "engine": "irodori",
     "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
@@ -418,6 +625,17 @@
     "seed": null,
     "dictionary": "97e68c938e29",
     "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "b79ae4434ba551bb4d434fdf3e2bd7f0c8cc8ed28acc85c6307e26be7c9d1042",
+   "timing": {
+    "sha256": "82493655a4c431ff0a512d3de8ebc81d47a419e6f55776ecf239496fd180bb25",
+    "turns": [
+     [
+      0.0,
+      4.999
+     ]
+    ]
    }
   },
   "s-slvt6k:3": {
@@ -426,8 +644,6 @@
    "cues": [],
    "digest": "7498d2a761ca",
    "engine": "irodori",
-   "kind": "tts",
-   "inputHash": "dea9db024dfc90965753c1b8a0d4691fe835c41e310042b03cc9bc3c4648dfba",
    "recipe": {
     "engine": "irodori",
     "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
@@ -438,6 +654,17 @@
     "seed": null,
     "dictionary": "97e68c938e29",
     "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "dea9db024dfc90965753c1b8a0d4691fe835c41e310042b03cc9bc3c4648dfba",
+   "timing": {
+    "sha256": "af702c9834ef727b5f8e70416e3bb81a1c1120fe7848a6c57bb1786f4796063f",
+    "turns": [
+     [
+      0.0,
+      4.155
+     ]
+    ]
    }
   },
   "s-slvt6k:concl": {
@@ -446,8 +673,6 @@
    "cues": [],
    "digest": "7ee4e064ac79",
    "engine": "irodori",
-   "kind": "tts",
-   "inputHash": "0bdb6278c6d031c7ccdaf0194048ecba3199e06f795042f83eb76f35c565436b",
    "recipe": {
     "engine": "irodori",
     "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
@@ -458,6 +683,249 @@
     "seed": null,
     "dictionary": "97e68c938e29",
     "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "0bdb6278c6d031c7ccdaf0194048ecba3199e06f795042f83eb76f35c565436b",
+   "timing": {
+    "sha256": "6ab8463e336fe39f77180601ab1117f4d2d930f65948924cfd4c8bebbfedd32e",
+    "turns": [
+     [
+      0.0,
+      3.282
+     ]
+    ]
+   }
+  },
+  "s-54s534:0": {
+   "file": "seg_73ae07083acc.m4a",
+   "dur": 3.544,
+   "cues": [],
+   "digest": "73ae07083acc",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "e0ab07e6e88227853296d04223dabf1106baa79da52ab934f2fa75ad878eee45",
+   "timing": {
+    "sha256": "4e95544799ce6cb157baa295381b360f80ebbc3443a9145431d12df4b84ea6a3",
+    "turns": [
+     [
+      0.0,
+      3.544
+     ]
+    ]
+   }
+  },
+  "s-54s534:1": {
+   "file": "seg_5b234d54b5c9.m4a",
+   "dur": 6.467,
+   "cues": [],
+   "digest": "5b234d54b5c9",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "9aa237bb37b41e82bea3de01738551b072531fb1090926fac3c4acd04a80acbd",
+   "timing": {
+    "sha256": "a8b183ced6102685365061728ef894848bddea4b5ff49440413471145e53547c",
+    "turns": [
+     [
+      0.0,
+      6.467
+     ]
+    ]
+   }
+  },
+  "s-54s534:2": {
+   "file": "seg_1b2ab762e5a1.m4a",
+   "dur": 6.134,
+   "cues": [],
+   "digest": "1b2ab762e5a1",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "829153bfa176c969f6ec4d4e4863af8f2f4fe5eeebf8805987e66780a449ac14",
+   "timing": {
+    "sha256": "a697e865341dadea3e77c63e3a278a4545bb5e87d2ab6ab5f4c2eb57356720c7",
+    "turns": [
+     [
+      0.0,
+      6.134
+     ]
+    ]
+   }
+  },
+  "s-54s534:concl": {
+   "file": "seg_2ff3b1a00941.m4a",
+   "dur": 2.753,
+   "cues": [],
+   "digest": "2ff3b1a00941",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "7f1b789b00abc6889a3c368a233bf6f926daec918a5c78e002a5bc514830590e",
+   "timing": {
+    "sha256": "304a3adeb2d097189dd1a0e52494a97ee99423762f3233bc788a237f4d5ae800",
+    "turns": [
+     [
+      0.0,
+      2.753
+     ]
+    ]
+   }
+  },
+  "s-hxqouy:0": {
+   "file": "seg_aa4853100ca9.m4a",
+   "dur": 3.854,
+   "cues": [],
+   "digest": "aa4853100ca9",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "1771f4c9031e1ce2d831711a1e1a52337a213da39463b715d6a01e4fe99c30e7",
+   "timing": {
+    "sha256": "5ce6ab985577674fc643c2ccbf5c8ccd8c24f50189ca4ac352d10c1ddbf3ba95",
+    "turns": [
+     [
+      0.0,
+      3.854
+     ]
+    ]
+   }
+  },
+  "s-hxqouy:1": {
+   "file": "seg_a57672e6b48a.m4a",
+   "dur": 4.117,
+   "cues": [],
+   "digest": "a57672e6b48a",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "12dd06fa31b2e9bf4285012e57a02c1f9f030b5f8a8cb16c3c7d627360002881",
+   "timing": {
+    "sha256": "6987b415b1999c3c33b88859df4ae04c6852a1a1019dca098f7953aad3871b98",
+    "turns": [
+     [
+      0.0,
+      4.117
+     ]
+    ]
+   }
+  },
+  "s-hxqouy:2": {
+   "file": "seg_7c8f9ebf3b9f.m4a",
+   "dur": 4.902,
+   "cues": [],
+   "digest": "7c8f9ebf3b9f",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "fdcbe0e3549922e918e7c00feade02540246977abe16b5d6a17b1a2a24eded3a",
+   "timing": {
+    "sha256": "c1c708e27a5e30e8f422350f024202b30e2c6be4f92060360d97f94f2e2ce3a9",
+    "turns": [
+     [
+      0.0,
+      4.902
+     ]
+    ]
+   }
+  },
+  "s-hxqouy:concl": {
+   "file": "seg_9ccc62a38b0a.m4a",
+   "dur": 3.34,
+   "cues": [],
+   "digest": "9ccc62a38b0a",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "50a5ae2fec9c05b1165dd275c75f904240b97a3225784f7f60bc962fb0c72a2c",
+   "timing": {
+    "sha256": "98637f66838f95a2d664fa4162c75a6d056b09855f9141b6af1653769983560f",
+    "turns": [
+     [
+      0.0,
+      3.34
+     ]
+    ]
    }
   },
   "s-zlrt3p:0": {
@@ -466,8 +934,6 @@
    "cues": [],
    "digest": "d665253facc4",
    "engine": "irodori",
-   "kind": "tts",
-   "inputHash": "34531d14bf43309a87e9561d691dced27709ddff70571f7751752923e279170c",
    "recipe": {
     "engine": "irodori",
     "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
@@ -478,6 +944,17 @@
     "seed": null,
     "dictionary": "97e68c938e29",
     "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "34531d14bf43309a87e9561d691dced27709ddff70571f7751752923e279170c",
+   "timing": {
+    "sha256": "f71e4d9c05dcd9b48593a1190d024e8a46009327f4e6bc59f47a10579cbdec65",
+    "turns": [
+     [
+      0.0,
+      1.968
+     ]
+    ]
    }
   },
   "s-zlrt3p:1": {
@@ -486,8 +963,6 @@
    "cues": [],
    "digest": "93ec298210e1",
    "engine": "irodori",
-   "kind": "tts",
-   "inputHash": "6f28a6b4a49bf9d1672fdbd3a201bb48c993a0d62032cafd2911f1d4df2bbdb7",
    "recipe": {
     "engine": "irodori",
     "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
@@ -498,6 +973,17 @@
     "seed": null,
     "dictionary": "97e68c938e29",
     "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "6f28a6b4a49bf9d1672fdbd3a201bb48c993a0d62032cafd2911f1d4df2bbdb7",
+   "timing": {
+    "sha256": "4a513832a83879173ff13acacf610ed626d98efc9cb32d4336666f414540d637",
+    "turns": [
+     [
+      0.0,
+      2.624
+     ]
+    ]
    }
   },
   "s-zlrt3p:2": {
@@ -506,8 +992,6 @@
    "cues": [],
    "digest": "424472f37580",
    "engine": "irodori",
-   "kind": "tts",
-   "inputHash": "62216dd0287ce133a6ed929496f460ac1f60ea0ccc4ff41f7b0f650aaaf75ec6",
    "recipe": {
     "engine": "irodori",
     "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
@@ -518,6 +1002,17 @@
     "seed": null,
     "dictionary": "97e68c938e29",
     "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "62216dd0287ce133a6ed929496f460ac1f60ea0ccc4ff41f7b0f650aaaf75ec6",
+   "timing": {
+    "sha256": "ee27dd6418c25bc17d08835994185e1d1c2a2962b98b029dd1c18f7042437bbf",
+    "turns": [
+     [
+      0.0,
+      3.038
+     ]
+    ]
    }
   },
   "s-zlrt3p:concl": {
@@ -526,8 +1021,6 @@
    "cues": [],
    "digest": "76db39983f90",
    "engine": "irodori",
-   "kind": "tts",
-   "inputHash": "33cec424747d1a3037a1a175e202b5bd6c8cc176dd96e9a9747b87ac7c1844c4",
    "recipe": {
     "engine": "irodori",
     "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
@@ -538,6 +1031,17 @@
     "seed": null,
     "dictionary": "97e68c938e29",
     "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "33cec424747d1a3037a1a175e202b5bd6c8cc176dd96e9a9747b87ac7c1844c4",
+   "timing": {
+    "sha256": "4d6c43eb8b8f4fb7215d64cda02f53c7dadf812fb3ba3604f31057b56438bcb4",
+    "turns": [
+     [
+      0.0,
+      2.652
+     ]
+    ]
    }
   },
   "s-yctwzb:0": {
@@ -546,8 +1050,6 @@
    "cues": [],
    "digest": "4360b00f0577",
    "engine": "irodori",
-   "kind": "tts",
-   "inputHash": "770e51e64cfac3fc7474a0f3ff25e6a462ac9159f01d0b0678e40240a0fc014b",
    "recipe": {
     "engine": "irodori",
     "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
@@ -558,6 +1060,17 @@
     "seed": null,
     "dictionary": "97e68c938e29",
     "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "770e51e64cfac3fc7474a0f3ff25e6a462ac9159f01d0b0678e40240a0fc014b",
+   "timing": {
+    "sha256": "6c1142b91c6102bc2635b7aaeea52766ef4bf6770f766ef78e3bd4571435e125",
+    "turns": [
+     [
+      0.0,
+      2.835
+     ]
+    ]
    }
   },
   "s-yctwzb:1": {
@@ -566,8 +1079,6 @@
    "cues": [],
    "digest": "b8d7e5b5db4d",
    "engine": "irodori",
-   "kind": "tts",
-   "inputHash": "152c6f175bf3fdf492568e56e7271e3595a3d581c9f8b50eb5b212fe23cdb0b8",
    "recipe": {
     "engine": "irodori",
     "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
@@ -578,6 +1089,17 @@
     "seed": null,
     "dictionary": "97e68c938e29",
     "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "152c6f175bf3fdf492568e56e7271e3595a3d581c9f8b50eb5b212fe23cdb0b8",
+   "timing": {
+    "sha256": "42d32b8f3a45963b28fa8ea9e532f5650ef56f84d4db4b55ccb50a1542e973f3",
+    "turns": [
+     [
+      0.0,
+      5.681
+     ]
+    ]
    }
   },
   "s-yctwzb:2": {
@@ -586,8 +1108,6 @@
    "cues": [],
    "digest": "31a70be361c2",
    "engine": "irodori",
-   "kind": "tts",
-   "inputHash": "a28f48df1de2d84aea4cfac92b516b63a57d7458de3dbb3463898b130cbf3821",
    "recipe": {
     "engine": "irodori",
     "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
@@ -598,6 +1118,17 @@
     "seed": null,
     "dictionary": "97e68c938e29",
     "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "a28f48df1de2d84aea4cfac92b516b63a57d7458de3dbb3463898b130cbf3821",
+   "timing": {
+    "sha256": "af73fa3fa6df6e239315941a232f178491d6b57b1500f592cc10fe9661872e5e",
+    "turns": [
+     [
+      0.0,
+      2.152
+     ]
+    ]
    }
   },
   "s-yctwzb:concl": {
@@ -606,8 +1137,6 @@
    "cues": [],
    "digest": "e7a70810e24d",
    "engine": "irodori",
-   "kind": "tts",
-   "inputHash": "70b099e3e07186e539376bdef16ef63f56d70578b2f3e05d3eca5a73036c665f",
    "recipe": {
     "engine": "irodori",
     "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
@@ -618,6 +1147,336 @@
     "seed": null,
     "dictionary": "97e68c938e29",
     "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "70b099e3e07186e539376bdef16ef63f56d70578b2f3e05d3eca5a73036c665f",
+   "timing": {
+    "sha256": "a278064f2e3b43064d047b34eb7be8648ba554126f064cc25d90213d25d2da12",
+    "turns": [
+     [
+      0.0,
+      2.803
+     ]
+    ]
+   }
+  },
+  "s-urllj7:0": {
+   "file": "seg_c9e00119d02b.m4a",
+   "dur": 12.352,
+   "cues": [],
+   "digest": "c9e00119d02b",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "daf9dc8e456feb8df25a8a6780c8ff1bf3470471f563bae2b85a8cb7b229e8e9",
+   "timing": {
+    "sha256": "8e283e6d09f0c4a36eb3736785c8387f1412b1e4d47bba465abdca18786c8433",
+    "turns": [
+     [
+      0.0,
+      12.352
+     ]
+    ]
+   }
+  },
+  "s-urllj7:1": {
+   "file": "seg_2461f8b4892c.m4a",
+   "dur": 4.062,
+   "cues": [],
+   "digest": "2461f8b4892c",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "1b007c825b886a1204234536dd9fa8fcc818b98c85583ae897b8aa82f224b118",
+   "timing": {
+    "sha256": "5c3981c6d192d1732baf8ba5718f471a4f839e34515035dcff4b71788e65c7b5",
+    "turns": [
+     [
+      0.0,
+      4.062
+     ]
+    ]
+   }
+  },
+  "s-urllj7:2": {
+   "file": "seg_dd2725d675c9.m4a",
+   "dur": 3.108,
+   "cues": [],
+   "digest": "dd2725d675c9",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "23f4fe6b07652938bf405ff936123fbdc50cc85a3d90ba4baae7836eb1b36c99",
+   "timing": {
+    "sha256": "0638deed601298eb70f2277c8c738fe85e581af4dde320a3311409b7306dd21c",
+    "turns": [
+     [
+      0.0,
+      3.108
+     ]
+    ]
+   }
+  },
+  "s-urllj7:3": {
+   "file": "seg_b4c2f88bb22a.m4a",
+   "dur": 6.024,
+   "cues": [],
+   "digest": "b4c2f88bb22a",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "b1bc08b710939b495e6327079b2211bb9748b995c8e268f7195888af3e09f20c",
+   "timing": {
+    "sha256": "9aa22b7eba23549eb9951a1de15ed2045710bd233d04e059e75eca9deec19c96",
+    "turns": [
+     [
+      0.0,
+      6.024
+     ]
+    ]
+   }
+  },
+  "s-urllj7:4": {
+   "file": "seg_04486a044973.m4a",
+   "dur": 3.443,
+   "cues": [],
+   "digest": "04486a044973",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "833d096663d07f4dbd56e63da0617e1dea05f3d2afc56dc738ad7de25294980a",
+   "timing": {
+    "sha256": "91a765a6b1616821e0235ee63c9471e08db9a7cd4a3d25d2ade47ca3e1d88a16",
+    "turns": [
+     [
+      0.0,
+      3.443
+     ]
+    ]
+   }
+  },
+  "s-urllj7:concl": {
+   "file": "seg_cd1dd22bf597.m4a",
+   "dur": 5.399,
+   "cues": [],
+   "digest": "cd1dd22bf597",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "1519f42455915e5a197146561561bbd39b0dc65211e3abe4105bec65049f442e",
+   "timing": {
+    "sha256": "a0527b709b4c0c587a31f0e6ce97ba98bf86745d6bb825ccf9cf76d1630d9efa",
+    "turns": [
+     [
+      0.0,
+      5.399
+     ]
+    ]
+   }
+  },
+  "s-b7hfcy:0": {
+   "file": "seg_1d639702c2e7.m4a",
+   "dur": 3.365,
+   "cues": [],
+   "digest": "1d639702c2e7",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "7c4c3af12e204e545de94fd77aeee2f8a0e8c02e62b58817297dcefc5c1f6e16",
+   "timing": {
+    "sha256": "6e5754a739d8ec48b7a4515787acd4c3db7718a2385f614e625d222917d5c7be",
+    "turns": [
+     [
+      0.0,
+      3.365
+     ]
+    ]
+   }
+  },
+  "s-b7hfcy:1": {
+   "file": "seg_9facf545bc29.m4a",
+   "dur": 3.612,
+   "cues": [],
+   "digest": "9facf545bc29",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "6a1cd15fdf97a39d6c732c4c003b91dce6fc58769f9f28bae9def7abd82d1774",
+   "timing": {
+    "sha256": "e2ff7a123b29988c09a340d24f4edb47f4672ff5db67414c991c8fa14e6a1cad",
+    "turns": [
+     [
+      0.0,
+      3.612
+     ]
+    ]
+   }
+  },
+  "s-b7hfcy:2": {
+   "file": "seg_e1b809654909.m4a",
+   "dur": 4.062,
+   "cues": [],
+   "digest": "e1b809654909",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "6031ad55850ae7d629475c0bed8fb279bdd481d57d36d9d3b735e1a3d97f92d2",
+   "timing": {
+    "sha256": "5bd08b7b9ecf19f00fabd0b06bd34d6f14a71eaa22fb177686ddc90666c734bf",
+    "turns": [
+     [
+      0.0,
+      4.062
+     ]
+    ]
+   }
+  },
+  "s-b7hfcy:3": {
+   "file": "seg_dc3ddc38df66.m4a",
+   "dur": 3.059,
+   "cues": [],
+   "digest": "dc3ddc38df66",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "210a0055d2dcd25f500e216ad42f49a31d8b06e7642c1254a2b5b924ef9dd3ad",
+   "timing": {
+    "sha256": "d0a3e9d6882100c7fcedea8bd8561125bb81d37def2c7ebc7babb6ee1df64070",
+    "turns": [
+     [
+      0.0,
+      3.059
+     ]
+    ]
+   }
+  },
+  "s-b7hfcy:concl": {
+   "file": "seg_6aa311685e9c.m4a",
+   "dur": 3.297,
+   "cues": [],
+   "digest": "6aa311685e9c",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "f2011deeabf167cb5f272b656dd1c94f8bf022c9957e69a87a976532803bd5b9",
+   "timing": {
+    "sha256": "cf4ef2b2226c3a47902446e81978df7f4dd0af6d64e0f016c787565b4e8ea820",
+    "turns": [
+     [
+      0.0,
+      3.297
+     ]
+    ]
    }
   },
   "s-avfd2c:0": {
@@ -626,8 +1485,6 @@
    "cues": [],
    "digest": "9e3a26c2c509",
    "engine": "irodori",
-   "kind": "tts",
-   "inputHash": "153ee529a395d42deb36f5c176ae7aeab05b48f094e8a14007097fccd802e0e4",
    "recipe": {
     "engine": "irodori",
     "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
@@ -638,6 +1495,17 @@
     "seed": null,
     "dictionary": "97e68c938e29",
     "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "153ee529a395d42deb36f5c176ae7aeab05b48f094e8a14007097fccd802e0e4",
+   "timing": {
+    "sha256": "4a9d9a45d51da7ea7dd2456f34eacc7db81c1a2890bb4fbc0a9163081bcfebba",
+    "turns": [
+     [
+      0.0,
+      4.468
+     ]
+    ]
    }
   },
   "s-avfd2c:1": {
@@ -646,8 +1514,6 @@
    "cues": [],
    "digest": "8a3fa1dc42db",
    "engine": "irodori",
-   "kind": "tts",
-   "inputHash": "c7c00f84f4cf20363919f92f31b570ea2c52c31e983f5f70579ea92fa26f9478",
    "recipe": {
     "engine": "irodori",
     "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
@@ -658,6 +1524,17 @@
     "seed": null,
     "dictionary": "97e68c938e29",
     "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "c7c00f84f4cf20363919f92f31b570ea2c52c31e983f5f70579ea92fa26f9478",
+   "timing": {
+    "sha256": "07678ba699c6365e19c81127dd9d5b8fd57ea12f7a5103b08b8b732cdfebfe29",
+    "turns": [
+     [
+      0.0,
+      3.573
+     ]
+    ]
    }
   },
   "s-avfd2c:2": {
@@ -666,8 +1543,6 @@
    "cues": [],
    "digest": "9532fd81ae56",
    "engine": "irodori",
-   "kind": "tts",
-   "inputHash": "11c9c70531889441f5a27d8efcbac6a62c33cbc4eaae3a4f9d5246d142980c06",
    "recipe": {
     "engine": "irodori",
     "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
@@ -678,6 +1553,17 @@
     "seed": null,
     "dictionary": "97e68c938e29",
     "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "11c9c70531889441f5a27d8efcbac6a62c33cbc4eaae3a4f9d5246d142980c06",
+   "timing": {
+    "sha256": "e967faee5e10696bace982f9756ef0757b5ad8620084fbe527175cec1647c239",
+    "turns": [
+     [
+      0.0,
+      1.983
+     ]
+    ]
    }
   },
   "s-avfd2c:3": {
@@ -686,8 +1572,6 @@
    "cues": [],
    "digest": "d69bfdf325e4",
    "engine": "irodori",
-   "kind": "tts",
-   "inputHash": "74141534f61362a548581a55bcfebb6a4f1b3e78acc3f8624c9e719109a6ec61",
    "recipe": {
     "engine": "irodori",
     "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
@@ -698,6 +1582,17 @@
     "seed": null,
     "dictionary": "97e68c938e29",
     "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "74141534f61362a548581a55bcfebb6a4f1b3e78acc3f8624c9e719109a6ec61",
+   "timing": {
+    "sha256": "74586f461acc0c6f7778f9516bf975df6448409e0d2f3b54108e170a3096352e",
+    "turns": [
+     [
+      0.0,
+      4.022
+     ]
+    ]
    }
   },
   "s-avfd2c:concl": {
@@ -706,8 +1601,6 @@
    "cues": [],
    "digest": "730384751356",
    "engine": "irodori",
-   "kind": "tts",
-   "inputHash": "3d487d9051dd189ac9b87722165fa6b561a65f14a07d618f3388cbdd35ae056b",
    "recipe": {
     "engine": "irodori",
     "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
@@ -718,6 +1611,17 @@
     "seed": null,
     "dictionary": "97e68c938e29",
     "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "3d487d9051dd189ac9b87722165fa6b561a65f14a07d618f3388cbdd35ae056b",
+   "timing": {
+    "sha256": "96235ed3ad4b2d971e253511087cf81f09ae0dac345752cf2cf8246f346da284",
+    "turns": [
+     [
+      0.0,
+      2.721
+     ]
+    ]
    }
   },
   "s-qhhvup:0": {
@@ -726,8 +1630,6 @@
    "cues": [],
    "digest": "502c140f632d",
    "engine": "irodori",
-   "kind": "tts",
-   "inputHash": "28c19f17671d0b238e45db09b5068b175bae4c9b59b5edad02bc4f32374f4b3b",
    "recipe": {
     "engine": "irodori",
     "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
@@ -738,6 +1640,17 @@
     "seed": null,
     "dictionary": "97e68c938e29",
     "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "28c19f17671d0b238e45db09b5068b175bae4c9b59b5edad02bc4f32374f4b3b",
+   "timing": {
+    "sha256": "6b30e6a60ec752813f5c30c12268e49ae3bfb1413a3667c7348c78fc6a527bf2",
+    "turns": [
+     [
+      0.0,
+      2.364
+     ]
+    ]
    }
   },
   "s-qhhvup:1": {
@@ -746,8 +1659,6 @@
    "cues": [],
    "digest": "90df5a3434bf",
    "engine": "irodori",
-   "kind": "tts",
-   "inputHash": "38e14dd7d93f866d999e57d3323548fffb74eea659ab4e182ac25d1475d69b73",
    "recipe": {
     "engine": "irodori",
     "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
@@ -758,6 +1669,17 @@
     "seed": null,
     "dictionary": "97e68c938e29",
     "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "38e14dd7d93f866d999e57d3323548fffb74eea659ab4e182ac25d1475d69b73",
+   "timing": {
+    "sha256": "52f6dac42111fd69243de135c298a19a68cac037f780d400d35f80a4a020730c",
+    "turns": [
+     [
+      0.0,
+      6.637
+     ]
+    ]
    }
   },
   "s-qhhvup:2": {
@@ -766,8 +1688,6 @@
    "cues": [],
    "digest": "d5337c66b8ae",
    "engine": "irodori",
-   "kind": "tts",
-   "inputHash": "64fa60a865a03d6abe78cc1571009297013b75e5a5966957cdc22039f6485496",
    "recipe": {
     "engine": "irodori",
     "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
@@ -778,6 +1698,17 @@
     "seed": null,
     "dictionary": "97e68c938e29",
     "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "64fa60a865a03d6abe78cc1571009297013b75e5a5966957cdc22039f6485496",
+   "timing": {
+    "sha256": "b128c2ab98325cb02149027f2902348a623271cde0c7f9458431fbabd8c6fb59",
+    "turns": [
+     [
+      0.0,
+      4.283
+     ]
+    ]
    }
   },
   "s-qhhvup:concl": {
@@ -786,8 +1717,6 @@
    "cues": [],
    "digest": "12a4be7f307b",
    "engine": "irodori",
-   "kind": "tts",
-   "inputHash": "dd7ea0ed024b260d7286b67f322da914483237f165dc49477c753ce817665b35",
    "recipe": {
     "engine": "irodori",
     "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
@@ -798,6 +1727,17 @@
     "seed": null,
     "dictionary": "97e68c938e29",
     "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "dd7ea0ed024b260d7286b67f322da914483237f165dc49477c753ce817665b35",
+   "timing": {
+    "sha256": "13637f5ae8ac6791fecc5e46f88adebee1cb8c33e03e7ffbdda2e11e4c919a4b",
+    "turns": [
+     [
+      0.0,
+      2.562
+     ]
+    ]
    }
   },
   "s-cbxpul:0": {
@@ -806,8 +1746,6 @@
    "cues": [],
    "digest": "75cebccdce17",
    "engine": "irodori",
-   "kind": "tts",
-   "inputHash": "5f5dc82dc97ba295ed286fced83d9984ecddbcd1b06cf1ca1129bf47bc413ef7",
    "recipe": {
     "engine": "irodori",
     "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
@@ -818,6 +1756,17 @@
     "seed": null,
     "dictionary": "97e68c938e29",
     "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "5f5dc82dc97ba295ed286fced83d9984ecddbcd1b06cf1ca1129bf47bc413ef7",
+   "timing": {
+    "sha256": "b7593c8a3afd35251d5d503e79d78bc4f3d97968727b0974f41d50e54ce1f8e0",
+    "turns": [
+     [
+      0.0,
+      2.804
+     ]
+    ]
    }
   },
   "s-cbxpul:1": {
@@ -826,8 +1775,6 @@
    "cues": [],
    "digest": "36763d6fa2aa",
    "engine": "irodori",
-   "kind": "tts",
-   "inputHash": "e5253f4432278156331b6909d6cf5a580f8777112dfebe61ce081fd0df439b19",
    "recipe": {
     "engine": "irodori",
     "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
@@ -838,6 +1785,17 @@
     "seed": null,
     "dictionary": "97e68c938e29",
     "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "e5253f4432278156331b6909d6cf5a580f8777112dfebe61ce081fd0df439b19",
+   "timing": {
+    "sha256": "8d046b55314ddc6af1d2eb157bd880a97db2c245c1ff1cd14fcd8f18acabbbfe",
+    "turns": [
+     [
+      0.0,
+      2.292
+     ]
+    ]
    }
   },
   "s-cbxpul:2": {
@@ -846,8 +1804,6 @@
    "cues": [],
    "digest": "1e0612136da9",
    "engine": "irodori",
-   "kind": "tts",
-   "inputHash": "e877d5abea4bb0ead57977314d6b820177f08ab3caf5c3646d5390bf48e2cc3a",
    "recipe": {
     "engine": "irodori",
     "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
@@ -858,6 +1814,17 @@
     "seed": null,
     "dictionary": "97e68c938e29",
     "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "e877d5abea4bb0ead57977314d6b820177f08ab3caf5c3646d5390bf48e2cc3a",
+   "timing": {
+    "sha256": "5a9de1d7afdf5da789f9a7546a7b3e896fef52165b672b5bc422d0b2220738a4",
+    "turns": [
+     [
+      0.0,
+      4.463
+     ]
+    ]
    }
   },
   "s-cbxpul:concl": {
@@ -866,8 +1833,6 @@
    "cues": [],
    "digest": "cbb75e2d3dc2",
    "engine": "irodori",
-   "kind": "tts",
-   "inputHash": "73364961d229b3c6159e20671233e96b39f2cb48854360d218b3c3c61621d867",
    "recipe": {
     "engine": "irodori",
     "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
@@ -878,6 +1843,336 @@
     "seed": null,
     "dictionary": "97e68c938e29",
     "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "73364961d229b3c6159e20671233e96b39f2cb48854360d218b3c3c61621d867",
+   "timing": {
+    "sha256": "9dcd10c6c578cf36ba19f4aff35749d56aab994a5474ec1329778f053bbd0316",
+    "turns": [
+     [
+      0.0,
+      3.562
+     ]
+    ]
+   }
+  },
+  "s-3y5gtd:0": {
+   "file": "seg_954d8c0c28c9.m4a",
+   "dur": 4.337,
+   "cues": [],
+   "digest": "954d8c0c28c9",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "9421aa67bb9fe0a4ed5f0207991078bba1e684e16122cbb64ca785bdf2cc4ca5",
+   "timing": {
+    "sha256": "011cae6e34d933913638ae95450977c211496663238fb4a00cebd97819be08fa",
+    "turns": [
+     [
+      0.0,
+      4.337
+     ]
+    ]
+   }
+  },
+  "s-3y5gtd:1": {
+   "file": "seg_71440e9aed8d.m4a",
+   "dur": 5.35,
+   "cues": [],
+   "digest": "71440e9aed8d",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "bf3edb54685bd28626fe3ff5b7d5ba3213525954d92c25e550488d88574c5ceb",
+   "timing": {
+    "sha256": "67ca5579ab4eb3e8685190541dc5c3fe8ebb28c051517acb44eea1bbdcfc5468",
+    "turns": [
+     [
+      0.0,
+      5.35
+     ]
+    ]
+   }
+  },
+  "s-3y5gtd:2": {
+   "file": "seg_0203f090a815.m4a",
+   "dur": 2.363,
+   "cues": [],
+   "digest": "0203f090a815",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "c5ed1a9fc9365823b80df00e7764fb3501cc1bbdf7e1124bd428568e322ea72a",
+   "timing": {
+    "sha256": "35a60f0b1508fd011c586cd1f19401c22ab26be9dea896ab3e2eec7fe8323ba8",
+    "turns": [
+     [
+      0.0,
+      2.363
+     ]
+    ]
+   }
+  },
+  "s-3y5gtd:3": {
+   "file": "seg_853a704a2bfe.m4a",
+   "dur": 3.817,
+   "cues": [],
+   "digest": "853a704a2bfe",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "e0269f1e930ae69fb452b3db6c8e54574aff16a752b76efb87bdd67b55d698c0",
+   "timing": {
+    "sha256": "4b773325c72073dccc3bd7ec37f628537f5f9eee6eb433d53d8ccb345cc4bfe4",
+    "turns": [
+     [
+      0.0,
+      3.817
+     ]
+    ]
+   }
+  },
+  "s-3y5gtd:4": {
+   "file": "seg_91f133b7a3f2.m4a",
+   "dur": 1.798,
+   "cues": [],
+   "digest": "91f133b7a3f2",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "62f0f97154b3c65a3fcfbba17b22a4976af813a92ae8c1f72522267a554bcd9a",
+   "timing": {
+    "sha256": "8874453c9dbbad8bba69d3c98b670ea510de84f82824cda0cfbd1c3115d5802e",
+    "turns": [
+     [
+      0.0,
+      1.798
+     ]
+    ]
+   }
+  },
+  "s-3y5gtd:concl": {
+   "file": "seg_92211aa84923.m4a",
+   "dur": 4.254,
+   "cues": [],
+   "digest": "92211aa84923",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "1e1aed8d13aa84050edd1658a8f85d2d9e052af8480483f4667fcbe825fcfb4a",
+   "timing": {
+    "sha256": "b76c7580391d6aafe508cee4e66b99b6e99ea724238494b58e694a1479b001f3",
+    "turns": [
+     [
+      0.0,
+      4.254
+     ]
+    ]
+   }
+  },
+  "s-nfffr6:0": {
+   "file": "seg_2014a11f2a8c.m4a",
+   "dur": 2.103,
+   "cues": [],
+   "digest": "2014a11f2a8c",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "ed5eb03c1f8530efd0d22ba7e7da59ea9736a1f056072900d97d4dfd7275b6ce",
+   "timing": {
+    "sha256": "fae4fc4ae56bfa9b53ce4dc534f27c2063dce90a43df9e3937a9f8e26ce41b10",
+    "turns": [
+     [
+      0.0,
+      2.103
+     ]
+    ]
+   }
+  },
+  "s-nfffr6:1": {
+   "file": "seg_5ac4417cc42c.m4a",
+   "dur": 4.062,
+   "cues": [],
+   "digest": "5ac4417cc42c",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "aaf34edff5747e952c7f450c56750610478f8714a7cc6f542f83638f32c5790a",
+   "timing": {
+    "sha256": "19ae8bd1d23454ad2b9b99c2da38d4e0186024aa045894093bf587e4ef161f2c",
+    "turns": [
+     [
+      0.0,
+      4.062
+     ]
+    ]
+   }
+  },
+  "s-nfffr6:2": {
+   "file": "seg_cf23120edbfc.m4a",
+   "dur": 3.154,
+   "cues": [],
+   "digest": "cf23120edbfc",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "d2d59bd38d16ce86c7f6b4fab89b084d25da72de6ffe4477a21d7900bc051cc1",
+   "timing": {
+    "sha256": "38594849113e1c597cb688f7683ae7f369e5fd2b5871eeb8e18f83e2bd220629",
+    "turns": [
+     [
+      0.0,
+      3.154
+     ]
+    ]
+   }
+  },
+  "s-nfffr6:3": {
+   "file": "seg_0f7fd0c218d7.m4a",
+   "dur": 4.762,
+   "cues": [],
+   "digest": "0f7fd0c218d7",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "e65f8191bf6a610cfba76fe016cce2ac5812492611d128a63711befbd97b1f8d",
+   "timing": {
+    "sha256": "f615cffe7abd8974b8a8afb339f29d5f00e83056365f24297d260785910efc45",
+    "turns": [
+     [
+      0.0,
+      4.762
+     ]
+    ]
+   }
+  },
+  "s-nfffr6:concl": {
+   "file": "seg_021e80da73cd.m4a",
+   "dur": 4.348,
+   "cues": [],
+   "digest": "021e80da73cd",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "34425159d99de1bb97c751878015c94985572fcdce4cc35b6a83daf84d2a91c7",
+   "timing": {
+    "sha256": "3972ee669e29e4bb9bd189a282b3c7af3f6ec208041fcb688f49814558ea5d4a",
+    "turns": [
+     [
+      0.0,
+      4.348
+     ]
+    ]
    }
   },
   "s-dr5ofq:0": {
@@ -886,8 +2181,6 @@
    "cues": [],
    "digest": "44ffc2b69eb7",
    "engine": "irodori",
-   "kind": "tts",
-   "inputHash": "e1ae7f9f7622939f4ad822ae4687d6a37d1d2c4b49e69368aa318363600194d4",
    "recipe": {
     "engine": "irodori",
     "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
@@ -898,6 +2191,17 @@
     "seed": null,
     "dictionary": "97e68c938e29",
     "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "e1ae7f9f7622939f4ad822ae4687d6a37d1d2c4b49e69368aa318363600194d4",
+   "timing": {
+    "sha256": "2c5aaf7b2c244f205e91973473518f7b1e765a2896e507c2e671ee796ca9a268",
+    "turns": [
+     [
+      0.0,
+      2.666
+     ]
+    ]
    }
   },
   "s-dr5ofq:1": {
@@ -906,8 +2210,6 @@
    "cues": [],
    "digest": "ccff94f93209",
    "engine": "irodori",
-   "kind": "tts",
-   "inputHash": "c93da2c213cedba4a1d065199b4191c1a69510fe79b652d56bfa1be9fa5ecfc9",
    "recipe": {
     "engine": "irodori",
     "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
@@ -918,6 +2220,17 @@
     "seed": null,
     "dictionary": "97e68c938e29",
     "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "c93da2c213cedba4a1d065199b4191c1a69510fe79b652d56bfa1be9fa5ecfc9",
+   "timing": {
+    "sha256": "b2197e703b8018b904a5d7dfd047d5bf4d49a1a0d2290d118d6417569c21759b",
+    "turns": [
+     [
+      0.0,
+      4.245
+     ]
+    ]
    }
   },
   "s-dr5ofq:2": {
@@ -926,8 +2239,6 @@
    "cues": [],
    "digest": "94087be8b395",
    "engine": "irodori",
-   "kind": "tts",
-   "inputHash": "abbff5baceda88f7bbe80b022133916faa1261d9ee51a4168dc1632990f45c55",
    "recipe": {
     "engine": "irodori",
     "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
@@ -938,6 +2249,17 @@
     "seed": null,
     "dictionary": "97e68c938e29",
     "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "abbff5baceda88f7bbe80b022133916faa1261d9ee51a4168dc1632990f45c55",
+   "timing": {
+    "sha256": "bb143c437057ed2065edfbbf7858c47ffcbcad992468acdd3b609889dcaacce3",
+    "turns": [
+     [
+      0.0,
+      2.327
+     ]
+    ]
    }
   },
   "s-dr5ofq:concl": {
@@ -946,8 +2268,6 @@
    "cues": [],
    "digest": "d04b1a92e246",
    "engine": "irodori",
-   "kind": "tts",
-   "inputHash": "b1eceb3cb3be7fd1795149be4962662c2b024de1f1b7e4af3e1c42bc8e29b58c",
    "recipe": {
     "engine": "irodori",
     "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
@@ -958,16 +2278,25 @@
     "seed": null,
     "dictionary": "97e68c938e29",
     "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "b1eceb3cb3be7fd1795149be4962662c2b024de1f1b7e4af3e1c42bc8e29b58c",
+   "timing": {
+    "sha256": "8c3dbde121923a7e29fe2456281ea9c85d557995b7467a85d00b7555467e01ae",
+    "turns": [
+     [
+      0.0,
+      2.899
+     ]
+    ]
    }
   },
   "s-wbeiek:0": {
-   "file": "seg_a3baa81ecfce.m4a",
-   "dur": 2.884,
+   "file": "seg_973b75c6d504.m4a",
+   "dur": 1.245,
    "cues": [],
-   "digest": "a3baa81ecfce",
+   "digest": "973b75c6d504",
    "engine": "irodori",
-   "kind": "tts",
-   "inputHash": "32a9fcf42ab7921d411e50e7e2f5e327331100ea8ff7e3d67729ee07e2740601",
    "recipe": {
     "engine": "irodori",
     "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
@@ -978,16 +2307,25 @@
     "seed": null,
     "dictionary": "97e68c938e29",
     "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "7c6a6acf3943f83b7acfb61be7c8362b33e3887fd5ba391028c77d32231b67d1",
+   "timing": {
+    "sha256": "f299c5fef44e71c2e8215f36ea20ca37ebfc678fd8338465546accbd61c88942",
+    "turns": [
+     [
+      0.0,
+      1.245
+     ]
+    ]
    }
   },
   "s-wbeiek:1": {
-   "file": "seg_5866fb08b066.m4a",
-   "dur": 3.148,
+   "file": "seg_13906df9d737.m4a",
+   "dur": 6.379,
    "cues": [],
-   "digest": "5866fb08b066",
+   "digest": "13906df9d737",
    "engine": "irodori",
-   "kind": "tts",
-   "inputHash": "6d437b61bbb8888cac9d6ac60784a287d2d6e5ccdd5efce8b819e9d5470d9ec4",
    "recipe": {
     "engine": "irodori",
     "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
@@ -998,16 +2336,54 @@
     "seed": null,
     "dictionary": "97e68c938e29",
     "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "b317ce421250bb166607a8ae4f66b65c9f92525698467c4522914bb0ff92b62d",
+   "timing": {
+    "sha256": "3f8e4b1f50b1268bda06853d34c25a673c37b32b3c69b4ea0e9d198f081ca224",
+    "turns": [
+     [
+      0.0,
+      6.379
+     ]
+    ]
    }
   },
   "s-wbeiek:2": {
+   "file": "seg_05d51402f86b.m4a",
+   "dur": 4.597,
+   "cues": [],
+   "digest": "05d51402f86b",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "6ff13d8d1fbacf183c71a2040befea9ff51417f8d64c283f786295b14df0b3fe",
+   "timing": {
+    "sha256": "b096e6d2bb88804c5b9e8584a93aa7fb8d238b51e7b12732ec60e9137d059ee7",
+    "turns": [
+     [
+      0.0,
+      4.597
+     ]
+    ]
+   }
+  },
+  "s-wbeiek:3": {
    "file": "seg_bfa0b6b2a435.m4a",
    "dur": 5.831,
    "cues": [],
    "digest": "bfa0b6b2a435",
    "engine": "irodori",
-   "kind": "tts",
-   "inputHash": "ac31561fdca77d828aeb22c76ce93e5520cc21d039f9f50cb0efd9f5070cdb54",
    "recipe": {
     "engine": "irodori",
     "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
@@ -1018,6 +2394,17 @@
     "seed": null,
     "dictionary": "97e68c938e29",
     "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "ac31561fdca77d828aeb22c76ce93e5520cc21d039f9f50cb0efd9f5070cdb54",
+   "timing": {
+    "sha256": "a09c037e2684ddad9d4be8bc3d3f837c043a33ed3fa4a4c48fd250d927da1fd1",
+    "turns": [
+     [
+      0.0,
+      5.831
+     ]
+    ]
    }
   },
   "s-wbeiek:concl": {
@@ -1026,8 +2413,6 @@
    "cues": [],
    "digest": "0813c37acbcf",
    "engine": "irodori",
-   "kind": "tts",
-   "inputHash": "ab644dc954675ceb1b1205cdcad8c0c2ea5ca0cc72e341de0cff3cdbf134e952",
    "recipe": {
     "engine": "irodori",
     "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
@@ -1038,6 +2423,17 @@
     "seed": null,
     "dictionary": "97e68c938e29",
     "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "ab644dc954675ceb1b1205cdcad8c0c2ea5ca0cc72e341de0cff3cdbf134e952",
+   "timing": {
+    "sha256": "59ee33291d694e30318268d610e8ff4fa5935d9a96e5016c68cc7bd73fd808eb",
+    "turns": [
+     [
+      0.0,
+      2.846
+     ]
+    ]
    }
   },
   "s-idzk3t:0": {
@@ -1046,8 +2442,6 @@
    "cues": [],
    "digest": "fa7a81ef093e",
    "engine": "irodori",
-   "kind": "tts",
-   "inputHash": "6d17923f0503b8d9251027b7764a57558918bf5236e0bee2897318c9b825a857",
    "recipe": {
     "engine": "irodori",
     "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
@@ -1058,6 +2452,17 @@
     "seed": null,
     "dictionary": "97e68c938e29",
     "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "6d17923f0503b8d9251027b7764a57558918bf5236e0bee2897318c9b825a857",
+   "timing": {
+    "sha256": "685ac908cd58a381b559108d00e43c32c12c9da0217601b81d3eb797e57bbdd6",
+    "turns": [
+     [
+      0.0,
+      1.399
+     ]
+    ]
    }
   },
   "s-idzk3t:1": {
@@ -1066,8 +2471,6 @@
    "cues": [],
    "digest": "bb538d610fc7",
    "engine": "irodori",
-   "kind": "tts",
-   "inputHash": "2b8f99c3738053794159b5d3f6b90e08d9f430bf74bf021c8b4dcd29a99c0a59",
    "recipe": {
     "engine": "irodori",
     "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
@@ -1078,6 +2481,17 @@
     "seed": null,
     "dictionary": "97e68c938e29",
     "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "2b8f99c3738053794159b5d3f6b90e08d9f430bf74bf021c8b4dcd29a99c0a59",
+   "timing": {
+    "sha256": "f24b67d93b3e4a64f6224b52814b8774778b3b1d706da286948c0980206f63db",
+    "turns": [
+     [
+      0.0,
+      4.043
+     ]
+    ]
    }
   },
   "s-idzk3t:2": {
@@ -1086,8 +2500,6 @@
    "cues": [],
    "digest": "45e6de3654ca",
    "engine": "irodori",
-   "kind": "tts",
-   "inputHash": "2eafff3ec04d7f59aaeeb452779222f91f559cbccd95746558e899c0fca745f8",
    "recipe": {
     "engine": "irodori",
     "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
@@ -1098,6 +2510,17 @@
     "seed": null,
     "dictionary": "97e68c938e29",
     "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "2eafff3ec04d7f59aaeeb452779222f91f559cbccd95746558e899c0fca745f8",
+   "timing": {
+    "sha256": "b23994fc3f0b3ae6abdb77a91e78f9665d028b0fe2cac87e68ea62ccfc3218c5",
+    "turns": [
+     [
+      0.0,
+      5.625
+     ]
+    ]
    }
   },
   "s-idzk3t:3": {
@@ -1106,8 +2529,6 @@
    "cues": [],
    "digest": "fd76e35f2258",
    "engine": "irodori",
-   "kind": "tts",
-   "inputHash": "1e9c8aea46d9c8e204d9a9f05cfc68e3ae39f5a01b63e089229cc84dc69e5c2c",
    "recipe": {
     "engine": "irodori",
     "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
@@ -1118,16 +2539,25 @@
     "seed": null,
     "dictionary": "97e68c938e29",
     "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "1e9c8aea46d9c8e204d9a9f05cfc68e3ae39f5a01b63e089229cc84dc69e5c2c",
+   "timing": {
+    "sha256": "e81eaff801df1eac0e94c4193798acac56bf1a6420a543708cf08b3cb82efdbc",
+    "turns": [
+     [
+      0.0,
+      4.197
+     ]
+    ]
    }
   },
   "s-idzk3t:4": {
-   "file": "seg_49fbe96022dc.m4a",
-   "dur": 5.306,
+   "file": "seg_b3b229c07d66.m4a",
+   "dur": 4.248,
    "cues": [],
-   "digest": "49fbe96022dc",
+   "digest": "b3b229c07d66",
    "engine": "irodori",
-   "kind": "tts",
-   "inputHash": "3da54a5d03eefdfb630809cdb3e593e2e14e92232bfc53e110c6abaea30cb682",
    "recipe": {
     "engine": "irodori",
     "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
@@ -1138,6 +2568,46 @@
     "seed": null,
     "dictionary": "97e68c938e29",
     "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "b4e2cd0a7ec6db5ccea823a843b95ff17133d5ecba894cbff2e6e588d37cf49c",
+   "timing": {
+    "sha256": "1a94b1a3c7ba945508d9095409d6f2c0fdfbcaa1011e31ec83520a9eb3a3fdfa",
+    "turns": [
+     [
+      0.0,
+      4.248
+     ]
+    ]
+   }
+  },
+  "s-idzk3t:5": {
+   "file": "seg_3c8d783204a4.m4a",
+   "dur": 5.196,
+   "cues": [],
+   "digest": "3c8d783204a4",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "53826447b0fa28863443875d39672e2c9bb44338f1c773a2318a01c523623972",
+   "timing": {
+    "sha256": "93efb6431323f9b37d29604283eaad970ac403a39f70dad7e98b023eecf7cb24",
+    "turns": [
+     [
+      0.0,
+      5.196
+     ]
+    ]
    }
   },
   "s-idzk3t:concl": {
@@ -1146,8 +2616,6 @@
    "cues": [],
    "digest": "724a095663f1",
    "engine": "irodori",
-   "kind": "tts",
-   "inputHash": "2a1c532c0da81b68c1be3c91c2d8bd6074f4ec1ef0ea9e1a2ca983fce312f6f4",
    "recipe": {
     "engine": "irodori",
     "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
@@ -1158,6 +2626,365 @@
     "seed": null,
     "dictionary": "97e68c938e29",
     "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "2a1c532c0da81b68c1be3c91c2d8bd6074f4ec1ef0ea9e1a2ca983fce312f6f4",
+   "timing": {
+    "sha256": "9b43b21e3026a5a3bfc8b9154b60fdfe01f2d196b0d9c21bfa64d744681d49f6",
+    "turns": [
+     [
+      0.0,
+      3.75
+     ]
+    ]
+   }
+  },
+  "s-rej4hj:0": {
+   "file": "seg_75d6d3bab95d.m4a",
+   "dur": 8.158,
+   "cues": [],
+   "digest": "75d6d3bab95d",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "1c832b3ed4a706fd63797a6d1d9c8edef880b41d5cd67d1a13b41e1821b830ab",
+   "timing": {
+    "sha256": "4beb5f2eb246ade272e4fa738841ae108419389f923b11f4a9bdc63d1ceb10e7",
+    "turns": [
+     [
+      0.0,
+      8.158
+     ]
+    ]
+   }
+  },
+  "s-kkgmqi:0": {
+   "file": "seg_c51f05306e2b.m4a",
+   "dur": 3.628,
+   "cues": [],
+   "digest": "c51f05306e2b",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "118998b0a6d9812dd810fd8cdc6528cafff27e74cee16b5d56429156569dd887",
+   "timing": {
+    "sha256": "d930ed0a65162661212c831dd268441855cddd2882e5b886f41c9341749631bb",
+    "turns": [
+     [
+      0.0,
+      3.628
+     ]
+    ]
+   }
+  },
+  "s-gxelo4:0": {
+   "file": "seg_fe1f53f130af.m4a",
+   "dur": 21.615,
+   "cues": [],
+   "digest": "fe1f53f130af",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "91552f21769479e7f93c3870e42d0463af91a7ef405bdc8ef814457773d66993",
+   "timing": {
+    "sha256": "dc5c701443e5057213c981a93ae7865cd4252b739ff4078bcafd9880e562ee62",
+    "turns": [
+     [
+      0.0,
+      21.615
+     ]
+    ]
+   }
+  },
+  "s-wqv6qm:0": {
+   "file": "seg_a37a35a207e9.m4a",
+   "dur": 14.59,
+   "cues": [],
+   "digest": "a37a35a207e9",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "e9421603c3fd0f5ba1cb2e53fe4d0211006455d4f5a447cf9d31351e11053bae",
+   "timing": {
+    "sha256": "8cdb1b7c97b3a756fe82f200fefb54449f23e905ff279b3d48428720f4885215",
+    "turns": [
+     [
+      0.0,
+      14.59
+     ]
+    ]
+   }
+  },
+  "s-ldht6p:0": {
+   "file": "seg_e2e33143f4d0.m4a",
+   "dur": 11.913,
+   "cues": [],
+   "digest": "e2e33143f4d0",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "841b8822720faa7d8bb5dd2e4498e4527a9168520725772c58c8a878f09f9c66",
+   "timing": {
+    "sha256": "da6817745c8e24651d2f6cc83a5effc83aa767ac0793ca876912c2d97419fa87",
+    "turns": [
+     [
+      0.0,
+      11.913
+     ]
+    ]
+   }
+  },
+  "s-r66onq:0": {
+   "file": "seg_42dc4603acd7.m4a",
+   "dur": 12.361,
+   "cues": [],
+   "digest": "42dc4603acd7",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "801de30fe2d7fee23caed94dc56a44129837c03da6c8c4c8fb16c2768e7a25c1",
+   "timing": {
+    "sha256": "641ee0a14703bc7972df84960daae924e007c700567e414a90f8aa98b4de8bb6",
+    "turns": [
+     [
+      0.0,
+      12.361
+     ]
+    ]
+   }
+  },
+  "s-afhofg:0": {
+   "file": "seg_26fc0a83eb4b.m4a",
+   "dur": 8.36,
+   "cues": [],
+   "digest": "26fc0a83eb4b",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "3f6a39545aaa5752dc594716125e47f388fef9bd0d120c5857c3115a3932f834",
+   "timing": {
+    "sha256": "98dd26569b6dee91515b562238a8022b73d4b9636ee3bea5d4c85a4e4dfefa54",
+    "turns": [
+     [
+      0.0,
+      8.36
+     ]
+    ]
+   }
+  },
+  "s-qswuvb:0": {
+   "file": "seg_e26d4cd5cf50.m4a",
+   "dur": 13.178,
+   "cues": [],
+   "digest": "e26d4cd5cf50",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "ef1e4e034f59b963db040c97caccdf41ce095467c49ce4fc61e3f29f68611569",
+   "timing": {
+    "sha256": "7c65f474b6d1ff79d8be05f92901e19d6a2bc4e037e9547f55035693f7db7345",
+    "turns": [
+     [
+      0.0,
+      13.178
+     ]
+    ]
+   }
+  },
+  "s-4pjypp:0": {
+   "file": "seg_6c5ab16b9845.m4a",
+   "dur": 12.19,
+   "cues": [],
+   "digest": "6c5ab16b9845",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "8a9eb6152df2aa22dfc42273e6472e4742208eae59944f4df269783ec83cb0fb",
+   "timing": {
+    "sha256": "965d03dda30f8b82010878073239a59b23d75b2c257f600fd5408d6aa30e632f",
+    "turns": [
+     [
+      0.0,
+      12.19
+     ]
+    ]
+   }
+  },
+  "s-fhwatc:0": {
+   "file": "seg_d499966eb289.m4a",
+   "dur": 7.755,
+   "cues": [],
+   "digest": "d499966eb289",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "0b6bd4c809f6bb7ddfc7eaf1b5ca38f28513a912f80fd6434b330e22615961af",
+   "timing": {
+    "sha256": "8056232565e754d89fa4744c7a0429ce5bf5a4459dcedfc3bed3eaa80f5031b6",
+    "turns": [
+     [
+      0.0,
+      7.755
+     ]
+    ]
+   }
+  },
+  "s-imabhw:0": {
+   "file": "seg_e982f6d3f8ac.m4a",
+   "dur": 7.674,
+   "cues": [],
+   "digest": "e982f6d3f8ac",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "ea24263a1ad9b22bb0f89e9310430f26fe80b066af5a87a32ce4d9b3b2e94665",
+   "timing": {
+    "sha256": "3d40b81b69555af8804ceaf72542ac217cd8e0202d1c740846c50fb599441647",
+    "turns": [
+     [
+      0.0,
+      7.674
+     ]
+    ]
+   }
+  },
+  "s-pkttih:0": {
+   "file": "seg_f01d8399d87c.m4a",
+   "dur": 10.148,
+   "cues": [],
+   "digest": "f01d8399d87c",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "259bd8e59c55127c06b27cd2133fc9e7810d329b51b4b9f1c74b9aed051db9a0",
+   "timing": {
+    "sha256": "fad95ebab9e4cf82f2e22761d2d5cbbcb5256c464ca63d08480b5be0f2deb2f6",
+    "turns": [
+     [
+      0.0,
+      10.148
+     ]
+    ]
    }
   },
   "s-3gms64:0": {
@@ -1166,8 +2993,6 @@
    "cues": [],
    "digest": "9d58250ec0fc",
    "engine": "irodori",
-   "kind": "tts",
-   "inputHash": "e8e9a69b705cb25cc2a90cc529ef0ccf3c7867d5becef023d2046dd47740ca4b",
    "recipe": {
     "engine": "irodori",
     "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
@@ -1178,6 +3003,17 @@
     "seed": null,
     "dictionary": "97e68c938e29",
     "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "e8e9a69b705cb25cc2a90cc529ef0ccf3c7867d5becef023d2046dd47740ca4b",
+   "timing": {
+    "sha256": "8bdaf34e2dc84f2b5a4d232c38497a7bcfc4fac9bcf00449853ff961b1caee47",
+    "turns": [
+     [
+      0.0,
+      1.237
+     ]
+    ]
    }
   },
   "s-3gms64:1": {
@@ -1186,8 +3022,6 @@
    "cues": [],
    "digest": "c023e8b11814",
    "engine": "irodori",
-   "kind": "tts",
-   "inputHash": "ca03d818434ce8cb314b78fb0d18a9e98e8d7cd9294a271d7324825a0ba3c63b",
    "recipe": {
     "engine": "irodori",
     "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
@@ -1198,6 +3032,17 @@
     "seed": null,
     "dictionary": "97e68c938e29",
     "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "ca03d818434ce8cb314b78fb0d18a9e98e8d7cd9294a271d7324825a0ba3c63b",
+   "timing": {
+    "sha256": "cdd0d28f2b67f521d61c214d0bdf97f77c3b75446dca846c2f4faf6f3c4fee23",
+    "turns": [
+     [
+      0.0,
+      2.274
+     ]
+    ]
    }
   },
   "s-3gms64:2": {
@@ -1206,8 +3051,6 @@
    "cues": [],
    "digest": "bc601d9342a2",
    "engine": "irodori",
-   "kind": "tts",
-   "inputHash": "258d59d2e2c2e75483e96e1fc6765f16c3ebbd5042ea50b5b1788f28600b5dee",
    "recipe": {
     "engine": "irodori",
     "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
@@ -1218,6 +3061,17 @@
     "seed": null,
     "dictionary": "97e68c938e29",
     "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "258d59d2e2c2e75483e96e1fc6765f16c3ebbd5042ea50b5b1788f28600b5dee",
+   "timing": {
+    "sha256": "b6fb03d3c9dc4734d5b7723c3cd902ddd213711e162ffd8eea6647e67b082961",
+    "turns": [
+     [
+      0.0,
+      3.179
+     ]
+    ]
    }
   },
   "s-3gms64:3": {
@@ -1226,8 +3080,6 @@
    "cues": [],
    "digest": "51ce7fb28915",
    "engine": "irodori",
-   "kind": "tts",
-   "inputHash": "afbebb9ad8b8dac113cb2047fc46a1683218b518e9fabf870c1a2598f6dadffd",
    "recipe": {
     "engine": "irodori",
     "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
@@ -1238,6 +3090,17 @@
     "seed": null,
     "dictionary": "97e68c938e29",
     "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "afbebb9ad8b8dac113cb2047fc46a1683218b518e9fabf870c1a2598f6dadffd",
+   "timing": {
+    "sha256": "014e4ffd2bdc4ba0e28016b936215dda041c4b547cea94cfeaca1b66e85669c8",
+    "turns": [
+     [
+      0.0,
+      3.245
+     ]
+    ]
    }
   },
   "s-3gms64:4": {
@@ -1246,8 +3109,6 @@
    "cues": [],
    "digest": "9818a42d90b5",
    "engine": "irodori",
-   "kind": "tts",
-   "inputHash": "4ea34c67b26b7c42be6fdc25f163872c1935d1bc46a71e34ec9c90ad72985045",
    "recipe": {
     "engine": "irodori",
     "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
@@ -1258,6 +3119,17 @@
     "seed": null,
     "dictionary": "97e68c938e29",
     "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "4ea34c67b26b7c42be6fdc25f163872c1935d1bc46a71e34ec9c90ad72985045",
+   "timing": {
+    "sha256": "94bfa99d88e0bf6f893cda6ea11339b9974d1090c4167726507f8b7612dc723e",
+    "turns": [
+     [
+      0.0,
+      3.121
+     ]
+    ]
    }
   },
   "s-3gms64:concl": {
@@ -1266,8 +3138,6 @@
    "cues": [],
    "digest": "955a0aee6cf9",
    "engine": "irodori",
-   "kind": "tts",
-   "inputHash": "970d44e9f52292a4189d705335d074fc4a2026e2c30a9482b2c702e52ddf5d43",
    "recipe": {
     "engine": "irodori",
     "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
@@ -1278,6 +3148,17 @@
     "seed": null,
     "dictionary": "97e68c938e29",
     "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "970d44e9f52292a4189d705335d074fc4a2026e2c30a9482b2c702e52ddf5d43",
+   "timing": {
+    "sha256": "e0668bd1f25433162c2264d9d5d6a007c98af04420b06e7e417e6de3b0fdd7e4",
+    "turns": [
+     [
+      0.0,
+      4.264
+     ]
+    ]
    }
   }
  }
