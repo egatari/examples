@@ -44,8 +44,9 @@
         {"from":"a","to":"b","step":2},{"from":"b","to":"c","step":3},{"from":"c","to":"d","step":4},{"from":"d","to":"e","step":5}
       ]}</script>
     </m-flow>
+    <p class="note" data-step="6">マイナンバーカードは、初めの確認と送信の前の 2 回読み取る</p>
   </div>
-  <p class="source">出典：国税庁「令和７年分 パソコンご利用ガイド」2.1.1 をもとに作成</p>
+  <p class="source">出典：国税庁「令和７年分 パソコンご利用ガイド」2.1.1・2.2.2・3.1.3 をもとに作成</p>
   <div class="concl"><span>確認、入力、計算、送信の順に進む</span></div>
 </section>
 
@@ -80,6 +81,41 @@
   <div class="concl"><span>カードと機器があれば、e-Tax で送れる</span></div>
 </section>
 
+<section class="slide" id="s-54s534">
+  <h2>マイナンバーカードを読み取る</h2>
+  <div class="body">
+    <div style="display:flex;gap:40px;align-items:flex-start;justify-content:center">
+      <div data-step="1" style="width:600px">
+        <p class="sub" style="margin:0 0 8px">スマートフォンで読むとき</p>
+        <img src="figs/card-qr.png" alt="QR コード認証の画面。マイナポータルアプリで QR コードを読み取ります、という見出しと、アプリを起動し、読取りを押し、パソコンの画面の QR コードを読み取る、の 3 つの手順" width="1340" height="380" style="width:600px;height:170px;border:1px solid var(--line)">
+        <p class="note" style="margin:8px 0 0">マイナポータルアプリで、画面の QR コードを読む</p>
+      </div>
+      <div data-step="2" style="width:400px">
+        <p class="sub" style="margin:0 0 8px">カードリーダーで読むとき</p>
+        <img src="figs/card-reader.png" alt="マイナンバーカードによる認証を行います、という画面。マイナンバーカードの読み取りのボタン" width="843" height="535" style="width:400px;height:254px;border:1px solid var(--line)">
+        <p class="note" style="margin:8px 0 0">押して、暗証番号（数字 4 桁）を入れる</p>
+      </div>
+    </div>
+  </div>
+  <p class="source">出典：国税庁「令和７年分 パソコンご利用ガイド」pp.14–15 の画面を加工して作成（2026 年 12 月 4 日取得）</p>
+  <div class="concl"><span>「認証完了」と出たら「次へ」を押す</span></div>
+</section>
+
+<section class="slide" id="s-hxqouy">
+  <h2>e-Tax に登録した住所などを確かめる</h2>
+  <div class="body">
+    <m-focus style="height:420px" aria-label="住所等の情報の確認・訂正の画面。登録されている本人の情報と、訂正・変更、次へ進むのボタン">
+      <img src="figs/address.png" alt="住所等の情報の確認・訂正の画面。e-Tax 等への登録情報として、氏名・性別・生年月日・職業・納税地などが並ぶ（手引きの記入例）。下に訂正・変更と次へ進むのボタン" width="1027" height="862">
+      <script type="application/json">{"views":[
+        {"box":[0.0,0.22,1.0,0.43],"label":"登録されている本人の情報","mark":[0.02,0.255,0.9,0.39],"step":1},
+        {"box":[0.0,0.84,1.0,0.16],"label":"違っていれば「訂正・変更」、合っていれば「次へ進む」","mark":[0.59,0.93,0.35,0.06],"step":2}
+      ]}</script>
+    </m-focus>
+  </div>
+  <p class="source">出典：国税庁「令和７年分 パソコンご利用ガイド」p.16 の画面を加工して作成（2026 年 12 月 4 日取得）。氏名などは手引きの記入例</p>
+  <div class="concl"><span>住所が変わっていたら、ここで直す</span></div>
+</section>
+
 <section class="slide" id="s-zlrt3p">
   <h2>申告する所得を選ぶ</h2>
   <div class="body">
@@ -108,6 +144,32 @@
   </div>
   <p class="source">出典：国税庁「令和７年分 パソコンご利用ガイド」p.21 の画面を加工して作成（2026 年 12 月 1 日取得）</p>
   <div class="concl"><span>前の画面で選んだ所得が並ぶ</span></div>
+</section>
+
+<section class="slide" id="s-urllj7">
+  <h2>源泉徴収票の数を画面に写す</h2>
+  <div class="body">
+    <m-fieldmap style="height:350px" aria-label="源泉徴収票の欄と、年末調整済みの源泉徴収票の入力の画面の欄の対応。支払金額、源泉徴収税額、配偶者の欄、扶養親族の数">
+      <img src="figs/gensen.png" alt="令和７年分の給与所得の源泉徴収票（架空の記入例）。支払金額 8,970,000 円、源泉徴収税額 224,900 円、控除対象配偶者 有、配偶者（特別）控除の額 380,000 円、扶養親族 その他 1 人" width="1200" height="600">
+      <img src="figs/kyuyo-input-1.png" alt="年末調整済みの源泉徴収票の入力の画面。支払金額と源泉徴収税額を入れる欄、配偶者の欄と扶養親族等の数の、記載あり・記載なしのボタン" width="540" height="691">
+      <script type="application/json">{{JSON:fieldmap-1.json}}</script>
+    </m-fieldmap>
+  </div>
+  <p class="source">出典：e-Tax「作成コーナーで『給与所得』を入力したい」（国税庁）https://www.e-tax.nta.go.jp/toiawase/faq/nyuryoku/01_1.pdf を加工して作成。源泉徴収票は国税庁の法定調書の手引の記載例の値で描いた架空の例</p>
+  <div class="concl"><span>金額はそのまま写し、配偶者と扶養は有無を選ぶ</span></div>
+</section>
+
+<section class="slide" id="s-b7hfcy">
+  <h2>保険料の欄も画面に写す</h2>
+  <div class="body">
+    <m-fieldmap style="height:350px" aria-label="源泉徴収票の欄と入力の画面の欄の対応。社会保険料等の金額、生命保険料の控除額、地震保険料の控除額">
+      <img src="figs/gensen.png" alt="令和７年分の給与所得の源泉徴収票（架空の記入例）。社会保険料等の金額 1,533,327 円、生命保険料の控除額 115,000 円、地震保険料の控除額 44,800 円" width="1200" height="600">
+      <img src="figs/kyuyo-input-2.png" alt="入力の画面の続き。社会保険料等の金額を入れる欄と、生命保険料・地震保険料の控除額の、記載あり・記載なしのボタン" width="540" height="403">
+      <script type="application/json">{{JSON:fieldmap-2.json}}</script>
+    </m-fieldmap>
+  </div>
+  <p class="source">出典：e-Tax「作成コーナーで『給与所得』を入力したい」（国税庁）https://www.e-tax.nta.go.jp/toiawase/faq/nyuryoku/01_1.pdf を加工して作成。源泉徴収票は国税庁の法定調書の手引の記載例の値で描いた架空の例</p>
+  <div class="concl"><span>「記載あり」を押すと、金額を入れる欄が出る</span></div>
 </section>
 
 <section class="slide" id="s-avfd2c">
@@ -156,6 +218,42 @@
   <div class="concl"><span>口座は、申告する本人の名義のもの</span></div>
 </section>
 
+<section class="slide" id="s-3y5gtd">
+  <h2>納める人は納付の方法を選ぶ</h2>
+  <div class="body">
+    <m-callout label-width="0.34" style="height:395px" aria-label="納付方法等の入力の画面。納付する金額、納付方法の選択、通知方法の選択">
+      <img src="figs/payment.png" alt="納付方法等の入力の画面。納付する金額 64,800 円（手引きの記入例）、延納の届出、納付方法を選ぶ欄、電子交付か書面交付かを選ぶボタン、次へのボタン" width="920" height="960">
+      <script type="application/json">{"callouts":[
+        {"x":0.97,"y":0.13,"text":"納める金額","step":1},
+        {"x":0.5,"y":0.545,"text":"納付の方法を\n一覧から選ぶ","step":2,"box":[0.02,0.52,0.48,0.05]},
+        {"x":0.31,"y":0.815,"text":"通知を電子か\n書面で受け取るか","step":3},
+        {"x":0.97,"y":0.9,"text":"選んだら「次へ」","step":4}
+      ]}</script>
+    </m-callout>
+  </div>
+  <p class="source">出典：国税庁「令和７年分 パソコンご利用ガイド」p.24 の画面を加工して作成（2026 年 12 月 4 日取得）。金額は手引きの記入例</p>
+  <div class="concl"><span>納付の方法ごとの手順は、国税庁のページで</span></div>
+</section>
+
+<section class="slide" id="s-nfffr6">
+  <h2>住所とマイナンバーを入れる</h2>
+  <div class="body">
+    <div style="display:flex;gap:40px;align-items:flex-start;justify-content:center">
+      <div data-step="1" style="width:340px">
+        <p class="sub" style="margin:0 0 8px">基本情報（氏名・電話番号・住所）</p>
+        <img src="figs/basic.png" alt="基本情報の入力の画面。氏名のフリガナと漢字、電話番号、住所の入力の欄（手引きの記入例。電話番号は消した）" width="904" height="653" style="width:340px;height:246px;border:1px solid var(--line)">
+      </div>
+      <div data-step="2" style="width:480px">
+        <p class="sub" style="margin:0 0 8px">マイナンバー</p>
+        <img src="figs/mynumber.png" alt="マイナンバーの入力の画面。本人の氏名と生年月日の横に、マイナンバー 12 桁を入れる欄" width="914" height="423" style="width:480px;height:222px;border:1px solid var(--line)">
+      <p class="note" data-step="3" style="margin:12px 0 0">その前の「住民税等に関する事項」は、当てはまるものだけ選ぶ</p>
+      </div>
+    </div>
+  </div>
+  <p class="source">出典：国税庁「令和７年分 パソコンご利用ガイド」pp.24–25 の画面を加工して作成（2026 年 12 月 4 日取得）。氏名などは手引きの記入例</p>
+  <div class="concl"><span>カードで始めた人は、登録の住所が初めから入る</span></div>
+</section>
+
 <section class="slide" id="s-dr5ofq">
   <h2>送る前に申告書を確かめる</h2>
   <div class="body">
@@ -174,13 +272,14 @@
 <section class="slide" id="s-wbeiek">
   <h2>申告書を送信する</h2>
   <div class="body">
-    <m-callout label-width="0.28" style="height:260px" aria-label="送信の確認の窓。キャンセルと送信を実行するのボタン">
+    <p class="note" data-step="1" style="margin:0 0 12px">送信の前に、マイナンバーカードの読み取りを求められることがある</p>
+    <m-callout label-width="0.28" data-from="2" style="height:260px" aria-label="送信の確認の窓。キャンセルと送信を実行するのボタン">
       <img src="figs/send.png" alt="確定申告書データを送信しますが、よろしいですか、という確認の窓。キャンセルと送信を実行するのボタン" width="901" height="239">
       <script type="application/json">{"callouts":[
         {"x":0.99,"y":0.865,"text":"「送信を実行する」\nを押して待つ","step":1}
       ]}</script>
     </m-callout>
-    <p class="note" data-step="2">「正常に送信が完了しました」と出たら、控えと入力データを保存する。</p>
+    <p class="note" data-step="3">「正常に送信が完了しました」と出たら、控えと入力データを保存する。</p>
   </div>
   <p class="source">出典：国税庁「令和７年分 パソコンご利用ガイド」p.29 の画面を加工して作成（2026 年 12 月 1 日取得）</p>
   <div class="concl"><span>送ったら、控えを必ず保存する</span></div>
@@ -193,11 +292,164 @@
       <li>このガイドは非公式。国税庁が作ったものではない</li>
       <li>画面は令和７年分の手引きのもの。年分で変わることがある</li>
       <li>送信のあとは、申告書の控えと入力データを保存する</li>
-      <li>分からないときは、作成コーナーのチャットボットやよくある質問へ</li>
+      <li>困ったときは、次の一覧から対処を選ぶ</li>
+      <li>ほかは、作成コーナーのチャットボットやよくある質問へ</li>
     </ul>
   </div>
   <p class="source">出典：国税庁「令和７年分 パソコンご利用ガイド」をもとに作成</p>
   <div class="concl"><span>最新の案内は、国税庁のホームページで</span></div>
+</section>
+
+<section class="slide noconcl" id="s-rej4hj">
+  <h2>困ったとき：カードとパスワード</h2>
+  <div class="body">
+    <m-menu layout="list" size="30" style="--mm-h:60px;--mm-gap:4px" aria-label="困ったとき：カードとパスワード">
+      <a href="#s-gxelo4" data-icon="1" data-sub="数字 4 桁を 3 回間違えた">暗証番号がロックされた</a>
+      <a href="#s-wqv6qm" data-icon="2" data-sub="英数字 6〜16 文字を 5 回間違えた">署名用パスワードがロックされた</a>
+      <a href="#s-ldht6p" data-icon="3" data-sub="カードの電子証明書">有効期限が切れていると出た</a>
+      <a href="#s-r66onq" data-icon="4" data-msg="ご本人のものであるかご確認ください">本人確認のエラーが出た</a>
+      <a href="#s-afhofg" data-icon="5" data-sub="パソコンで作っているとき">画面の QR コードが読めない</a>
+    </m-menu>
+  </div>
+</section>
+
+<section class="slide noconcl" id="s-kkgmqi">
+  <h2>困ったとき：入力と送信のあと</h2>
+  <div class="body">
+    <m-menu layout="list" size="30" style="--mm-h:60px;--mm-gap:4px" aria-label="困ったとき：入力と送信のあと">
+      <a href="#s-qswuvb" data-icon="6" data-sub="ID・パスワード方式のとき">利用者識別番号や暗証番号が分からない</a>
+      <a href="#s-4pjypp" data-icon="7" data-sub="入力の途中や送信のとき">エラーが出た</a>
+      <a href="#s-fhwatc" data-icon="8" data-sub="送信のあと">送れたかどうか分からない</a>
+      <a href="#s-imabhw" data-icon="9" data-sub="送信のあと">控えを保存し忘れた</a>
+      <a href="#s-pkttih" data-icon="10" data-sub="送信のあと">入力漏れに気づいた</a>
+    </m-menu>
+  </div>
+</section>
+
+<section class="slide noconcl nostep" id="s-gxelo4">
+  <h2>暗証番号がロックされた</h2>
+  <div class="body">
+    <ul>
+      <li>利用者証明用の暗証番号（数字 4 桁）は、3 回間違えるとロックされる</li>
+      <li>署名用パスワードが分かれば、コンビニなどのキオスク端末で初期化して設定し直せる</li>
+      <li>キオスク端末は、スマートフォンのアプリで予約してから 24 時間以内に使う</li>
+      <li>両方ともロックしたら、市区町村の窓口へ</li>
+    </ul>
+    <p><a href="#s-rej4hj">困ったときの一覧へ</a></p>
+  </div>
+  <p class="source">出典：国税庁「スマホとマイナンバーカードでe-Tax！」、国税庁「令和７年分 パソコンご利用ガイド」 p.15 をもとに作成</p>
+</section>
+
+<section class="slide noconcl nostep" id="s-wqv6qm">
+  <h2>署名用パスワードがロックされた</h2>
+  <div class="body">
+    <ul>
+      <li>署名用パスワード（英数字 6〜16 文字）は、5 回間違えるとロックされる</li>
+      <li>利用者証明用の暗証番号が分かれば、キオスク端末で初期化して設定し直せる</li>
+      <li>両方ともロックしたら、市区町村の窓口へ</li>
+    </ul>
+    <p><a href="#s-rej4hj">困ったときの一覧へ</a></p>
+  </div>
+  <p class="source">出典：国税庁「スマホとマイナンバーカードでe-Tax！」、国税庁「令和７年分 パソコンご利用ガイド」 p.15 をもとに作成</p>
+</section>
+
+<section class="slide noconcl nostep" id="s-ldht6p">
+  <h2>有効期限が切れていると出た</h2>
+  <div class="body">
+    <ul>
+      <li>カードの電子証明書は、市区町村の窓口で更新する（手数料はかからない）</li>
+      <li>申告の期限に間に合わなければ、書面の提出に切り替え、印刷して出す</li>
+    </ul>
+    <p><a href="#s-rej4hj">困ったときの一覧へ</a></p>
+  </div>
+  <p class="source">出典：国税庁「令和７年分 パソコンご利用ガイド」 よくある質問 Q8 をもとに作成</p>
+</section>
+
+<section class="slide noconcl nostep" id="s-r66onq">
+  <h2>本人確認のエラーが出た</h2>
+  <div class="body">
+    <ul>
+      <li>カードと利用者識別番号が、自分のものかを確かめる</li>
+      <li>カードの券面の情報が違っていたら、市区町村へ</li>
+      <li>前に申告したときの本人の情報が違っていたら、税務署へ</li>
+    </ul>
+    <p><a href="#s-rej4hj">困ったときの一覧へ</a></p>
+  </div>
+  <p class="source">出典：国税庁 作成コーナー よくある質問 https://www.keisan.nta.go.jp/r7yokuaru/cat1/cat12/cat121/cid998.html をもとに作成</p>
+</section>
+
+<section class="slide noconcl nostep" id="s-afhofg">
+  <h2>画面の QR コードが読めない</h2>
+  <div class="body">
+    <ul>
+      <li>パソコンの画面の QR コードは、マイナポータルアプリで読む</li>
+      <li>スマートフォンのカメラや、QR コードを読むほかのアプリでは読めない</li>
+    </ul>
+    <p><a href="#s-rej4hj">困ったときの一覧へ</a></p>
+  </div>
+  <p class="source">出典：国税庁「令和７年分 パソコンご利用ガイド」 p.14 をもとに作成</p>
+</section>
+
+<section class="slide noconcl nostep" id="s-qswuvb">
+  <h2>利用者識別番号や暗証番号が分からない</h2>
+  <div class="body">
+    <ul>
+      <li>秘密の質問と答えを登録していれば、それで暗証番号を設定し直す</li>
+      <li>登録していなければ、税務署に変更等届出書を出す</li>
+      <li>届出には日数がかかるので、書面での提出も考える</li>
+    </ul>
+    <p><a href="#s-kkgmqi">困ったときの一覧へ</a></p>
+  </div>
+  <p class="source">出典：国税庁 作成コーナー よくある質問 https://www.keisan.nta.go.jp/r7yokuaru/cat1/cat12/cat122/cat1221/cid348.html をもとに作成</p>
+</section>
+
+<section class="slide noconcl nostep" id="s-4pjypp">
+  <h2>入力や送信でエラーが出た</h2>
+  <div class="body">
+    <ul>
+      <li>画面に出た表示のとおりに操作する</li>
+      <li>送信できなかったときは、エラーの内容が画面に出る</li>
+      <li>詳しい対処は、作成コーナーの「よくある質問」の「エラーが出た場合」</li>
+    </ul>
+    <p><a href="#s-kkgmqi">困ったときの一覧へ</a></p>
+  </div>
+  <p class="source">出典：国税庁「令和７年分 パソコンご利用ガイド」 よくある質問 Q9、作成コーナー よくある質問 をもとに作成</p>
+</section>
+
+<section class="slide noconcl nostep" id="s-fhwatc">
+  <h2>送れたかどうか分からない</h2>
+  <div class="body">
+    <ul>
+      <li>「送信完了」の画面が出れば、送信は終わっている</li>
+      <li>あとからでも、e-Tax のメッセージボックスの受信通知で確かめられる</li>
+    </ul>
+    <p><a href="#s-kkgmqi">困ったときの一覧へ</a></p>
+  </div>
+  <p class="source">出典：国税庁「令和７年分 パソコンご利用ガイド」 よくある質問 Q4 をもとに作成</p>
+</section>
+
+<section class="slide noconcl nostep" id="s-imabhw">
+  <h2>控えを保存し忘れた</h2>
+  <div class="body">
+    <ul>
+      <li>e-Tax にマイナンバーカードでログインする</li>
+      <li>メッセージボックスの受信通知から、申告書の控えを PDF で取り出せる</li>
+    </ul>
+    <p><a href="#s-kkgmqi">困ったときの一覧へ</a></p>
+  </div>
+  <p class="source">出典：国税庁「令和７年分 パソコンご利用ガイド」 よくある質問 Q5 をもとに作成</p>
+</section>
+
+<section class="slide noconcl nostep" id="s-pkttih">
+  <h2>送ったあとで入力漏れに気づいた</h2>
+  <div class="body">
+    <ul>
+      <li>申告の期限の内なら、正しい申告書を作り直してもう一度送る</li>
+      <li>期限を過ぎたら、修正申告か更正の請求をする</li>
+    </ul>
+    <p><a href="#s-kkgmqi">困ったときの一覧へ</a></p>
+  </div>
+  <p class="source">出典：国税庁「令和７年分 パソコンご利用ガイド」 よくある質問 Q7 をもとに作成</p>
 </section>
 
 <section class="slide" id="s-3gms64">

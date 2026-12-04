@@ -22,7 +22,7 @@ from pathlib import Path
 import pymupdf
 
 URL = "https://www.nta.go.jp/taxes/shiraberu/shinkoku/kakutei/pdf/r07/sakukonatebiki/pc.pdf"
-PAGES = [11, 12, 13, 14, 17, 20, 21, 22, 23, 24, 26, 28, 29, 30]   # 1-based pages of the guide
+PAGES = [11, 12, 13, 14, 15, 16, 17, 20, 21, 22, 23, 24, 25, 26, 28, 29, 30]   # 1-based pages of the guide
 MARK = (0.98, 0.22, 0.87)   # the guide's pink dashed frame
 MIN_W = 500                 # smaller images are icons, masks or shadows
 
