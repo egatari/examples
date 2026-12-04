@@ -236,22 +236,34 @@
 </section>
 
 <section class="slide" id="s-nfffr6">
-  <h2>住所とマイナンバーを入れる</h2>
+  <h2>氏名と住所を入れる</h2>
   <div class="body">
-    <div style="display:flex;gap:40px;align-items:flex-start;justify-content:center">
-      <div data-step="1" style="width:340px">
-        <p class="sub" style="margin:0 0 8px">基本情報（氏名・電話番号・住所）</p>
-        <img src="figs/basic.png" alt="基本情報の入力の画面。氏名のフリガナと漢字、電話番号、住所の入力の欄（手引きの記入例。電話番号は消した）" width="904" height="653" style="width:340px;height:246px;border:1px solid var(--line)">
-      </div>
-      <div data-step="2" style="width:480px">
-        <p class="sub" style="margin:0 0 8px">マイナンバー</p>
-        <img src="figs/mynumber.png" alt="マイナンバーの入力の画面。本人の氏名と生年月日の横に、マイナンバー 12 桁を入れる欄" width="914" height="423" style="width:480px;height:222px;border:1px solid var(--line)">
-      <p class="note" data-step="3" style="margin:12px 0 0">その前の「住民税等に関する事項」は、当てはまるものだけ選ぶ</p>
-      </div>
-    </div>
+    <m-focus style="height:400px" aria-label="基本情報の入力の画面。氏名と電話番号、住所の入力の欄">
+      <img src="figs/basic.png" alt="基本情報の入力の画面。氏名のフリガナと漢字、電話番号、住所の入力の欄（手引きの記入例。電話番号は消した）" width="904" height="653">
+      <script type="application/json">{"views":[
+        {"box":[0.0,0.06,1.0,0.48],"label":"氏名と電話番号","step":1},
+        {"box":[0.0,0.52,1.0,0.48],"label":"住所（今の住所）","step":2}
+      ]}</script>
+    </m-focus>
+  </div>
+  <p class="source">出典：国税庁「令和７年分 パソコンご利用ガイド」p.25 の画面を加工して作成（2026 年 12 月 4 日取得）。氏名などは手引きの記入例</p>
+  <div class="concl"><span>カードで始めた人は、登録の住所が初めから入る</span></div>
+</section>
+
+<section class="slide" id="s-lwgvjd">
+  <h2>マイナンバーを入れる</h2>
+  <div class="body">
+    <m-callout label-width="0.3" style="height:330px" aria-label="マイナンバーの入力の画面。マイナンバーの欄と次へのボタン">
+      <img src="figs/mynumber.png" alt="マイナンバーの入力の画面。本人の氏名と生年月日の横に、マイナンバー 12 桁を入れる欄" width="914" height="423">
+      <script type="application/json">{"callouts":[
+        {"x":0.87,"y":0.41,"text":"マイナンバー\n12 桁を入れる","step":1,"box":[0.54,0.33,0.34,0.15]},
+        {"x":0.98,"y":0.77,"text":"入れたら\n「次へ」","step":2}
+      ]}</script>
+    </m-callout>
+    <p class="note" data-step="3" style="margin-top:12px">その前の「住民税等に関する事項」は、当てはまるものだけ選ぶ</p>
   </div>
   <p class="source">出典：国税庁「令和７年分 パソコンご利用ガイド」pp.24–25 の画面を加工して作成（2026 年 12 月 4 日取得）。氏名などは手引きの記入例</p>
-  <div class="concl"><span>カードで始めた人は、登録の住所が初めから入る</span></div>
+  <div class="concl"><span>扶養親族を入れた人は、その人の欄も出る</span></div>
 </section>
 
 <section class="slide" id="s-dr5ofq">
@@ -307,7 +319,7 @@
       <a href="#s-gxelo4" data-icon="1" data-sub="数字 4 桁を 3 回間違えた">暗証番号がロックされた</a>
       <a href="#s-wqv6qm" data-icon="2" data-sub="英数字 6〜16 文字を 5 回間違えた">署名用パスワードがロックされた</a>
       <a href="#s-ldht6p" data-icon="3" data-sub="カードの電子証明書">有効期限が切れていると出た</a>
-      <a href="#s-r66onq" data-icon="4" data-msg="ご本人のものであるかご確認ください">本人確認のエラーが出た</a>
+      <a href="#s-r66onq" data-icon="4" data-sub="「ご本人のものであるかご確認ください」と出た">本人確認のエラーが出た</a>
       <a href="#s-afhofg" data-icon="5" data-sub="パソコンで作っているとき">画面の QR コードが読めない</a>
     </m-menu>
   </div>
