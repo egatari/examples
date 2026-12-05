@@ -1,0 +1,25 @@
+{
+ "dur": 4.507,
+ "cues": [],
+ "voice": {
+  "engine": "irodori",
+  "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+  "expert": "bob.wav",
+  "novice": "alice.wav",
+  "norm": "-20.0/-1.5/11.0",
+  "pause_ms": 350,
+  "trim": "True/-45dB/0.05",
+  "yomi": "97e68c938e29"
+ },
+ "tts": [
+  [
+   "音が聞こえたら、もう雷の届く所にいる。覚えておいてください。"
+  ]
+ ],
+ "turns": [
+  [
+   0.0,
+   4.507
+  ]
+ ]
+}

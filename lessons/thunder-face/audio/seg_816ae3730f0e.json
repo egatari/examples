@@ -1,0 +1,32 @@
+{
+ "dur": 9.81,
+ "cues": [],
+ "voice": {
+  "engine": "irodori",
+  "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+  "expert": "bob.wav",
+  "novice": "alice.wav",
+  "norm": "-20.0/-1.5/11.0",
+  "pause_ms": 350,
+  "trim": "True/-45dB/0.05",
+  "yomi": "97e68c938e29"
+ },
+ "tts": [
+  [
+   "わたし、雷のときは、いつも木の下で雨宿りしていました。"
+  ],
+  [
+   "雨はしのげますね。でも、雷のときは、そこが危ないんです。"
+  ]
+ ],
+ "turns": [
+  [
+   0.0,
+   4.885
+  ],
+  [
+   5.235,
+   9.81
+  ]
+ ]
+}

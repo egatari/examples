@@ -1,0 +1,32 @@
+{
+ "dur": 11.602,
+ "cues": [],
+ "voice": {
+  "engine": "irodori",
+  "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+  "expert": "bob.wav",
+  "novice": "alice.wav",
+  "norm": "-20.0/-1.5/11.0",
+  "pause_ms": 350,
+  "trim": "True/-45dB/0.05",
+  "yomi": "97e68c938e29"
+ },
+ "tts": [
+  [
+   "さっき空が光って、少したってからゴロゴロ鳴りました。怖かったです。"
+  ],
+  [
+   "光ってから音がするまで、間がありましたね。その間に、わけがあります。"
+  ]
+ ],
+ "turns": [
+  [
+   0.0,
+   5.872
+  ],
+  [
+   6.222,
+   11.602
+  ]
+ ]
+}

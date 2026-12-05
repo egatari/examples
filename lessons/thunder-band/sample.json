@@ -1,0 +1,50 @@
+{
+  "v": 1,
+  "request": "中学の理科・防災で、光と音の時間差から雷までの距離を測る短い教材を、先生（bob）と生徒（alice）の掛け合いで作ってください。キャラクターは下の帯に話す人の顔と台詞（cast の form「band」）。表情を台本に入れ、7 つの表情をどれも 1 回は使ってください。避難のしかたは気象庁のページをもとに。",
+  "category": "teaching",
+  "subcategory": "class",
+  "purposes": [
+    "process",
+    "compare"
+  ],
+  "subjects": [
+    "science"
+  ],
+  "audiences": [
+    "primary-junior"
+  ],
+  "theme": "default",
+  "parts": [],
+  "structure": [
+    {
+      "heading": "雷までの距離を音で測る",
+      "point": "表紙"
+    },
+    {
+      "heading": "光ってから音が届くまで",
+      "point": "光は一瞬、音は 1 秒に約 340 m"
+    },
+    {
+      "heading": "秒数に 340 m を掛ける",
+      "point": "秒数 × 340 m で距離"
+    },
+    {
+      "heading": "雷鳴が聞こえたら、すぐ避難する",
+      "point": "聞こえたら建物か車の中へ"
+    },
+    {
+      "heading": "木の下で雨宿りしない",
+      "point": "木から 2 m 以上、止んで 20 分"
+    },
+    {
+      "heading": "数えて、すぐ中へ",
+      "point": "まとめ"
+    }
+  ],
+  "book": false,
+  "lang": "ja",
+  "rights": {
+    "license": "CC-BY-4.0",
+    "attribution": "Gendo Kumoi (egatari/examples)"
+  }
+}
