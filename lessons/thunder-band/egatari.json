@@ -31,7 +31,7 @@
             "ja": "アリス",
             "en": "Alice"
           },
-          "colour": "emph",
+          "colour": "accent2",
           "look": {
             "kind": "face",
             "style": "drop"
