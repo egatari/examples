@@ -1,0 +1,54 @@
+{
+ "dur": 3.239,
+ "cues": [],
+ "voice": {
+  "engine": "irodori",
+  "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+  "expert": "bob.wav",
+  "novice": "alice.wav",
+  "norm": "-20.0/-1.5/11.0",
+  "pause_ms": 350,
+  "trim": "True/-45dB/0.05",
+  "yomi": "97e68c938e29"
+ },
+ "tts": [
+  [
+   "十秒も離れていれば、まだ大丈夫ですよね。"
+  ]
+ ],
+ "turns": [
+  [
+   0.0,
+   3.239
+  ]
+ ],
+ "m4a": {
+  "sha256": "9d3f5b1e39a92f76e872c05c89be591e969fc8eb18eb8dda21ef901d169d7637",
+  "mouth": [
+   [
+    0.04,
+    0.62
+   ],
+   [
+    0.66,
+    0.94
+   ],
+   [
+    0.98,
+    1.44
+   ],
+   [
+    1.86,
+    2.18
+   ],
+   [
+    2.22,
+    2.72
+   ],
+   [
+    2.84,
+    3.16
+   ]
+  ]
+ }
+}

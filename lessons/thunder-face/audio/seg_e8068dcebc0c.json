@@ -1,0 +1,54 @@
+{
+ "dur": 2.533,
+ "cues": [],
+ "voice": {
+  "engine": "irodori",
+  "model": "mlx-community/Irodori-TTS-v4.1-Small-fp16",
+  "expert": "bob.wav",
+  "novice": "alice.wav",
+  "norm": "-20.0/-1.5/11.0",
+  "pause_ms": 350,
+  "trim": "True/-45dB/0.05",
+  "yomi": "97e68c938e29"
+ },
+ "tts": [
+  [
+   "光は、ほとんど一瞬で届きます。"
+  ]
+ ],
+ "turns": [
+  [
+   0.0,
+   2.533
+  ]
+ ],
+ "m4a": {
+  "sha256": "8533173272b28187601f91402a2f2c55bba7c2a99fcba0c681bc6770f9ce9cbc",
+  "mouth": [
+   [
+    0.16,
+    0.5
+   ],
+   [
+    0.88,
+    0.94
+   ],
+   [
+    1,
+    1.32
+   ],
+   [
+    1.42,
+    1.96
+   ],
+   [
+    2.06,
+    2.16
+   ],
+   [
+    2.22,
+    2.34
+   ]
+  ]
+ }
+}

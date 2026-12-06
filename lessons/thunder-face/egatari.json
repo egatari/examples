@@ -1,0 +1,50 @@
+{
+  "componentsCatalogue": "2",
+  "metadata": {
+    "license": "CC-BY-4.0",
+    "copyright": "© 2026 雲居玄道",
+    "creators": [
+      "雲居玄道"
+    ],
+    "attribution": "台本の音声：AI による合成（Irodori-TTS v4.1 Small、MIT。声は Egatari Studio の既定の合成の声 bob と alice）。出典：気象庁「雷から身を守るには」をもとに作成"
+  },
+  "extensions": {
+    "cast": {
+      "v": 1,
+      "form": "face",
+      "characters": {
+        "bob": {
+          "name": {
+            "ja": "ボブ",
+            "en": "Bob"
+          },
+          "colour": "term",
+          "look": {
+            "kind": "face",
+            "style": "round"
+          },
+          "credit": "ボブ：顔は Egatari のパーツ集の顔の部品 cast-face 1.0.0（MIT）、声は Egatari Studio の合成の声 bob（Irodori-TTS v4.1 Small、MIT）",
+          "license": "CC-BY-4.0"
+        },
+        "alice": {
+          "name": {
+            "ja": "アリス",
+            "en": "Alice"
+          },
+          "colour": "accent2",
+          "look": {
+            "kind": "face",
+            "style": "drop"
+          },
+          "credit": "アリス：顔は Egatari のパーツ集の顔の部品 cast-face 1.0.0（MIT）、声は Egatari Studio の合成の声 alice（Irodori-TTS v4.1 Small、MIT）",
+          "license": "CC-BY-4.0"
+        }
+      },
+      "roles": {
+        "expert": "bob",
+        "novice": "alice"
+      }
+    }
+  },
+  "docId": "cc27ad8c-1424-4135-b38e-213aad41a28f"
+}

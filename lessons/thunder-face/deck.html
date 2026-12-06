@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ja" data-theme="default">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>雷までの距離を音で測る</title>
+</head>
+<body>
+<div id="stage">
+
+<section class="slide cover noconcl static" id="s-zq5phd">
+  <div class="venue">理科・防災（キャラクターの掛け合いの見本）</div>
+  <h1>雷までの距離を音で測る</h1>
+</section>
+
+<section class="slide" id="s-2jlhuj">
+  <h2>光ってから音が届くまで</h2>
+  <div class="body">
+    <p>稲妻が光ってから、ゴロゴロと聞こえるまでには間がある。</p>
+    <ul>
+      <li data-step="1">光は、ほとんど一瞬で届く</li>
+      <li data-step="2">音は、空気の中を <span class="term">1 秒に約 340 m</span> 進む</li>
+    </ul>
+    <svg viewBox="0 0 1100 170" width="1100" height="170" role="img" aria-label="時間の線。0 秒に光が見え、3 秒あとに音が聞こえる。その間が、音が進んでくる時間">
+      <line x1="40" y1="110" x2="1060" y2="110" style="stroke:var(--line)" stroke-width="3"/>
+      <g style="fill:var(--muted)" font-size="24" text-anchor="middle">
+        <text x="60" y="160">0 秒</text><text x="360" y="160">1 秒</text><text x="660" y="160">2 秒</text><text x="960" y="160">3 秒</text>
+      </g>
+      <g data-step="1">
+        <circle cx="60" cy="110" r="12" style="fill:var(--term)"/>
+        <text x="40" y="70" font-size="28" style="fill:var(--term)">光が見える</text>
+      </g>
+      <g data-step="2">
+        <line x1="80" y1="110" x2="935" y2="110" style="stroke:var(--emph)" stroke-width="8"/>
+        <circle cx="960" cy="110" r="12" style="fill:var(--emph)"/>
+        <text x="960" y="70" font-size="28" text-anchor="middle" style="fill:var(--emph)">音が聞こえる</text>
+        <text x="510" y="70" font-size="28" text-anchor="middle" style="fill:var(--fg)">この間、音が進んでくる</text>
+      </g>
+    </svg>
+  </div>
+  <div class="concl"><span>間の秒数は、音が進んできた時間</span></div>
+</section>
+
+<section class="slide" id="s-ht5vyq">
+  <h2>秒数に 340 m を掛ける</h2>
+  <div class="body">
+    <div class="big">\[ \text{雷までの距離} \approx 340\,\text{m} \times \text{秒数} \]</div>
+    <ul>
+      <li data-step="1">3 秒なら、340 × 3 = 1,020 m で、<span class="emph">約 1 km</span></li>
+      <li data-step="2">10 秒なら、340 × 10 = 3,400 m で、<span class="emph">約 3.4 km</span></li>
+    </ul>
+    <svg viewBox="0 0 1100 130" width="1100" height="130" role="img" aria-label="距離の線。0 から 3.4 km まで。3 秒は約 1 km、10 秒は約 3.4 km の所">
+      <line x1="40" y1="60" x2="1060" y2="60" style="stroke:var(--line)" stroke-width="3"/>
+      <g font-size="24" text-anchor="middle" style="fill:var(--muted)"><text x="40" y="110">0 km</text><text x="340" y="110">1 km</text><text x="640" y="110">2 km</text><text x="940" y="110">3 km</text></g>
+      <g data-step="1"><line x1="40" y1="60" x2="346" y2="60" style="stroke:var(--emph)" stroke-width="8"/><text x="346" y="35" font-size="26" text-anchor="middle" style="fill:var(--emph)">3 秒</text></g>
+      <g data-step="2"><line x1="346" y1="60" x2="1060" y2="60" style="stroke:var(--emph)" stroke-width="8"/><text x="1060" y="35" font-size="26" text-anchor="end" style="fill:var(--emph)">10 秒</text></g>
+    </svg>
+  </div>
+  <div class="concl"><span>光ってから数えた秒数で、距離が分かる</span></div>
+</section>
+
+<section class="slide" id="s-22ou5z">
+  <h2>雷鳴が聞こえたら、すぐ避難する</h2>
+  <div class="body">
+    <ul>
+      <li data-step="1">雷鳴が聞こえたら、雷が落ちる危険が迫っている</li>
+      <li data-step="2">鉄筋コンクリートの建物や、車（オープンカーを除く）・バス・列車の中へ</li>
+      <li data-step="3">グラウンド・砂浜・山頂のような開けた所や高い所は、人に落ちやすい</li>
+    </ul>
+  </div>
+  <p class="source">出典：気象庁「雷から身を守るには」https://www.jma.go.jp/jma/kishou/know/toppuu/thunder4-3.html をもとに作成</p>
+  <div class="concl"><span>遠いと思っても、聞こえたら建物か車の中へ</span></div>
+</section>
+
+<section class="slide" id="s-za6vuh">
+  <h2>木の下で雨宿りしない</h2>
+  <div class="body">
+    <div class="cols">
+      <ul>
+        <li data-step="1">高い木の近くは危ない。幹・枝・葉のどこからも <span class="emph">2 m 以上</span>離れる</li>
+        <li data-step="2">雷が止んでから 20 分以上たって、建物などへ移る</li>
+      </ul>
+      <svg viewBox="0 0 420 300" width="420" height="300" role="img" aria-label="木と人の図。木の枝と葉の端から 2 m 以上離れて、低い姿勢でいる" data-step="1">
+        <rect x="95" y="170" width="30" height="120" style="fill:var(--muted)"/>
+        <circle cx="110" cy="110" r="90" style="fill:none;stroke:var(--term)" stroke-width="4"/>
+        <line x1="0" y1="290" x2="420" y2="290" style="stroke:var(--line)" stroke-width="3"/>
+        <line x1="200" y1="240" x2="330" y2="240" style="stroke:var(--emph)" stroke-width="4"/>
+        <text x="265" y="225" font-size="28" text-anchor="middle" style="fill:var(--emph)">2 m 以上</text>
+        <circle cx="365" cy="250" r="14" style="fill:var(--fg)"/>
+        <rect x="352" y="266" width="26" height="24" rx="6" style="fill:var(--fg)"/>
+      </svg>
+    </div>
+  </div>
+  <p class="source">出典：気象庁「雷から身を守るには」https://www.jma.go.jp/jma/kishou/know/toppuu/thunder4-3.html をもとに作成</p>
+  <div class="concl"><span>木は雷から守ってくれない</span></div>
+</section>
+
+<section class="slide" id="s-cghpea">
+  <h2>数えて、すぐ中へ</h2>
+  <div class="body">
+    <ul>
+      <li>光ってから聞こえるまでの秒数に、340 m を掛ける</li>
+      <li>雷鳴が聞こえたら、建物か車の中へ</li>
+      <li>木の下には逃げない</li>
+    </ul>
+  </div>
+  <div class="concl"><span>音が聞こえたら、もう雷の届く所にいる</span></div>
+</section>
+
+</div>
+</body>
+</html>
