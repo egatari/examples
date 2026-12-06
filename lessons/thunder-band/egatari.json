@@ -23,7 +23,7 @@
             "kind": "face",
             "style": "round"
           },
-          "credit": "ボブ：顔は Egatari のプレーヤーが描く簡単な顔（仮）、声は Egatari Studio の合成の声 bob（Irodori-TTS v4.1 Small、MIT）",
+          "credit": "ボブ：顔は Egatari のパーツ集の顔の部品 cast-face 1.0.0（MIT）、声は Egatari Studio の合成の声 bob（Irodori-TTS v4.1 Small、MIT）",
           "license": "CC-BY-4.0"
         },
         "alice": {
@@ -36,7 +36,7 @@
             "kind": "face",
             "style": "drop"
           },
-          "credit": "アリス：顔は Egatari のプレーヤーが描く簡単な顔（仮）、声は Egatari Studio の合成の声 alice（Irodori-TTS v4.1 Small、MIT）",
+          "credit": "アリス：顔は Egatari のパーツ集の顔の部品 cast-face 1.0.0（MIT）、声は Egatari Studio の合成の声 alice（Irodori-TTS v4.1 Small、MIT）",
           "license": "CC-BY-4.0"
         }
       },
