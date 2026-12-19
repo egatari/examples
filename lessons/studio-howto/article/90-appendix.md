@@ -37,9 +37,9 @@ claude.ai（ブラウザやアプリの Claude）や Cowork では、Studio の 
 Node.js が入っていれば、Studio と同じ品質チェックとビルドを、端末から `npx egatari` で動かせる。インストールは要らない。
 
 ```text
-npx egatari@0.6.x doctor
-npx egatari@0.6.x check <作業フォルダ>/deck.html
-npx egatari@0.6.x build <作業フォルダ>/deck.html --portable
+npx egatari@0.7.x doctor
+npx egatari@0.7.x check <作業フォルダ>/deck.html
+npx egatari@0.7.x build <作業フォルダ>/deck.html --portable
 ```
 
 - `doctor`：Node.js・ブラウザ・uv・ffmpeg がそろっているか、入れたスキルが古くないかを調べる。足りないものは入れ方を案内する
