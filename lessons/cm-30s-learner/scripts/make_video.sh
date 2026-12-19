@@ -4,7 +4,7 @@
 # Usage: sh scripts/make_video.sh [music file, default music/wa-modern-30s.m4a]
 set -e
 rm -rf video
-npx egatari@0.6.x video .
+npx egatari@~0.7.0-0 video .
 ffmpeg -v error -y -i video/full.mp4 -i "${1:-music/wa-modern-30s.m4a}" -filter_complex "[1:a]afade=t=out:st=28.5:d=1.5,apad,loudnorm=I=-14:TP=-1.5:LRA=11[a]" \
   -map 0:v -map "[a]" -c:v copy -c:a aac -b:a 192k -ar 48000 -shortest egatari-cm-30s-learner.mp4
 echo "wrote egatari-cm-30s-learner.mp4"
