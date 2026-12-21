@@ -1,0 +1,50 @@
+{
+ "dur": 2.115,
+ "cues": [],
+ "voice": {
+  "engine": "irodori",
+  "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+  "expert": "bob.wav",
+  "novice": "alice.wav",
+  "norm": "-20.0/-1.5/11.0",
+  "pause_ms": 350,
+  "trim": "True/-45dB/0.05",
+  "yomi": "97e68c938e29"
+ },
+ "tts": [
+  [
+   "本研究は ケー を十にしました。"
+  ]
+ ],
+ "turns": [
+  [
+   0.0,
+   2.115
+  ]
+ ],
+ "m4a": {
+  "sha256": "8bc969e1e845447140afeceeadd9d55ff0da12b94eff88acaa7c3f787abf90f3",
+  "mouth": [
+   [
+    0.04,
+    0.42
+   ],
+   [
+    0.46,
+    0.7
+   ],
+   [
+    0.98,
+    1.32
+   ],
+   [
+    1.4,
+    1.92
+   ],
+   [
+    1.98,
+    2.04
+   ]
+  ]
+ }
+}
