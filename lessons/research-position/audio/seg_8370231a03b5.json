@@ -1,0 +1,50 @@
+{
+ "dur": 2.99,
+ "cues": [],
+ "voice": {
+  "engine": "irodori",
+  "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+  "expert": "bob.wav",
+  "novice": "alice.wav",
+  "norm": "-20.0/-1.5/11.0",
+  "pause_ms": 350,
+  "trim": "True/-45dB/0.05",
+  "yomi": "97e68c938e29"
+ },
+ "tts": [
+  [
+   "まず、ポス の売上を一分ごとに集計します。"
+  ]
+ ],
+ "turns": [
+  [
+   0.0,
+   2.99
+  ]
+ ],
+ "m4a": {
+  "sha256": "32a9d397830738347b8315bade8033d15c8b2eb7c8d4fe2d8a9e50dbb06c63dd",
+  "mouth": [
+   [
+    0.04,
+    0.34
+   ],
+   [
+    0.62,
+    1.42
+   ],
+   [
+    1.58,
+    1.68
+   ],
+   [
+    1.8,
+    2.46
+   ],
+   [
+    2.52,
+    2.82
+   ]
+  ]
+ }
+}

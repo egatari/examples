@@ -1,0 +1,1 @@
+{"cards":[{"label":"棚の巡回","value":3,"unit":" 回／日"},{"label":"欠品から検知まで","value":2.24,"digits":1,"unit":" 時間","tone":"emph"},{"label":"機会損失","value":79.6,"digits":0,"unit":" 個／店・日","note":"検知までの間の売り逃し"}]}
