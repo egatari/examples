@@ -1,0 +1,9411 @@
+{
+ "segments": {
+  "s-evfywa:0": {
+   "file": "seg_e1f83bbd1742.m4a",
+   "dur": 9.366,
+   "cues": [],
+   "digest": "e1f83bbd1742",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "78d063a3b613dd999624d5c123d2f0e6c5e1e246c00e6cb2da0f772e81fa9983",
+   "timing": {
+    "sha256": "5dc8e7261c77648e87250809071ed851a59a9b64bbb09aebec1a8ae474770b9d",
+    "turns": [
+     [
+      0.0,
+      9.366
+     ]
+    ],
+    "mouth": [
+     [
+      0.04,
+      0.56
+     ],
+     [
+      0.62,
+      0.86
+     ],
+     [
+      0.9,
+      1.3
+     ],
+     [
+      1.66,
+      1.78
+     ],
+     [
+      1.9,
+      2.42
+     ],
+     [
+      2.46,
+      2.62
+     ],
+     [
+      2.66,
+      3.12
+     ],
+     [
+      3.2,
+      3.32
+     ],
+     [
+      3.38,
+      3.58
+     ],
+     [
+      3.68,
+      3.76
+     ],
+     [
+      3.82,
+      3.92
+     ],
+     [
+      3.98,
+      4.06
+     ],
+     [
+      4.18,
+      4.5
+     ],
+     [
+      5.74,
+      6.26
+     ],
+     [
+      6.54,
+      6.94
+     ],
+     [
+      7.2,
+      7.66
+     ],
+     [
+      7.98,
+      8.22
+     ],
+     [
+      8.26,
+      8.32
+     ],
+     [
+      8.42,
+      8.56
+     ],
+     [
+      8.6,
+      9.1
+     ]
+    ]
+   }
+  },
+  "s-2prlln:0": {
+   "file": "seg_899017d9bae1.m4a",
+   "dur": 5.559,
+   "cues": [],
+   "digest": "899017d9bae1",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "4132c5e3fc588d66d78921476b0fb4ddbd77eb05ab06249c38686e5dd0fd2639",
+   "timing": {
+    "sha256": "4e9d2e9e3bc129ea1507d2b314532321656637ed3a99b5673361ad0311ba7e9d",
+    "turns": [
+     [
+      0.0,
+      5.559
+     ]
+    ],
+    "mouth": [
+     [
+      0.04,
+      0.16
+     ],
+     [
+      0.22,
+      1.1
+     ],
+     [
+      1.16,
+      1.56
+     ],
+     [
+      1.68,
+      1.94
+     ],
+     [
+      2.3,
+      3.48
+     ],
+     [
+      3.62,
+      3.68
+     ],
+     [
+      3.8,
+      4.22
+     ],
+     [
+      4.26,
+      4.42
+     ],
+     [
+      4.46,
+      5.34
+     ],
+     [
+      5.42,
+      5.48
+     ]
+    ]
+   }
+  },
+  "s-2prlln:1": {
+   "file": "seg_ba213681a26f.m4a",
+   "dur": 3.36,
+   "cues": [],
+   "digest": "ba213681a26f",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "2014c0faac93405ad94e7e64fd3c4401c1bd63af6714fada8d4af0448cb06ef3",
+   "timing": {
+    "sha256": "798de0873970195cbdd451d2cdcc4ffd05e681b3a7e6b25f2d1f250bb4da1b29",
+    "turns": [
+     [
+      0.0,
+      3.36
+     ]
+    ],
+    "mouth": [
+     [
+      0.06,
+      0.6
+     ],
+     [
+      0.64,
+      1.74
+     ],
+     [
+      2.08,
+      2.14
+     ],
+     [
+      2.2,
+      2.4
+     ],
+     [
+      2.44,
+      2.62
+     ],
+     [
+      2.72,
+      2.9
+     ],
+     [
+      2.94,
+      3.08
+     ],
+     [
+      3.12,
+      3.18
+     ]
+    ]
+   }
+  },
+  "s-2prlln:2": {
+   "file": "seg_fc95d7eb0687.m4a",
+   "dur": 9.144,
+   "cues": [],
+   "digest": "fc95d7eb0687",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "4caa3e2c19c6f2b900348a31a65831f70a668b90974f620cfc56c1d0e640e0ff",
+   "timing": {
+    "sha256": "cebc1f0f626decf87cd282888f1f3c8a2d8f7a81ac6ebf17bffc18823328244b",
+    "turns": [
+     [
+      0.0,
+      9.144
+     ]
+    ],
+    "mouth": [
+     [
+      0.04,
+      0.16
+     ],
+     [
+      0.28,
+      0.5
+     ],
+     [
+      0.54,
+      0.8
+     ],
+     [
+      0.84,
+      1.1
+     ],
+     [
+      1.14,
+      1.52
+     ],
+     [
+      1.88,
+      2.02
+     ],
+     [
+      2.06,
+      2.38
+     ],
+     [
+      2.52,
+      2.72
+     ],
+     [
+      2.76,
+      3.3
+     ],
+     [
+      3.34,
+      3.42
+     ],
+     [
+      3.48,
+      3.68
+     ],
+     [
+      4.7,
+      5.14
+     ],
+     [
+      5.18,
+      6.16
+     ],
+     [
+      6.24,
+      6.3
+     ],
+     [
+      6.38,
+      6.44
+     ],
+     [
+      6.58,
+      6.86
+     ],
+     [
+      7.22,
+      8.12
+     ],
+     [
+      8.24,
+      8.54
+     ],
+     [
+      8.64,
+      8.76
+     ],
+     [
+      8.82,
+      9.08
+     ]
+    ]
+   }
+  },
+  "s-2prlln:3": {
+   "file": "seg_0f9b4b4f7d00.m4a",
+   "dur": 9.464,
+   "cues": [],
+   "digest": "0f9b4b4f7d00",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "0c5d146ab0c2ef281954a13528cf74ed50a9f44901bcc6647a8761dce5ed8da7",
+   "timing": {
+    "sha256": "e5675f47a1d47ce294dea3cff3b80e4ee097dbc596e1da37c37ca198cc3f509c",
+    "turns": [
+     [
+      0.0,
+      9.464
+     ]
+    ],
+    "mouth": [
+     [
+      0.08,
+      0.64
+     ],
+     [
+      0.74,
+      0.84
+     ],
+     [
+      0.9,
+      0.96
+     ],
+     [
+      1.02,
+      1.18
+     ],
+     [
+      1.38,
+      1.86
+     ],
+     [
+      2,
+      2.06
+     ],
+     [
+      2.12,
+      2.42
+     ],
+     [
+      2.46,
+      2.56
+     ],
+     [
+      3.58,
+      3.76
+     ],
+     [
+      3.8,
+      4.26
+     ],
+     [
+      4.3,
+      4.44
+     ],
+     [
+      4.76,
+      5.2
+     ],
+     [
+      5.42,
+      5.78
+     ],
+     [
+      6.78,
+      6.88
+     ],
+     [
+      7.02,
+      7.28
+     ],
+     [
+      7.34,
+      7.52
+     ],
+     [
+      7.56,
+      7.72
+     ],
+     [
+      7.76,
+      7.9
+     ],
+     [
+      8.18,
+      8.5
+     ],
+     [
+      8.58,
+      8.94
+     ],
+     [
+      9.04,
+      9.2
+     ],
+     [
+      9.32,
+      9.4
+     ]
+    ]
+   }
+  },
+  "s-2prlln:concl": {
+   "file": "seg_dfe1ced737a5.m4a",
+   "dur": 6.922,
+   "cues": [],
+   "digest": "dfe1ced737a5",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "c38e832d96c0983abddb30572b6e7eed9672753df37e4c3a8298a0c6e1d1fd9e",
+   "timing": {
+    "sha256": "2933f46afd000ce13ad9733a809e8d9ebde54cc9529fbe1709a6166b4d0386ae",
+    "turns": [
+     [
+      0.0,
+      6.922
+     ]
+    ],
+    "mouth": [
+     [
+      0.06,
+      0.38
+     ],
+     [
+      0.8,
+      1.4
+     ],
+     [
+      1.46,
+      1.52
+     ],
+     [
+      1.56,
+      1.86
+     ],
+     [
+      2.22,
+      2.58
+     ],
+     [
+      2.74,
+      3.1
+     ],
+     [
+      3.16,
+      3.58
+     ],
+     [
+      4.6,
+      5.52
+     ],
+     [
+      5.68,
+      5.84
+     ],
+     [
+      5.88,
+      6.04
+     ],
+     [
+      6.12,
+      6.38
+     ],
+     [
+      6.62,
+      6.74
+     ]
+    ]
+   }
+  },
+  "s-62qrf4:0": {
+   "file": "seg_98f016446a3e.m4a",
+   "dur": 5.51,
+   "cues": [],
+   "digest": "98f016446a3e",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "3373890c2e02fb92b15b6a7cc9f9a80d2da40c9c3fb319de47e0dcb50461f53d",
+   "timing": {
+    "sha256": "5c9a0f72fe31f420cfa05eb5441f5bffe59f6428f2c5c203894e46ef633753cb",
+    "turns": [
+     [
+      0.0,
+      5.51
+     ]
+    ],
+    "mouth": [
+     [
+      0.04,
+      0.44
+     ],
+     [
+      0.48,
+      0.8
+     ],
+     [
+      0.84,
+      1
+     ],
+     [
+      1.04,
+      1.22
+     ],
+     [
+      2.22,
+      2.3
+     ],
+     [
+      2.34,
+      2.72
+     ],
+     [
+      2.76,
+      2.84
+     ],
+     [
+      2.88,
+      3
+     ],
+     [
+      3.26,
+      3.82
+     ],
+     [
+      3.86,
+      4.16
+     ],
+     [
+      4.4,
+      4.48
+     ],
+     [
+      4.52,
+      5.14
+     ],
+     [
+      5.2,
+      5.34
+     ]
+    ]
+   }
+  },
+  "s-62qrf4:1": {
+   "file": "seg_d47cbffe9f9c.m4a",
+   "dur": 16.424,
+   "cues": [],
+   "digest": "d47cbffe9f9c",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "2e9af7f03356d74e1657a3ad027e18733d438b95e173c9d3f8303ff83a8b6fdf",
+   "timing": {
+    "sha256": "cba9f30ea0f933f9fcc171196112e0a0ecc05239cb94bf7d2e9acf8f3132b9c0",
+    "turns": [
+     [
+      0.0,
+      16.424
+     ]
+    ],
+    "mouth": [
+     [
+      0.04,
+      0.56
+     ],
+     [
+      0.6,
+      0.76
+     ],
+     [
+      0.82,
+      1.14
+     ],
+     [
+      1.22,
+      1.4
+     ],
+     [
+      1.68,
+      2.46
+     ],
+     [
+      2.6,
+      2.82
+     ],
+     [
+      3.92,
+      4.46
+     ],
+     [
+      4.5,
+      4.56
+     ],
+     [
+      4.6,
+      4.76
+     ],
+     [
+      4.82,
+      4.92
+     ],
+     [
+      5,
+      5.22
+     ],
+     [
+      5.28,
+      5.36
+     ],
+     [
+      5.4,
+      5.58
+     ],
+     [
+      5.7,
+      6.34
+     ],
+     [
+      7,
+      7.06
+     ],
+     [
+      7.1,
+      7.24
+     ],
+     [
+      7.28,
+      7.68
+     ],
+     [
+      7.82,
+      8.18
+     ],
+     [
+      8.22,
+      8.4
+     ],
+     [
+      8.44,
+      8.5
+     ],
+     [
+      8.56,
+      8.92
+     ],
+     [
+      9.08,
+      9.14
+     ],
+     [
+      9.18,
+      9.48
+     ],
+     [
+      9.56,
+      9.62
+     ],
+     [
+      9.72,
+      10.04
+     ],
+     [
+      11.46,
+      12.26
+     ],
+     [
+      12.4,
+      13.06
+     ],
+     [
+      13.1,
+      13.28
+     ],
+     [
+      13.36,
+      13.6
+     ],
+     [
+      14.02,
+      14.18
+     ],
+     [
+      14.24,
+      14.64
+     ],
+     [
+      14.8,
+      14.92
+     ],
+     [
+      14.96,
+      15.76
+     ],
+     [
+      15.8,
+      15.96
+     ],
+     [
+      16,
+      16.12
+     ],
+     [
+      16.16,
+      16.26
+     ]
+    ]
+   }
+  },
+  "s-62qrf4:2": {
+   "file": "seg_3e2674b96804.m4a",
+   "dur": 9.788,
+   "cues": [],
+   "digest": "3e2674b96804",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "b21529b95db9681cc84550dda1264f90a036a6115de5ef3c2cd3b212a4b57811",
+   "timing": {
+    "sha256": "2cfd018be12ff5a4546ecfa06f01919bea8266f10324f2cf22d7963def633e11",
+    "turns": [
+     [
+      0.0,
+      9.788
+     ]
+    ],
+    "mouth": [
+     [
+      0.06,
+      0.88
+     ],
+     [
+      0.92,
+      1.1
+     ],
+     [
+      1.34,
+      1.58
+     ],
+     [
+      1.62,
+      1.96
+     ],
+     [
+      2.02,
+      2.16
+     ],
+     [
+      2.2,
+      2.36
+     ],
+     [
+      2.4,
+      2.58
+     ],
+     [
+      2.72,
+      2.84
+     ],
+     [
+      2.88,
+      3.06
+     ],
+     [
+      3.12,
+      3.36
+     ],
+     [
+      3.5,
+      3.78
+     ],
+     [
+      3.84,
+      4.12
+     ],
+     [
+      4.16,
+      4.26
+     ],
+     [
+      5.44,
+      5.58
+     ],
+     [
+      5.62,
+      5.82
+     ],
+     [
+      5.86,
+      6.08
+     ],
+     [
+      6.24,
+      6.3
+     ],
+     [
+      6.36,
+      6.84
+     ],
+     [
+      7.64,
+      8.14
+     ],
+     [
+      8.44,
+      8.8
+     ],
+     [
+      8.84,
+      9.62
+     ]
+    ]
+   }
+  },
+  "s-62qrf4:concl": {
+   "file": "seg_28bfc77c7035.m4a",
+   "dur": 5.096,
+   "cues": [],
+   "digest": "28bfc77c7035",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "c2f529da433cdad1b8165df52d1725ed01f5c94a16b57cfdc5fdfa2cbc4f97c1",
+   "timing": {
+    "sha256": "6d5ca1bdd756fa49bf2d86fb46c1c95f35f282d9e56cab2bd87f75a2d42f3797",
+    "turns": [
+     [
+      0.0,
+      5.096
+     ]
+    ],
+    "mouth": [
+     [
+      0.04,
+      0.48
+     ],
+     [
+      0.54,
+      0.6
+     ],
+     [
+      0.66,
+      0.98
+     ],
+     [
+      1.3,
+      1.58
+     ],
+     [
+      1.62,
+      2.38
+     ],
+     [
+      2.42,
+      2.58
+     ],
+     [
+      2.76,
+      3.1
+     ],
+     [
+      3.42,
+      3.8
+     ],
+     [
+      3.86,
+      4.1
+     ],
+     [
+      4.14,
+      4.2
+     ],
+     [
+      4.24,
+      4.56
+     ],
+     [
+      4.6,
+      4.66
+     ],
+     [
+      4.72,
+      4.82
+     ],
+     [
+      4.86,
+      4.92
+     ]
+    ]
+   }
+  },
+  "s-nmezuq:0": {
+   "file": "seg_58d4c17bf13b.m4a",
+   "dur": 0.984,
+   "cues": [],
+   "digest": "58d4c17bf13b",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "677b433f4955bbaa80f67bed0a4b6b36548baf3ff343a63754839cef24de58c2",
+   "timing": {
+    "sha256": "beb10b84f3a18ad1c08e662ebfceb72a7af9deb6beb56d06cc3580f901149b44",
+    "turns": [
+     [
+      0.0,
+      0.984
+     ]
+    ],
+    "mouth": [
+     [
+      0.08,
+      0.4
+     ],
+     [
+      0.52,
+      0.6
+     ],
+     [
+      0.68,
+      0.8
+     ]
+    ]
+   }
+  },
+  "s-nmezuq:1": {
+   "file": "seg_cf1527f180fe.m4a",
+   "dur": 5.217,
+   "cues": [],
+   "digest": "cf1527f180fe",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "ffe3b45a14233e9bd931b62b0259cec0c38ad7d94dd2d3077e542b5e53f46203",
+   "timing": {
+    "sha256": "46260b005e938e4379789df7376a5ba2f6ae3023e680207b774b3f20dd77398b",
+    "turns": [
+     [
+      0.0,
+      5.217
+     ]
+    ],
+    "mouth": [
+     [
+      0.08,
+      0.58
+     ],
+     [
+      0.92,
+      1.76
+     ],
+     [
+      1.8,
+      1.98
+     ],
+     [
+      2.3,
+      2.42
+     ],
+     [
+      2.56,
+      3.42
+     ],
+     [
+      3.5,
+      3.66
+     ],
+     [
+      3.7,
+      3.86
+     ],
+     [
+      3.92,
+      4.24
+     ],
+     [
+      4.28,
+      4.34
+     ],
+     [
+      4.4,
+      4.54
+     ],
+     [
+      4.58,
+      4.68
+     ],
+     [
+      4.96,
+      5.04
+     ]
+    ]
+   }
+  },
+  "s-nmezuq:2": {
+   "file": "seg_6cbc50be5514.m4a",
+   "dur": 9.417,
+   "cues": [],
+   "digest": "6cbc50be5514",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "73cd1f25932e9b7c99b9ecda6ddd061ed6c244119ee1537cdeba907b7637b3d1",
+   "timing": {
+    "sha256": "115ee1fadc95f4ef81432dfa517b88070779863ed0972717c4d5eb39aabca83d",
+    "turns": [
+     [
+      0.0,
+      9.417
+     ]
+    ],
+    "mouth": [
+     [
+      0.14,
+      0.22
+     ],
+     [
+      0.26,
+      0.6
+     ],
+     [
+      0.9,
+      1
+     ],
+     [
+      1.04,
+      1.46
+     ],
+     [
+      1.54,
+      2.1
+     ],
+     [
+      2.18,
+      2.26
+     ],
+     [
+      2.8,
+      2.98
+     ],
+     [
+      3.04,
+      3.12
+     ],
+     [
+      3.44,
+      3.84
+     ],
+     [
+      3.98,
+      4.22
+     ],
+     [
+      4.28,
+      4.36
+     ],
+     [
+      4.7,
+      4.76
+     ],
+     [
+      5.96,
+      6.9
+     ],
+     [
+      6.94,
+      7.32
+     ],
+     [
+      7.6,
+      8.1
+     ],
+     [
+      8.22,
+      8.88
+     ],
+     [
+      8.92,
+      9.24
+     ]
+    ]
+   }
+  },
+  "s-nmezuq:concl": {
+   "file": "seg_bd1e96dc83c8.m4a",
+   "dur": 2.918,
+   "cues": [],
+   "digest": "bd1e96dc83c8",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "e0009d763ad8a8c44552438b917a48758308345cf98d71a01d0c9f9874d0e898",
+   "timing": {
+    "sha256": "55a283157eb56ada4b89a234151216ff4fc6c461487be73bcadd2cafb44cbf49",
+    "turns": [
+     [
+      0.0,
+      2.918
+     ]
+    ],
+    "mouth": [
+     [
+      0.06,
+      0.38
+     ],
+     [
+      0.44,
+      0.56
+     ],
+     [
+      0.6,
+      0.7
+     ],
+     [
+      0.74,
+      0.92
+     ],
+     [
+      0.96,
+      1.16
+     ],
+     [
+      1.2,
+      1.38
+     ],
+     [
+      1.44,
+      1.7
+     ],
+     [
+      1.98,
+      2.8
+     ]
+    ]
+   }
+  },
+  "s-omvwdi:0": {
+   "file": "seg_91bd14367a6b.m4a",
+   "dur": 1.036,
+   "cues": [],
+   "digest": "91bd14367a6b",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "388fea00035fc3d676926ec1934af64055bddb7a7736133fb1aa7d6e899f8fe1",
+   "timing": {
+    "sha256": "f38d390ef29907cb418fc27fd30c2ef128db4fd6f75db5eda5f419e49ce70cfe",
+    "turns": [
+     [
+      0.0,
+      1.036
+     ]
+    ],
+    "mouth": [
+     [
+      0.04,
+      0.34
+     ],
+     [
+      0.46,
+      0.58
+     ],
+     [
+      0.64,
+      0.86
+     ]
+    ]
+   }
+  },
+  "s-4dzocu:0": {
+   "file": "seg_441b72c4131f.m4a",
+   "dur": 4.781,
+   "cues": [],
+   "digest": "441b72c4131f",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "b5707b6eb9ddebac4038b569684f3427ce27f506c7ce087f040d52e0a3e23a8b",
+   "timing": {
+    "sha256": "5ac64407ae79ec4ba8cc2ae324638129280ca27c30774f9d0bf5eac76f12e51b",
+    "turns": [
+     [
+      0.0,
+      4.781
+     ]
+    ],
+    "mouth": [
+     [
+      0.06,
+      0.14
+     ],
+     [
+      0.18,
+      0.28
+     ],
+     [
+      0.42,
+      0.66
+     ],
+     [
+      0.7,
+      0.76
+     ],
+     [
+      1.66,
+      1.82
+     ],
+     [
+      1.88,
+      2.64
+     ],
+     [
+      2.68,
+      3.02
+     ],
+     [
+      3.1,
+      3.2
+     ],
+     [
+      3.48,
+      4.18
+     ],
+     [
+      4.3,
+      4.56
+     ],
+     [
+      4.64,
+      4.7
+     ]
+    ]
+   }
+  },
+  "s-4dzocu:1": {
+   "file": "seg_884a57be1b5c.m4a",
+   "dur": 2.894,
+   "cues": [],
+   "digest": "884a57be1b5c",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "5a6404bef069d88991f6ec373a5fc115e439563a6f2a7a0e6e0dd714c12ed1c8",
+   "timing": {
+    "sha256": "da2eff8ddfcfc31bd6e98eaf999a88d957a256e73fc76539aad41a5a24039ee8",
+    "turns": [
+     [
+      0.0,
+      2.894
+     ]
+    ],
+    "mouth": [
+     [
+      0.04,
+      0.44
+     ],
+     [
+      0.66,
+      0.78
+     ],
+     [
+      0.82,
+      1.26
+     ],
+     [
+      1.3,
+      1.76
+     ],
+     [
+      1.82,
+      1.98
+     ],
+     [
+      2.1,
+      2.36
+     ],
+     [
+      2.5,
+      2.72
+     ]
+    ]
+   }
+  },
+  "s-4dzocu:2": {
+   "file": "seg_0bf21066f458.m4a",
+   "dur": 4.892,
+   "cues": [],
+   "digest": "0bf21066f458",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "d0aac789b415328d190b34234bfa8059932fe2d1dd284abb7b996a06156f3543",
+   "timing": {
+    "sha256": "e5471921ec1148d9aee455ccf232d2e1e459ab310d6f79665391e0af254aa173",
+    "turns": [
+     [
+      0.0,
+      4.892
+     ]
+    ],
+    "mouth": [
+     [
+      0.04,
+      0.22
+     ],
+     [
+      0.28,
+      0.56
+     ],
+     [
+      0.66,
+      1.54
+     ],
+     [
+      2.28,
+      2.88
+     ],
+     [
+      3.14,
+      3.34
+     ],
+     [
+      3.38,
+      3.64
+     ],
+     [
+      3.76,
+      4.02
+     ],
+     [
+      4.12,
+      4.48
+     ],
+     [
+      4.52,
+      4.72
+     ]
+    ]
+   }
+  },
+  "s-4dzocu:3": {
+   "file": "seg_c57a3b9fe388.m4a",
+   "dur": 7.993,
+   "cues": [],
+   "digest": "c57a3b9fe388",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "474d83cb103fe5903933b8626c17a82fa6aae1cee74d707d018caf305a872767",
+   "timing": {
+    "sha256": "0e5931f03fb47e1a0b9a8da6a571ea2e5cb5dde3a09db7681082c58b3a12be94",
+    "turns": [
+     [
+      0.0,
+      7.993
+     ]
+    ],
+    "mouth": [
+     [
+      0.02,
+      0.1
+     ],
+     [
+      0.16,
+      0.44
+     ],
+     [
+      0.52,
+      0.86
+     ],
+     [
+      0.9,
+      1.18
+     ],
+     [
+      1.5,
+      1.8
+     ],
+     [
+      1.84,
+      2.18
+     ],
+     [
+      2.22,
+      2.44
+     ],
+     [
+      2.9,
+      3.44
+     ],
+     [
+      3.6,
+      3.7
+     ],
+     [
+      3.74,
+      3.98
+     ],
+     [
+      4.04,
+      4.24
+     ],
+     [
+      4.3,
+      4.46
+     ],
+     [
+      4.5,
+      4.64
+     ],
+     [
+      4.72,
+      4.78
+     ],
+     [
+      5.98,
+      6.08
+     ],
+     [
+      6.12,
+      6.28
+     ],
+     [
+      6.32,
+      6.62
+     ],
+     [
+      6.84,
+      6.92
+     ],
+     [
+      6.96,
+      7.22
+     ],
+     [
+      7.34,
+      7.4
+     ],
+     [
+      7.46,
+      7.72
+     ],
+     [
+      7.76,
+      7.82
+     ]
+    ]
+   }
+  },
+  "s-4dzocu:4": {
+   "file": "seg_668262d8fd64.m4a",
+   "dur": 8.89,
+   "cues": [],
+   "digest": "668262d8fd64",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "accfa31a278cb35038dd52264644fa3c3a3068db3b274bc0dbc2ce032cab9bd7",
+   "timing": {
+    "sha256": "225d847760f0d432b52045ab9db3f21560832b407aabe4cbe6e0fced55644e2b",
+    "turns": [
+     [
+      0.0,
+      8.89
+     ]
+    ],
+    "mouth": [
+     [
+      0.04,
+      0.28
+     ],
+     [
+      0.32,
+      0.62
+     ],
+     [
+      0.86,
+      0.94
+     ],
+     [
+      0.98,
+      1.4
+     ],
+     [
+      1.44,
+      1.78
+     ],
+     [
+      2.28,
+      2.54
+     ],
+     [
+      2.84,
+      3.28
+     ],
+     [
+      3.58,
+      4.24
+     ],
+     [
+      5.26,
+      5.52
+     ],
+     [
+      5.56,
+      5.74
+     ],
+     [
+      6,
+      6.46
+     ],
+     [
+      6.66,
+      6.74
+     ],
+     [
+      6.78,
+      7.1
+     ],
+     [
+      7.38,
+      7.88
+     ],
+     [
+      8.18,
+      8.36
+     ],
+     [
+      8.48,
+      8.72
+     ],
+     [
+      8.76,
+      8.82
+     ]
+    ]
+   }
+  },
+  "s-4dzocu:5": {
+   "file": "seg_1add024577bd.m4a",
+   "dur": 7.58,
+   "cues": [],
+   "digest": "1add024577bd",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "14bc6c6b67539fd5fde72afb6b48714e9d7e342da37f9e83f46b8fcfbe3d13d6",
+   "timing": {
+    "sha256": "be3b019f0cb1451f91c3204e1c7a9c2d16687c9976d38d45b6cb157027d37a6f",
+    "turns": [
+     [
+      0.0,
+      7.58
+     ]
+    ],
+    "mouth": [
+     [
+      0.04,
+      0.4
+     ],
+     [
+      0.44,
+      0.62
+     ],
+     [
+      0.66,
+      0.74
+     ],
+     [
+      0.86,
+      1.72
+     ],
+     [
+      1.76,
+      1.94
+     ],
+     [
+      2.06,
+      2.12
+     ],
+     [
+      3.12,
+      3.66
+     ],
+     [
+      3.72,
+      3.96
+     ],
+     [
+      4.1,
+      4.16
+     ],
+     [
+      4.2,
+      4.42
+     ],
+     [
+      4.46,
+      4.76
+     ],
+     [
+      4.8,
+      4.9
+     ],
+     [
+      5.28,
+      6.02
+     ],
+     [
+      6.08,
+      6.28
+     ],
+     [
+      6.48,
+      7.42
+     ]
+    ]
+   }
+  },
+  "s-4dzocu:concl": {
+   "file": "seg_db86e7bc1eb8.m4a",
+   "dur": 4.71,
+   "cues": [],
+   "digest": "db86e7bc1eb8",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "65c17e11fdc26fbcb6bef2b8eb0340dbfaa34d02c93e6e0b3a20e82789b5e635",
+   "timing": {
+    "sha256": "9e02e26afbdb7a0b8aa2463115301482b9fba7acec63d18331401da5dc625bee",
+    "turns": [
+     [
+      0.0,
+      4.71
+     ]
+    ],
+    "mouth": [
+     [
+      0.04,
+      0.56
+     ],
+     [
+      0.66,
+      0.76
+     ],
+     [
+      0.8,
+      0.88
+     ],
+     [
+      1.3,
+      1.56
+     ],
+     [
+      1.6,
+      1.92
+     ],
+     [
+      1.96,
+      2.38
+     ],
+     [
+      2.48,
+      2.58
+     ],
+     [
+      2.84,
+      3.06
+     ],
+     [
+      3.12,
+      3.34
+     ],
+     [
+      3.46,
+      3.64
+     ],
+     [
+      3.7,
+      4.12
+     ],
+     [
+      4.16,
+      4.54
+     ]
+    ]
+   }
+  },
+  "s-dle257:0": {
+   "file": "seg_4061635fb3d8.m4a",
+   "dur": 7.655,
+   "cues": [],
+   "digest": "4061635fb3d8",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "4bc139e5bc4e4143467ffda3544c950a25a9663e420a54930fe012d2f0f0d291",
+   "timing": {
+    "sha256": "16d70eb0b1d84b763889e43d47de5c51d478fc289d4b90eb913f67a32a31de4a",
+    "turns": [
+     [
+      0.0,
+      7.655
+     ]
+    ],
+    "mouth": [
+     [
+      0.04,
+      0.4
+     ],
+     [
+      0.44,
+      0.68
+     ],
+     [
+      0.9,
+      1.16
+     ],
+     [
+      1.26,
+      1.44
+     ],
+     [
+      1.48,
+      1.7
+     ],
+     [
+      1.74,
+      2
+     ],
+     [
+      2.06,
+      2.44
+     ],
+     [
+      2.48,
+      2.6
+     ],
+     [
+      2.64,
+      2.72
+     ],
+     [
+      3.78,
+      4.64
+     ],
+     [
+      5.24,
+      5.8
+     ],
+     [
+      6,
+      7.16
+     ],
+     [
+      7.2,
+      7.5
+     ]
+    ]
+   }
+  },
+  "s-dle257:1": {
+   "file": "seg_585f2bbb3327.m4a",
+   "dur": 8.066,
+   "cues": [],
+   "digest": "585f2bbb3327",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "ba61a5a66ce8607041b5fc06cef637beacce04b878b5c1951030f92cacb81b50",
+   "timing": {
+    "sha256": "cf38f036ff92af64084fbbe64c452d1f88695c824c95c5d779a636ed1da65ce2",
+    "turns": [
+     [
+      0.0,
+      8.066
+     ]
+    ],
+    "mouth": [
+     [
+      0.06,
+      0.62
+     ],
+     [
+      0.7,
+      1.48
+     ],
+     [
+      1.9,
+      2.06
+     ],
+     [
+      2.1,
+      2.3
+     ],
+     [
+      2.36,
+      2.58
+     ],
+     [
+      2.64,
+      2.72
+     ],
+     [
+      3.02,
+      3.24
+     ],
+     [
+      3.3,
+      3.9
+     ],
+     [
+      3.96,
+      4.3
+     ],
+     [
+      4.34,
+      4.54
+     ],
+     [
+      5.56,
+      6.12
+     ],
+     [
+      6.16,
+      6.48
+     ],
+     [
+      6.72,
+      6.78
+     ],
+     [
+      6.82,
+      7.18
+     ],
+     [
+      7.26,
+      7.78
+     ],
+     [
+      7.82,
+      7.88
+     ]
+    ]
+   }
+  },
+  "s-dle257:2": {
+   "file": "seg_6e7dd178fa77.m4a",
+   "dur": 13.749,
+   "cues": [],
+   "digest": "6e7dd178fa77",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "eafc565e6dac5e02015e43ec783f1c91e3ad197658dff456bc7084c462fa2ae0",
+   "timing": {
+    "sha256": "766454437c1a2c4a36f12b1ea606d87a54ae21d627aa870671ba3fbaecd43812",
+    "turns": [
+     [
+      0.0,
+      13.749
+     ]
+    ],
+    "mouth": [
+     [
+      0.06,
+      0.62
+     ],
+     [
+      0.92,
+      1.16
+     ],
+     [
+      1.2,
+      1.98
+     ],
+     [
+      2.1,
+      2.3
+     ],
+     [
+      2.4,
+      2.48
+     ],
+     [
+      2.62,
+      2.96
+     ],
+     [
+      3.04,
+      3.1
+     ],
+     [
+      3.86,
+      3.96
+     ],
+     [
+      4,
+      4.08
+     ],
+     [
+      4.12,
+      4.34
+     ],
+     [
+      4.38,
+      4.66
+     ],
+     [
+      4.74,
+      5.34
+     ],
+     [
+      6.44,
+      7.26
+     ],
+     [
+      7.3,
+      7.62
+     ],
+     [
+      7.66,
+      7.78
+     ],
+     [
+      8.06,
+      9.18
+     ],
+     [
+      9.26,
+      9.34
+     ],
+     [
+      10.3,
+      10.68
+     ],
+     [
+      10.72,
+      11.24
+     ],
+     [
+      11.28,
+      11.52
+     ],
+     [
+      11.6,
+      12.16
+     ],
+     [
+      12.22,
+      12.32
+     ],
+     [
+      12.6,
+      12.74
+     ],
+     [
+      12.8,
+      13.56
+     ]
+    ]
+   }
+  },
+  "s-dle257:concl": {
+   "file": "seg_2f7c3b467773.m4a",
+   "dur": 4.665,
+   "cues": [],
+   "digest": "2f7c3b467773",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "fe8afe3ae34cc4fc3a589fcfa57ec1e98e01dcfafdd0aa322082cab4e4908b38",
+   "timing": {
+    "sha256": "bcd77319a58ec9c1312f7116fe8f165b56a5875c06f3fd82d48983ab990e39db",
+    "turns": [
+     [
+      0.0,
+      4.665
+     ]
+    ],
+    "mouth": [
+     [
+      0.04,
+      0.28
+     ],
+     [
+      0.36,
+      0.98
+     ],
+     [
+      1.44,
+      1.74
+     ],
+     [
+      1.9,
+      2.38
+     ],
+     [
+      2.46,
+      2.68
+     ],
+     [
+      2.72,
+      3.02
+     ],
+     [
+      3.24,
+      3.36
+     ],
+     [
+      3.5,
+      3.74
+     ],
+     [
+      3.8,
+      4.48
+     ]
+    ]
+   }
+  },
+  "s-qcrkjf:0": {
+   "file": "seg_a9c535ad58eb.m4a",
+   "dur": 1.638,
+   "cues": [],
+   "digest": "a9c535ad58eb",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "f6100f3455d57575edce8ff90b04f5709fa6716cbb32e461cb6c62d7412a8258",
+   "timing": {
+    "sha256": "b04d94e556252ce6f53886a4330b6603beb3659a0205c971e7a4cd0d594aa739",
+    "turns": [
+     [
+      0.0,
+      1.638
+     ]
+    ],
+    "mouth": [
+     [
+      0.06,
+      0.22
+     ],
+     [
+      0.28,
+      0.54
+     ],
+     [
+      0.66,
+      0.78
+     ],
+     [
+      0.88,
+      1.22
+     ],
+     [
+      1.28,
+      1.38
+     ],
+     [
+      1.42,
+      1.48
+     ]
+    ]
+   }
+  },
+  "s-qcrkjf:1": {
+   "file": "seg_8370231a03b5.m4a",
+   "dur": 2.99,
+   "cues": [],
+   "digest": "8370231a03b5",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "218832f59a5e203555066c7f0605d83f95a6c51aa1f92670c2556a42e0facaed",
+   "timing": {
+    "sha256": "32a9d397830738347b8315bade8033d15c8b2eb7c8d4fe2d8a9e50dbb06c63dd",
+    "turns": [
+     [
+      0.0,
+      2.99
+     ]
+    ],
+    "mouth": [
+     [
+      0.04,
+      0.34
+     ],
+     [
+      0.62,
+      1.42
+     ],
+     [
+      1.58,
+      1.68
+     ],
+     [
+      1.8,
+      2.46
+     ],
+     [
+      2.52,
+      2.82
+     ]
+    ]
+   }
+  },
+  "s-qcrkjf:2": {
+   "file": "seg_5b8b8b2754f9.m4a",
+   "dur": 4.985,
+   "cues": [],
+   "digest": "5b8b8b2754f9",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "b85400391aab1a45d0368a1a8baf466f157250e8f987157c5ab2f481ee8eb094",
+   "timing": {
+    "sha256": "1a78929e38d3b1e8ef7cf6e974a4617809d7aa8f913505937fcba29554e5a622",
+    "turns": [
+     [
+      0.0,
+      4.985
+     ]
+    ],
+    "mouth": [
+     [
+      0.06,
+      0.42
+     ],
+     [
+      0.68,
+      1.3
+     ],
+     [
+      1.74,
+      1.92
+     ],
+     [
+      1.96,
+      2.02
+     ],
+     [
+      2.06,
+      2.24
+     ],
+     [
+      2.32,
+      3.26
+     ],
+     [
+      3.48,
+      3.8
+     ],
+     [
+      3.84,
+      4.1
+     ],
+     [
+      4.16,
+      4.22
+     ],
+     [
+      4.36,
+      4.44
+     ],
+     [
+      4.58,
+      4.82
+     ]
+    ]
+   }
+  },
+  "s-qcrkjf:3": {
+   "file": "seg_d27ab339d14f.m4a",
+   "dur": 7.139,
+   "cues": [],
+   "digest": "d27ab339d14f",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "cf2b7f95da34a6438bb1a626bf2ce9c477b4b2110c0b28f2705edb76e8056423",
+   "timing": {
+    "sha256": "795268c9b1051fa61079e0f54708f1e900b5f0fa3f7df1d6d7c925b2f0216da8",
+    "turns": [
+     [
+      0.0,
+      7.139
+     ]
+    ],
+    "mouth": [
+     [
+      0.06,
+      0.94
+     ],
+     [
+      1.26,
+      1.36
+     ],
+     [
+      1.4,
+      1.68
+     ],
+     [
+      1.72,
+      2.2
+     ],
+     [
+      2.34,
+      2.78
+     ],
+     [
+      2.82,
+      3.2
+     ],
+     [
+      3.48,
+      3.96
+     ],
+     [
+      4.02,
+      4.18
+     ],
+     [
+      4.22,
+      4.48
+     ],
+     [
+      5.52,
+      5.72
+     ],
+     [
+      5.76,
+      6.04
+     ],
+     [
+      6.14,
+      6.24
+     ],
+     [
+      6.28,
+      6.46
+     ],
+     [
+      6.5,
+      6.98
+     ]
+    ]
+   }
+  },
+  "s-qcrkjf:4": {
+   "file": "seg_b268751231f7.m4a",
+   "dur": 7.169,
+   "cues": [],
+   "digest": "b268751231f7",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "970a240bb7bb01834794815bc1b7ad70c0c2bf2bc6f9480bcdc3f1972206060e",
+   "timing": {
+    "sha256": "d3b8722820af0ce6f0f61813354b833b81d5beb434fba9c7581366228ad6e2eb",
+    "turns": [
+     [
+      0.0,
+      7.169
+     ]
+    ],
+    "mouth": [
+     [
+      0.04,
+      0.42
+     ],
+     [
+      0.48,
+      0.82
+     ],
+     [
+      1.04,
+      1.36
+     ],
+     [
+      1.48,
+      1.92
+     ],
+     [
+      3,
+      3.34
+     ],
+     [
+      3.38,
+      3.56
+     ],
+     [
+      3.64,
+      4.1
+     ],
+     [
+      4.2,
+      4.92
+     ],
+     [
+      5.3,
+      5.62
+     ],
+     [
+      5.74,
+      6.46
+     ],
+     [
+      6.54,
+      6.68
+     ],
+     [
+      6.72,
+      7
+     ]
+    ]
+   }
+  },
+  "s-qcrkjf:concl": {
+   "file": "seg_83ac3fdc2d18.m4a",
+   "dur": 3.672,
+   "cues": [],
+   "digest": "83ac3fdc2d18",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "24b29b9ab919b92629af635d20c1a1cec6875af4ba6542d2c52925de8977593b",
+   "timing": {
+    "sha256": "d4d2580dd73e59c6585d7a978be9c1e6a1ef3fb71c343d030b69aea81b400de7",
+    "turns": [
+     [
+      0.0,
+      3.672
+     ]
+    ],
+    "mouth": [
+     [
+      0.04,
+      0.48
+     ],
+     [
+      0.6,
+      0.68
+     ],
+     [
+      0.72,
+      1.12
+     ],
+     [
+      1.58,
+      2.08
+     ],
+     [
+      2.32,
+      2.42
+     ],
+     [
+      2.46,
+      2.66
+     ],
+     [
+      2.8,
+      2.88
+     ],
+     [
+      2.98,
+      3.3
+     ],
+     [
+      3.34,
+      3.5
+     ]
+    ]
+   }
+  },
+  "s-j5ru52:0": {
+   "file": "seg_25dafaa03adb.m4a",
+   "dur": 12.312,
+   "cues": [],
+   "digest": "25dafaa03adb",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "0d6ad97d9c52258d2bfdfeabbf53e47c118219274f433ff2fafba7a2a574183e",
+   "timing": {
+    "sha256": "d9eebe5445020785b022b65372fab952dc353fb51ffef99e4922faab21407898",
+    "turns": [
+     [
+      0.0,
+      12.312
+     ]
+    ],
+    "mouth": [
+     [
+      0.06,
+      0.14
+     ],
+     [
+      0.18,
+      0.58
+     ],
+     [
+      0.62,
+      0.9
+     ],
+     [
+      0.96,
+      1.2
+     ],
+     [
+      1.24,
+      1.38
+     ],
+     [
+      1.64,
+      1.82
+     ],
+     [
+      1.86,
+      2.38
+     ],
+     [
+      2.44,
+      2.58
+     ],
+     [
+      2.62,
+      2.8
+     ],
+     [
+      3.36,
+      3.48
+     ],
+     [
+      3.62,
+      3.86
+     ],
+     [
+      3.9,
+      4.42
+     ],
+     [
+      4.5,
+      4.78
+     ],
+     [
+      4.82,
+      5
+     ],
+     [
+      5.32,
+      5.64
+     ],
+     [
+      5.68,
+      5.88
+     ],
+     [
+      5.96,
+      6.16
+     ],
+     [
+      7.4,
+      7.98
+     ],
+     [
+      8.1,
+      8.2
+     ],
+     [
+      8.24,
+      8.38
+     ],
+     [
+      8.46,
+      8.58
+     ],
+     [
+      8.64,
+      8.78
+     ],
+     [
+      9.26,
+      9.78
+     ],
+     [
+      10.02,
+      10.1
+     ],
+     [
+      10.24,
+      10.46
+     ],
+     [
+      10.52,
+      10.7
+     ],
+     [
+      10.74,
+      10.88
+     ],
+     [
+      10.92,
+      11.32
+     ],
+     [
+      11.36,
+      11.7
+     ],
+     [
+      11.74,
+      11.88
+     ],
+     [
+      11.92,
+      12.06
+     ]
+    ]
+   }
+  },
+  "s-j5ru52:1": {
+   "file": "seg_8fdd06edca7c.m4a",
+   "dur": 20.404,
+   "cues": [],
+   "digest": "8fdd06edca7c",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "d31d9e94eb0e8e58f6271dc630339aa8dff79a00c0c8306714249c414003fa1d",
+   "timing": {
+    "sha256": "4afe2f8f107364ec3c39a0b32ba2e21d91f0e991d70e1a7491e52b65fdf12cae",
+    "turns": [
+     [
+      0.0,
+      20.404
+     ]
+    ],
+    "mouth": [
+     [
+      0.04,
+      0.98
+     ],
+     [
+      1.02,
+      1.18
+     ],
+     [
+      1.36,
+      1.42
+     ],
+     [
+      1.86,
+      2.18
+     ],
+     [
+      2.22,
+      2.48
+     ],
+     [
+      2.52,
+      2.74
+     ],
+     [
+      2.92,
+      3.02
+     ],
+     [
+      3.06,
+      3.36
+     ],
+     [
+      3.5,
+      3.9
+     ],
+     [
+      3.96,
+      4.32
+     ],
+     [
+      4.36,
+      4.52
+     ],
+     [
+      4.6,
+      4.76
+     ],
+     [
+      5.12,
+      5.46
+     ],
+     [
+      5.72,
+      6.18
+     ],
+     [
+      6.34,
+      7.08
+     ],
+     [
+      8.46,
+      8.88
+     ],
+     [
+      8.92,
+      9.08
+     ],
+     [
+      9.24,
+      9.38
+     ],
+     [
+      9.42,
+      9.66
+     ],
+     [
+      9.7,
+      9.88
+     ],
+     [
+      9.96,
+      10.02
+     ],
+     [
+      10.98,
+      11.32
+     ],
+     [
+      11.48,
+      11.54
+     ],
+     [
+      11.6,
+      12.38
+     ],
+     [
+      12.42,
+      12.7
+     ],
+     [
+      12.76,
+      13.38
+     ],
+     [
+      13.7,
+      14.22
+     ],
+     [
+      14.26,
+      14.42
+     ],
+     [
+      14.52,
+      15
+     ],
+     [
+      15.06,
+      15.52
+     ],
+     [
+      16.8,
+      17.18
+     ],
+     [
+      17.26,
+      17.34
+     ],
+     [
+      17.38,
+      17.68
+     ],
+     [
+      17.84,
+      18.2
+     ],
+     [
+      18.24,
+      18.44
+     ],
+     [
+      18.7,
+      19.04
+     ],
+     [
+      19.18,
+      19.96
+     ],
+     [
+      20,
+      20.26
+     ]
+    ]
+   }
+  },
+  "s-j5ru52:2": {
+   "file": "seg_326ec53ed1dc.m4a",
+   "dur": 6.241,
+   "cues": [],
+   "digest": "326ec53ed1dc",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "fa6a9e84a517e2cf86fc948afd83ae62f972b86b6fb2b1d3de852472e5b167e0",
+   "timing": {
+    "sha256": "c2c0c78b59f5cef5c2b526db346f9185687116689e95d8f69bc937db938d92c8",
+    "turns": [
+     [
+      0.0,
+      6.241
+     ]
+    ],
+    "mouth": [
+     [
+      0.04,
+      0.18
+     ],
+     [
+      0.22,
+      0.46
+     ],
+     [
+      0.52,
+      0.74
+     ],
+     [
+      0.8,
+      1
+     ],
+     [
+      1.28,
+      1.6
+     ],
+     [
+      1.64,
+      2.3
+     ],
+     [
+      2.34,
+      3.16
+     ],
+     [
+      3.58,
+      4.32
+     ],
+     [
+      4.48,
+      4.8
+     ],
+     [
+      4.84,
+      5.04
+     ],
+     [
+      5.16,
+      5.24
+     ],
+     [
+      5.4,
+      5.48
+     ],
+     [
+      5.56,
+      5.7
+     ],
+     [
+      5.74,
+      6.06
+     ]
+    ]
+   }
+  },
+  "s-j5ru52:3": {
+   "file": "seg_c15939d20f0d.m4a",
+   "dur": 2.115,
+   "cues": [],
+   "digest": "c15939d20f0d",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "69f00bec20efe36bdb65a3e7e6c3990d782948490ff78922be2b8f684988dad1",
+   "timing": {
+    "sha256": "8bc969e1e845447140afeceeadd9d55ff0da12b94eff88acaa7c3f787abf90f3",
+    "turns": [
+     [
+      0.0,
+      2.115
+     ]
+    ],
+    "mouth": [
+     [
+      0.04,
+      0.42
+     ],
+     [
+      0.46,
+      0.7
+     ],
+     [
+      0.98,
+      1.32
+     ],
+     [
+      1.4,
+      1.92
+     ],
+     [
+      1.98,
+      2.04
+     ]
+    ]
+   }
+  },
+  "s-j5ru52:concl": {
+   "file": "seg_afe89db9757a.m4a",
+   "dur": 5.284,
+   "cues": [],
+   "digest": "afe89db9757a",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "5e90d1aeb4472d3ba0a9fa4d9d0ebb450320c399cbbc03b4b594acede56783ee",
+   "timing": {
+    "sha256": "a1c4fa3791b658256d94affc0ce3983c64b2ba3cd1e34606ca89aca47e6161fb",
+    "turns": [
+     [
+      0.0,
+      5.284
+     ]
+    ],
+    "mouth": [
+     [
+      0.04,
+      0.4
+     ],
+     [
+      0.44,
+      0.88
+     ],
+     [
+      1.12,
+      1.86
+     ],
+     [
+      1.9,
+      1.96
+     ],
+     [
+      2,
+      2.16
+     ],
+     [
+      2.26,
+      2.42
+     ],
+     [
+      2.78,
+      2.86
+     ],
+     [
+      3.02,
+      3.18
+     ],
+     [
+      3.38,
+      3.56
+     ],
+     [
+      3.6,
+      3.74
+     ],
+     [
+      3.9,
+      4.12
+     ],
+     [
+      4.18,
+      4.32
+     ],
+     [
+      4.56,
+      5
+     ],
+     [
+      5.04,
+      5.1
+     ]
+    ]
+   }
+  },
+  "s-vpj6e4:0": {
+   "file": "seg_c831dff3dabd.m4a",
+   "dur": 0.645,
+   "cues": [],
+   "digest": "c831dff3dabd",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "649009ec9f77287b875cd1314aae8977f89ddc1c4ebe0db8ec5fc9c59bafd81a",
+   "timing": {
+    "sha256": "6e037a569cbd437f4c5d2068ddfd726f5387faf233d35c733831b56fba4a3eb1",
+    "turns": [
+     [
+      0.0,
+      0.645
+     ]
+    ],
+    "mouth": [
+     [
+      0.04,
+      0.16
+     ],
+     [
+      0.26,
+      0.46
+     ]
+    ]
+   }
+  },
+  "s-hyaxym:0": {
+   "file": "seg_f514a8bbc0d3.m4a",
+   "dur": 3.563,
+   "cues": [],
+   "digest": "f514a8bbc0d3",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "85d16b02790405a54642533a440c33756adaa4f6b7f8d5ab749ff6c22baad2c0",
+   "timing": {
+    "sha256": "fcc8c9134b96bbe5732e8a5a2a2b9a79420f564714e7f873f40b49e2ff1d5876",
+    "turns": [
+     [
+      0.0,
+      3.563
+     ]
+    ],
+    "mouth": [
+     [
+      0.04,
+      0.16
+     ],
+     [
+      0.28,
+      0.48
+     ],
+     [
+      0.52,
+      0.8
+     ],
+     [
+      0.84,
+      1.04
+     ],
+     [
+      1.08,
+      1.66
+     ],
+     [
+      1.8,
+      2.08
+     ],
+     [
+      2.34,
+      2.44
+     ],
+     [
+      2.48,
+      3
+     ],
+     [
+      3.04,
+      3.2
+     ],
+     [
+      3.24,
+      3.4
+     ]
+    ]
+   }
+  },
+  "s-hyaxym:1": {
+   "file": "seg_c98a88328620.m4a",
+   "dur": 10.088,
+   "cues": [],
+   "digest": "c98a88328620",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "3fe3e13f5b64b778a79a14e9513766e702a5f53b5283e195f3fb98d49f2ab43f",
+   "timing": {
+    "sha256": "aec64ef857487982f7b01141592edda3e029cbc68b39bfa0b1b6d8f53c11391c",
+    "turns": [
+     [
+      0.0,
+      10.088
+     ]
+    ],
+    "mouth": [
+     [
+      0.06,
+      0.54
+     ],
+     [
+      0.58,
+      0.86
+     ],
+     [
+      1.1,
+      1.46
+     ],
+     [
+      1.5,
+      1.74
+     ],
+     [
+      1.84,
+      2.08
+     ],
+     [
+      2.12,
+      2.82
+     ],
+     [
+      3.62,
+      4
+     ],
+     [
+      4.06,
+      4.14
+     ],
+     [
+      4.2,
+      4.28
+     ],
+     [
+      4.34,
+      5.08
+     ],
+     [
+      6.26,
+      6.54
+     ],
+     [
+      6.58,
+      7.3
+     ],
+     [
+      7.34,
+      7.5
+     ],
+     [
+      7.58,
+      7.64
+     ],
+     [
+      7.76,
+      8.08
+     ],
+     [
+      8.14,
+      8.26
+     ],
+     [
+      8.5,
+      8.6
+     ],
+     [
+      8.64,
+      8.82
+     ],
+     [
+      8.86,
+      9.12
+     ],
+     [
+      9.26,
+      9.82
+     ]
+    ]
+   }
+  },
+  "s-hyaxym:2": {
+   "file": "seg_1ffaf0c78b90.m4a",
+   "dur": 6.312,
+   "cues": [],
+   "digest": "1ffaf0c78b90",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "7c9f8cb309380746e323b44f836bbc5ef591c7e6324e1fad1f740fb4578f4553",
+   "timing": {
+    "sha256": "f23118d5b2be8ec088f7d7704f8bea035b9f2cf7e71acda2e237f38b714cf615",
+    "turns": [
+     [
+      0.0,
+      6.312
+     ]
+    ],
+    "mouth": [
+     [
+      0.06,
+      0.24
+     ],
+     [
+      0.3,
+      0.86
+     ],
+     [
+      0.92,
+      1.06
+     ],
+     [
+      1.4,
+      1.76
+     ],
+     [
+      1.82,
+      2.06
+     ],
+     [
+      2.28,
+      2.52
+     ],
+     [
+      2.56,
+      3.12
+     ],
+     [
+      3.16,
+      3.64
+     ],
+     [
+      3.76,
+      3.84
+     ],
+     [
+      4.6,
+      4.98
+     ],
+     [
+      5.02,
+      5.28
+     ],
+     [
+      5.38,
+      5.82
+     ],
+     [
+      5.92,
+      6.14
+     ]
+    ]
+   }
+  },
+  "s-hyaxym:3": {
+   "file": "seg_8bdb9e9091de.m4a",
+   "dur": 12.929,
+   "cues": [],
+   "digest": "8bdb9e9091de",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "9625eefab7cd3cedd70a4d624c60f8247fd9124db3b55cad3c8ef30308e3bd9c",
+   "timing": {
+    "sha256": "257e659bd38a1e43470f2e1e8df27eee14f9866054b49cc1e1a48900d15552ae",
+    "turns": [
+     [
+      0.0,
+      12.929
+     ]
+    ],
+    "mouth": [
+     [
+      0.06,
+      0.18
+     ],
+     [
+      0.22,
+      0.62
+     ],
+     [
+      0.84,
+      1.06
+     ],
+     [
+      1.12,
+      1.98
+     ],
+     [
+      2.02,
+      2.22
+     ],
+     [
+      2.38,
+      2.56
+     ],
+     [
+      2.62,
+      2.78
+     ],
+     [
+      2.9,
+      3.28
+     ],
+     [
+      3.32,
+      3.52
+     ],
+     [
+      4.74,
+      4.84
+     ],
+     [
+      4.96,
+      5.72
+     ],
+     [
+      5.86,
+      5.98
+     ],
+     [
+      6.02,
+      6.38
+     ],
+     [
+      6.6,
+      6.86
+     ],
+     [
+      6.9,
+      7.24
+     ],
+     [
+      7.32,
+      7.38
+     ],
+     [
+      7.44,
+      7.6
+     ],
+     [
+      7.68,
+      7.86
+     ],
+     [
+      7.9,
+      8.24
+     ],
+     [
+      8.28,
+      8.52
+     ],
+     [
+      8.64,
+      8.7
+     ],
+     [
+      9.66,
+      10.1
+     ],
+     [
+      10.4,
+      10.92
+     ],
+     [
+      11.02,
+      11.08
+     ],
+     [
+      11.14,
+      11.32
+     ],
+     [
+      11.56,
+      12.12
+     ],
+     [
+      12.2,
+      12.28
+     ],
+     [
+      12.32,
+      12.4
+     ],
+     [
+      12.54,
+      12.74
+     ]
+    ]
+   }
+  },
+  "s-hyaxym:concl": {
+   "file": "seg_7113fa0c3df3.m4a",
+   "dur": 5.678,
+   "cues": [],
+   "digest": "7113fa0c3df3",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "45b748c79f81cec0b38dc7a9ddeb7bdedd0a09af5e43243c54f6c4907a1fc913",
+   "timing": {
+    "sha256": "05f69bfa7a691a374c5934e0f4519cc49c7cddf7203d62a083f449942dfaeaae",
+    "turns": [
+     [
+      0.0,
+      5.678
+     ]
+    ],
+    "mouth": [
+     [
+      0.04,
+      0.8
+     ],
+     [
+      0.84,
+      1.1
+     ],
+     [
+      1.16,
+      1.46
+     ],
+     [
+      1.5,
+      1.74
+     ],
+     [
+      2.22,
+      2.46
+     ],
+     [
+      2.5,
+      3
+     ],
+     [
+      3.04,
+      3.42
+     ],
+     [
+      3.76,
+      3.98
+     ],
+     [
+      4.04,
+      4.56
+     ],
+     [
+      4.6,
+      4.86
+     ],
+     [
+      4.92,
+      5.14
+     ],
+     [
+      5.18,
+      5.6
+     ]
+    ]
+   }
+  },
+  "s-w7nhgw:0": {
+   "file": "seg_e8ddf22ff024.m4a",
+   "dur": 3.844,
+   "cues": [],
+   "digest": "e8ddf22ff024",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "105804a20132a3f2c1056ab252421b1306077da48606d13e743f172fd7b2c248",
+   "timing": {
+    "sha256": "09cd250e9a75b1e13e167ebfef9cf89ae7fa316d40d1a641ab7b2e324afe097b",
+    "turns": [
+     [
+      0.0,
+      3.844
+     ]
+    ],
+    "mouth": [
+     [
+      0.04,
+      0.4
+     ],
+     [
+      0.68,
+      0.8
+     ],
+     [
+      0.84,
+      1.24
+     ],
+     [
+      1.78,
+      2.08
+     ],
+     [
+      2.32,
+      2.92
+     ],
+     [
+      2.96,
+      3.28
+     ],
+     [
+      3.32,
+      3.48
+     ],
+     [
+      3.52,
+      3.66
+     ]
+    ]
+   }
+  },
+  "s-w7nhgw:1": {
+   "file": "seg_da9ffe7b8f67.m4a",
+   "dur": 4.542,
+   "cues": [],
+   "digest": "da9ffe7b8f67",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "703b31a4558b24bd38b8c9ec24f9d281aedbe64d560b075e57d5bf69ad2fd616",
+   "timing": {
+    "sha256": "c9e5d2f1a90c8ca0f7c4fa6151a8045d519140415b1bb3f8cc071c3e0d00d240",
+    "turns": [
+     [
+      0.0,
+      4.542
+     ]
+    ],
+    "mouth": [
+     [
+      0.04,
+      0.3
+     ],
+     [
+      0.34,
+      0.94
+     ],
+     [
+      1.3,
+      1.42
+     ],
+     [
+      1.56,
+      1.74
+     ],
+     [
+      1.92,
+      2.1
+     ],
+     [
+      2.16,
+      2.3
+     ],
+     [
+      2.36,
+      2.5
+     ],
+     [
+      2.8,
+      3.34
+     ],
+     [
+      3.44,
+      3.6
+     ],
+     [
+      3.68,
+      3.84
+     ],
+     [
+      3.9,
+      4
+     ],
+     [
+      4.12,
+      4.32
+     ],
+     [
+      4.42,
+      4.48
+     ]
+    ]
+   }
+  },
+  "s-w7nhgw:2": {
+   "file": "seg_3210ed5eceac.m4a",
+   "dur": 5.194,
+   "cues": [],
+   "digest": "3210ed5eceac",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "4e910a968ec6fce551d4908ddbe49c8f76915d24f0e70b9c2306c5e25add1fd4",
+   "timing": {
+    "sha256": "0f64064d56188d68cbb462c459a83ccba437266b8f3239f1b09885750a6e7f15",
+    "turns": [
+     [
+      0.0,
+      5.194
+     ]
+    ],
+    "mouth": [
+     [
+      0.06,
+      0.54
+     ],
+     [
+      0.58,
+      0.96
+     ],
+     [
+      1,
+      1.12
+     ],
+     [
+      1.46,
+      2
+     ],
+     [
+      2.16,
+      2.34
+     ],
+     [
+      2.38,
+      2.76
+     ],
+     [
+      3.42,
+      3.78
+     ],
+     [
+      3.92,
+      4.98
+     ],
+     [
+      5.04,
+      5.12
+     ]
+    ]
+   }
+  },
+  "s-w7nhgw:3": {
+   "file": "seg_88f7d4671873.m4a",
+   "dur": 4.497,
+   "cues": [],
+   "digest": "88f7d4671873",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "32452f60b749084aa2c4381ab48e7d7f383c63dfe1250d17df84ee7baa6613ea",
+   "timing": {
+    "sha256": "b191c8ba0a6f45b2552fa445695d5b7b37153866e5383a9c5fba6e8772e0fbe5",
+    "turns": [
+     [
+      0.0,
+      4.497
+     ]
+    ],
+    "mouth": [
+     [
+      0.04,
+      0.36
+     ],
+     [
+      0.62,
+      0.74
+     ],
+     [
+      0.78,
+      1.34
+     ],
+     [
+      1.48,
+      2.1
+     ],
+     [
+      2.14,
+      2.42
+     ],
+     [
+      2.74,
+      2.84
+     ],
+     [
+      3,
+      3.14
+     ],
+     [
+      3.24,
+      3.3
+     ],
+     [
+      3.34,
+      3.54
+     ],
+     [
+      3.58,
+      3.72
+     ],
+     [
+      3.76,
+      4.16
+     ]
+    ]
+   }
+  },
+  "s-w7nhgw:concl": {
+   "file": "seg_c9c0137b5294.m4a",
+   "dur": 5.803,
+   "cues": [],
+   "digest": "c9c0137b5294",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "13cd0768dfea6ad6c853c496a4ddf0f235db9e48e3d1adcce2bb04bed65b18c3",
+   "timing": {
+    "sha256": "675da2d0943a84aa255424b304023bb6e3602d977a4d70f82126be3edbe7d635",
+    "turns": [
+     [
+      0.0,
+      5.803
+     ]
+    ],
+    "mouth": [
+     [
+      0.04,
+      0.34
+     ],
+     [
+      0.38,
+      0.58
+     ],
+     [
+      0.66,
+      0.88
+     ],
+     [
+      1.2,
+      1.26
+     ],
+     [
+      1.32,
+      1.52
+     ],
+     [
+      1.58,
+      1.72
+     ],
+     [
+      1.92,
+      2.44
+     ],
+     [
+      2.56,
+      2.72
+     ],
+     [
+      2.8,
+      3.12
+     ],
+     [
+      3.24,
+      3.56
+     ],
+     [
+      3.94,
+      4.44
+     ],
+     [
+      4.48,
+      4.54
+     ],
+     [
+      4.6,
+      4.78
+     ],
+     [
+      4.82,
+      4.98
+     ],
+     [
+      5.04,
+      5.2
+     ],
+     [
+      5.3,
+      5.58
+     ],
+     [
+      5.66,
+      5.72
+     ]
+    ]
+   }
+  },
+  "s-rptlbl:0": {
+   "file": "seg_0ed82d9666bc.m4a",
+   "dur": 9.005,
+   "cues": [],
+   "digest": "0ed82d9666bc",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "ad85fe36d7987d84d8cad9e089eea3e02ee09f6177e3c99f73c305f25c343189",
+   "timing": {
+    "sha256": "e3abf858c4dacef98066fe080f70d7f4824798b5fc8913768a45cfc7e9c9a8e2",
+    "turns": [
+     [
+      0.0,
+      9.005
+     ]
+    ],
+    "mouth": [
+     [
+      0.06,
+      0.42
+     ],
+     [
+      0.46,
+      0.84
+     ],
+     [
+      1.56,
+      1.9
+     ],
+     [
+      1.96,
+      2.16
+     ],
+     [
+      2.44,
+      2.98
+     ],
+     [
+      3.08,
+      3.48
+     ],
+     [
+      3.54,
+      3.86
+     ],
+     [
+      3.9,
+      4.14
+     ],
+     [
+      4.92,
+      5.48
+     ],
+     [
+      5.78,
+      6.02
+     ],
+     [
+      6.06,
+      6.26
+     ],
+     [
+      6.3,
+      6.66
+     ],
+     [
+      6.7,
+      6.86
+     ],
+     [
+      6.94,
+      7.08
+     ],
+     [
+      7.4,
+      8
+     ],
+     [
+      8.14,
+      8.26
+     ],
+     [
+      8.3,
+      8.58
+     ],
+     [
+      8.62,
+      8.84
+     ]
+    ]
+   }
+  },
+  "s-rptlbl:1": {
+   "file": "seg_d17f67f5d6b2.m4a",
+   "dur": 7.218,
+   "cues": [],
+   "digest": "d17f67f5d6b2",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "a0229be1da46ae85e316cefdd22d109625d7f07a588be457a703b52a9a11ce7b",
+   "timing": {
+    "sha256": "f94724103f38ded938bec2e03372a797bbd0d142164025d1c7fe610cc483dd0c",
+    "turns": [
+     [
+      0.0,
+      7.218
+     ]
+    ],
+    "mouth": [
+     [
+      0.04,
+      0.46
+     ],
+     [
+      0.5,
+      0.8
+     ],
+     [
+      0.84,
+      1.16
+     ],
+     [
+      1.44,
+      1.52
+     ],
+     [
+      1.56,
+      1.98
+     ],
+     [
+      2.02,
+      2.08
+     ],
+     [
+      3.16,
+      3.58
+     ],
+     [
+      3.62,
+      4.32
+     ],
+     [
+      4.36,
+      4.48
+     ],
+     [
+      4.76,
+      4.88
+     ],
+     [
+      4.92,
+      5.58
+     ],
+     [
+      5.62,
+      5.82
+     ],
+     [
+      6.08,
+      6.32
+     ],
+     [
+      6.4,
+      6.76
+     ],
+     [
+      6.84,
+      7.04
+     ]
+    ]
+   }
+  },
+  "s-rptlbl:2": {
+   "file": "seg_ada9f73a0708.m4a",
+   "dur": 19.168,
+   "cues": [],
+   "digest": "ada9f73a0708",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "6d7b16363e751dd0a6ca885070cf604758b8593cdd06cee52d886c0955901e1b",
+   "timing": {
+    "sha256": "f62693cd37eb4edaa4f89360de45a9b6b55e3bea2a56f1b8f08b4f4f9a307ae5",
+    "turns": [
+     [
+      0.0,
+      19.168
+     ]
+    ],
+    "mouth": [
+     [
+      0.08,
+      0.96
+     ],
+     [
+      1.04,
+      1.12
+     ],
+     [
+      1.28,
+      1.54
+     ],
+     [
+      1.9,
+      2.1
+     ],
+     [
+      2.14,
+      2.52
+     ],
+     [
+      2.56,
+      2.64
+     ],
+     [
+      2.68,
+      2.98
+     ],
+     [
+      3.22,
+      3.64
+     ],
+     [
+      3.68,
+      4.18
+     ],
+     [
+      4.26,
+      4.36
+     ],
+     [
+      4.52,
+      5.28
+     ],
+     [
+      6.16,
+      6.56
+     ],
+     [
+      6.62,
+      6.82
+     ],
+     [
+      6.92,
+      7.32
+     ],
+     [
+      7.42,
+      7.58
+     ],
+     [
+      7.66,
+      7.78
+     ],
+     [
+      8.82,
+      9.12
+     ],
+     [
+      9.38,
+      9.86
+     ],
+     [
+      9.92,
+      10.12
+     ],
+     [
+      10.16,
+      10.72
+     ],
+     [
+      11.9,
+      12.72
+     ],
+     [
+      12.76,
+      13.02
+     ],
+     [
+      13.26,
+      13.58
+     ],
+     [
+      13.64,
+      13.72
+     ],
+     [
+      13.76,
+      13.96
+     ],
+     [
+      14,
+      14.66
+     ],
+     [
+      15.08,
+      15.28
+     ],
+     [
+      15.32,
+      16.02
+     ],
+     [
+      16.18,
+      16.42
+     ],
+     [
+      16.46,
+      16.76
+     ],
+     [
+      16.82,
+      16.9
+     ],
+     [
+      16.94,
+      17.02
+     ],
+     [
+      17.14,
+      17.42
+     ],
+     [
+      17.64,
+      17.96
+     ],
+     [
+      18,
+      18.3
+     ],
+     [
+      18.34,
+      18.68
+     ],
+     [
+      18.72,
+      18.98
+     ]
+    ]
+   }
+  },
+  "s-rptlbl:concl": {
+   "file": "seg_359f737ff9d9.m4a",
+   "dur": 3.682,
+   "cues": [],
+   "digest": "359f737ff9d9",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "c17c5a50bb5cca9a13d753e8b67c14285b931607df96331f76741b99efe7bac1",
+   "timing": {
+    "sha256": "04da665514a8896919cba892ea776734cf45b2aa277276ef37c77922271f1e51",
+    "turns": [
+     [
+      0.0,
+      3.682
+     ]
+    ],
+    "mouth": [
+     [
+      0.04,
+      0.72
+     ],
+     [
+      0.76,
+      1.04
+     ],
+     [
+      1.26,
+      1.36
+     ],
+     [
+      1.4,
+      1.66
+     ],
+     [
+      1.76,
+      2.04
+     ],
+     [
+      2.08,
+      2.32
+     ],
+     [
+      2.38,
+      2.52
+     ],
+     [
+      2.68,
+      2.78
+     ],
+     [
+      2.82,
+      2.92
+     ],
+     [
+      3.06,
+      3.54
+     ]
+    ]
+   }
+  },
+  "s-ki3uzi:0": {
+   "file": "seg_1fd0fe8572d1.m4a",
+   "dur": 5.806,
+   "cues": [],
+   "digest": "1fd0fe8572d1",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "4f16ea565aa2a8b957ea8d39ff38da92bff36b59b9b78959c08a303c348db071",
+   "timing": {
+    "sha256": "7f264bc38eb8826f4a4bd928e1244f76eafeb77ff5336f9fc3185611f3fe96c1",
+    "turns": [
+     [
+      0.0,
+      5.806
+     ]
+    ],
+    "mouth": [
+     [
+      0.06,
+      0.28
+     ],
+     [
+      0.32,
+      0.58
+     ],
+     [
+      0.62,
+      0.78
+     ],
+     [
+      1.04,
+      1.2
+     ],
+     [
+      1.24,
+      1.68
+     ],
+     [
+      1.76,
+      2.04
+     ],
+     [
+      2.08,
+      2.22
+     ],
+     [
+      2.32,
+      2.38
+     ],
+     [
+      2.42,
+      2.6
+     ],
+     [
+      2.86,
+      3.42
+     ],
+     [
+      3.52,
+      3.6
+     ],
+     [
+      3.86,
+      3.94
+     ],
+     [
+      3.98,
+      4.26
+     ],
+     [
+      4.32,
+      4.6
+     ],
+     [
+      4.66,
+      5.04
+     ],
+     [
+      5.08,
+      5.14
+     ],
+     [
+      5.18,
+      5.54
+     ],
+     [
+      5.66,
+      5.72
+     ]
+    ]
+   }
+  },
+  "s-ki3uzi:1": {
+   "file": "seg_a231eb05c557.m4a",
+   "dur": 14.774,
+   "cues": [],
+   "digest": "a231eb05c557",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "b2e6d475928da08143094378633cbc8b1ac1f67f4dc67c1e4f8e912bf6c20c19",
+   "timing": {
+    "sha256": "01ba6991281bbdde50df63825625ece62297e6d713414bd3373570d187636b66",
+    "turns": [
+     [
+      0.0,
+      14.774
+     ]
+    ],
+    "mouth": [
+     [
+      0.04,
+      0.6
+     ],
+     [
+      0.64,
+      0.84
+     ],
+     [
+      1.12,
+      1.62
+     ],
+     [
+      1.74,
+      2.32
+     ],
+     [
+      2.38,
+      2.48
+     ],
+     [
+      2.6,
+      2.88
+     ],
+     [
+      3.4,
+      3.7
+     ],
+     [
+      3.78,
+      3.94
+     ],
+     [
+      4.14,
+      4.44
+     ],
+     [
+      4.52,
+      4.66
+     ],
+     [
+      4.7,
+      4.82
+     ],
+     [
+      6.06,
+      6.18
+     ],
+     [
+      6.22,
+      6.4
+     ],
+     [
+      6.52,
+      6.74
+     ],
+     [
+      6.78,
+      7
+     ],
+     [
+      7.26,
+      7.52
+     ],
+     [
+      7.56,
+      7.74
+     ],
+     [
+      7.78,
+      8.22
+     ],
+     [
+      8.62,
+      8.72
+     ],
+     [
+      8.76,
+      9.06
+     ],
+     [
+      9.1,
+      9.32
+     ],
+     [
+      9.36,
+      9.64
+     ],
+     [
+      9.68,
+      9.92
+     ],
+     [
+      9.96,
+      10.1
+     ],
+     [
+      11.4,
+      11.66
+     ],
+     [
+      11.7,
+      12.08
+     ],
+     [
+      12.44,
+      12.62
+     ],
+     [
+      12.66,
+      12.9
+     ],
+     [
+      12.98,
+      13.16
+     ],
+     [
+      13.2,
+      13.36
+     ],
+     [
+      13.4,
+      13.72
+     ],
+     [
+      13.76,
+      13.96
+     ],
+     [
+      14.1,
+      14.18
+     ],
+     [
+      14.22,
+      14.38
+     ],
+     [
+      14.52,
+      14.58
+     ]
+    ]
+   }
+  },
+  "s-ki3uzi:concl": {
+   "file": "seg_75d8abf2ad29.m4a",
+   "dur": 5.627,
+   "cues": [],
+   "digest": "75d8abf2ad29",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "513e90eb3eb9fbee719a0c7154a42cff1d5f572a9da22fe52453bdda2a802bab",
+   "timing": {
+    "sha256": "9e72df918f32dc666a37102c1cf1a37bd53bf719a1e4ed10338306c79ec435a1",
+    "turns": [
+     [
+      0.0,
+      5.627
+     ]
+    ],
+    "mouth": [
+     [
+      0.04,
+      0.12
+     ],
+     [
+      0.16,
+      0.58
+     ],
+     [
+      0.62,
+      0.86
+     ],
+     [
+      0.9,
+      1.24
+     ],
+     [
+      1.28,
+      1.42
+     ],
+     [
+      1.72,
+      1.82
+     ],
+     [
+      1.86,
+      2.08
+     ],
+     [
+      2.22,
+      2.46
+     ],
+     [
+      2.52,
+      2.66
+     ],
+     [
+      2.74,
+      3
+     ],
+     [
+      3.04,
+      3.24
+     ],
+     [
+      3.58,
+      4.12
+     ],
+     [
+      4.18,
+      4.34
+     ],
+     [
+      4.52,
+      4.68
+     ],
+     [
+      4.74,
+      4.86
+     ],
+     [
+      5.02,
+      5.46
+     ]
+    ]
+   }
+  },
+  "s-flehot:0": {
+   "file": "seg_afc1c061a952.m4a",
+   "dur": 4.261,
+   "cues": [],
+   "digest": "afc1c061a952",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "0d210167c626d9f8304ded9d35ebea53c4a1d70c8112797d64d2bb9312592065",
+   "timing": {
+    "sha256": "ad7230221dfea6acaa7fb65f683d2db89a5ec3ab3e023591bcd3367482be8e11",
+    "turns": [
+     [
+      0.0,
+      4.261
+     ]
+    ],
+    "mouth": [
+     [
+      0.06,
+      0.16
+     ],
+     [
+      0.2,
+      1.22
+     ],
+     [
+      1.28,
+      1.4
+     ],
+     [
+      1.7,
+      1.86
+     ],
+     [
+      1.9,
+      2.08
+     ],
+     [
+      2.16,
+      2.34
+     ],
+     [
+      2.38,
+      2.48
+     ],
+     [
+      2.52,
+      2.8
+     ],
+     [
+      3.14,
+      3.44
+     ],
+     [
+      3.48,
+      3.64
+     ],
+     [
+      3.7,
+      4.08
+     ]
+    ]
+   }
+  },
+  "s-flehot:1": {
+   "file": "seg_fa5f87330cc7.m4a",
+   "dur": 6.776,
+   "cues": [],
+   "digest": "fa5f87330cc7",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "b345fac4621fd495b4bccfbba0bbef9e471b0eb2e26404fc2f4d8cca02bbc7bd",
+   "timing": {
+    "sha256": "a4ada038c462072f5f6feeaeb571c962dfa413c8b9239a5169ed72080f5a2cd1",
+    "turns": [
+     [
+      0.0,
+      6.776
+     ]
+    ],
+    "mouth": [
+     [
+      0.04,
+      0.38
+     ],
+     [
+      0.48,
+      0.56
+     ],
+     [
+      0.6,
+      0.76
+     ],
+     [
+      1.76,
+      2.82
+     ],
+     [
+      3.02,
+      3.1
+     ],
+     [
+      3.22,
+      3.48
+     ],
+     [
+      3.52,
+      3.9
+     ],
+     [
+      3.98,
+      4.08
+     ],
+     [
+      4.14,
+      4.22
+     ],
+     [
+      4.78,
+      4.92
+     ],
+     [
+      4.96,
+      5.08
+     ],
+     [
+      5.38,
+      5.68
+     ],
+     [
+      5.72,
+      5.94
+     ],
+     [
+      6.04,
+      6.6
+     ],
+     [
+      6.66,
+      6.72
+     ]
+    ]
+   }
+  },
+  "s-flehot:2": {
+   "file": "seg_a293c9b69608.m4a",
+   "dur": 14.24,
+   "cues": [],
+   "digest": "a293c9b69608",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "b3b9a7b675af79a921ed0ecbb61145393dd3a8e2504050cfaabca7f033c358be",
+   "timing": {
+    "sha256": "8eadcfbecdaae9c00f06e25e33efd9a2230d743d1880306241e1187b750d5997",
+    "turns": [
+     [
+      0.0,
+      14.24
+     ]
+    ],
+    "mouth": [
+     [
+      0.04,
+      0.12
+     ],
+     [
+      0.18,
+      0.44
+     ],
+     [
+      0.5,
+      1.24
+     ],
+     [
+      1.28,
+      1.48
+     ],
+     [
+      1.52,
+      1.76
+     ],
+     [
+      2.12,
+      2.26
+     ],
+     [
+      2.3,
+      2.7
+     ],
+     [
+      2.84,
+      2.96
+     ],
+     [
+      3,
+      3.84
+     ],
+     [
+      4.14,
+      4.26
+     ],
+     [
+      4.32,
+      4.76
+     ],
+     [
+      4.8,
+      4.94
+     ],
+     [
+      5,
+      5.08
+     ],
+     [
+      5.12,
+      5.24
+     ],
+     [
+      6.32,
+      7.18
+     ],
+     [
+      7.46,
+      7.78
+     ],
+     [
+      7.92,
+      8.66
+     ],
+     [
+      8.9,
+      9.62
+     ],
+     [
+      9.68,
+      9.74
+     ],
+     [
+      10.8,
+      11.48
+     ],
+     [
+      11.6,
+      11.76
+     ],
+     [
+      11.86,
+      11.94
+     ],
+     [
+      11.98,
+      12.5
+     ],
+     [
+      12.58,
+      12.9
+     ],
+     [
+      13.16,
+      13.22
+     ],
+     [
+      13.28,
+      13.5
+     ],
+     [
+      13.56,
+      13.82
+     ],
+     [
+      13.88,
+      14.06
+     ]
+    ]
+   }
+  },
+  "s-flehot:3": {
+   "file": "seg_911a39acbe2d.m4a",
+   "dur": 8.652,
+   "cues": [],
+   "digest": "911a39acbe2d",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "cd3ad3e357bace7c598a15d1bfb4588fb9b543fdfbc123bf5adcaa81f04bb9da",
+   "timing": {
+    "sha256": "923977e684ce070f8784fd7c3bff03a1aa79cb9e4dd3116c471184d5261f68a7",
+    "turns": [
+     [
+      0.0,
+      8.652
+     ]
+    ],
+    "mouth": [
+     [
+      0.06,
+      0.46
+     ],
+     [
+      0.52,
+      0.8
+     ],
+     [
+      1.22,
+      1.58
+     ],
+     [
+      1.62,
+      1.9
+     ],
+     [
+      1.96,
+      2.2
+     ],
+     [
+      2.24,
+      2.3
+     ],
+     [
+      2.34,
+      2.4
+     ],
+     [
+      2.78,
+      2.92
+     ],
+     [
+      2.96,
+      3.36
+     ],
+     [
+      3.4,
+      3.54
+     ],
+     [
+      3.68,
+      4.1
+     ],
+     [
+      4.14,
+      4.36
+     ],
+     [
+      4.42,
+      4.58
+     ],
+     [
+      4.66,
+      4.84
+     ],
+     [
+      4.98,
+      5.04
+     ],
+     [
+      5.98,
+      6.32
+     ],
+     [
+      6.36,
+      6.58
+     ],
+     [
+      6.9,
+      7.1
+     ],
+     [
+      7.14,
+      7.38
+     ],
+     [
+      7.44,
+      7.82
+     ],
+     [
+      7.9,
+      8.04
+     ],
+     [
+      8.08,
+      8.44
+     ],
+     [
+      8.52,
+      8.58
+     ]
+    ]
+   }
+  },
+  "s-flehot:concl": {
+   "file": "seg_72934ea338bb.m4a",
+   "dur": 3.853,
+   "cues": [],
+   "digest": "72934ea338bb",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "afc550e1a1a1772adfd14d1923b7dbcecdaf42aa364535abf0481fb4173a6b7d",
+   "timing": {
+    "sha256": "2d7440027866ebac903f837a8766c62d60317faf1b5a1e689b7603b5569f2178",
+    "turns": [
+     [
+      0.0,
+      3.853
+     ]
+    ],
+    "mouth": [
+     [
+      0.06,
+      1.1
+     ],
+     [
+      1.42,
+      2.04
+     ],
+     [
+      2.1,
+      2.48
+     ],
+     [
+      2.62,
+      2.68
+     ],
+     [
+      2.8,
+      3.02
+     ],
+     [
+      3.06,
+      3.42
+     ],
+     [
+      3.48,
+      3.66
+     ],
+     [
+      3.7,
+      3.78
+     ]
+    ]
+   }
+  },
+  "s-q2yxjf:0": {
+   "file": "seg_6e7cbfa3fec2.m4a",
+   "dur": 0.978,
+   "cues": [],
+   "digest": "6e7cbfa3fec2",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "3397ffa281e406d4cc8a30390bf433cd93d1f8330fc3142a63c0853bfd582785",
+   "timing": {
+    "sha256": "d78d3c07f5b495c2e8c1d8943e1c75c33df7746eca30f1fa097d6067f611cac7",
+    "turns": [
+     [
+      0.0,
+      0.978
+     ]
+    ],
+    "mouth": [
+     [
+      0.08,
+      0.28
+     ],
+     [
+      0.32,
+      0.66
+     ],
+     [
+      0.74,
+      0.8
+     ]
+    ]
+   }
+  },
+  "s-q2yxjf:1": {
+   "file": "seg_bc496c971f30.m4a",
+   "dur": 4.981,
+   "cues": [],
+   "digest": "bc496c971f30",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "9197b8331b026888c57eb3588943f20531d552e2aafd61d57b707e0cb634651b",
+   "timing": {
+    "sha256": "7325ddf9d54d4940b86927dbdbb30b608bbdba4fd214f87d91d74c0d6880fbed",
+    "turns": [
+     [
+      0.0,
+      4.981
+     ]
+    ],
+    "mouth": [
+     [
+      0.06,
+      0.18
+     ],
+     [
+      0.22,
+      0.46
+     ],
+     [
+      0.5,
+      0.72
+     ],
+     [
+      0.78,
+      0.98
+     ],
+     [
+      1.24,
+      1.36
+     ],
+     [
+      1.48,
+      1.86
+     ],
+     [
+      1.94,
+      2.12
+     ],
+     [
+      2.32,
+      2.62
+     ],
+     [
+      2.66,
+      3.02
+     ],
+     [
+      3.06,
+      3.52
+     ],
+     [
+      3.86,
+      4.24
+     ],
+     [
+      4.28,
+      4.38
+     ],
+     [
+      4.42,
+      4.48
+     ],
+     [
+      4.58,
+      4.8
+     ]
+    ]
+   }
+  },
+  "s-q2yxjf:2": {
+   "file": "seg_4b14e9e50443.m4a",
+   "dur": 9.965,
+   "cues": [],
+   "digest": "4b14e9e50443",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "aee787daebcbe39a4b3f871aeb15a8638796951becb2e1e373c91af06bab51c6",
+   "timing": {
+    "sha256": "57ecdef85641421b855ed73d215462c0df8ab123c33d602fa695f8e11930cae8",
+    "turns": [
+     [
+      0.0,
+      9.965
+     ]
+    ],
+    "mouth": [
+     [
+      0.1,
+      0.28
+     ],
+     [
+      0.32,
+      0.98
+     ],
+     [
+      1.08,
+      1.34
+     ],
+     [
+      1.38,
+      1.56
+     ],
+     [
+      1.6,
+      2.3
+     ],
+     [
+      2.62,
+      2.76
+     ],
+     [
+      2.8,
+      2.98
+     ],
+     [
+      3.02,
+      3.48
+     ],
+     [
+      3.52,
+      3.62
+     ],
+     [
+      3.8,
+      4.02
+     ],
+     [
+      4.12,
+      4.56
+     ],
+     [
+      4.86,
+      5.56
+     ],
+     [
+      5.6,
+      5.76
+     ],
+     [
+      5.8,
+      6.06
+     ],
+     [
+      6.1,
+      6.2
+     ],
+     [
+      6.96,
+      7.16
+     ],
+     [
+      7.22,
+      7.92
+     ],
+     [
+      8.22,
+      8.58
+     ],
+     [
+      8.66,
+      8.74
+     ],
+     [
+      8.78,
+      9.16
+     ],
+     [
+      9.28,
+      9.5
+     ],
+     [
+      9.54,
+      9.6
+     ],
+     [
+      9.74,
+      9.8
+     ]
+    ]
+   }
+  },
+  "s-q2yxjf:3": {
+   "file": "seg_f081660a1d4c.m4a",
+   "dur": 3.923,
+   "cues": [],
+   "digest": "f081660a1d4c",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "c2b3436a052cec8a68353a195eca9817bf539aaadca5aeb5bcf37eeeb132c746",
+   "timing": {
+    "sha256": "387519ba4a51e5aa4a2826eeeacf554bf806e38d7bfd2b5a69bee37333802b1c",
+    "turns": [
+     [
+      0.0,
+      3.923
+     ]
+    ],
+    "mouth": [
+     [
+      0.04,
+      0.26
+     ],
+     [
+      0.3,
+      1.08
+     ],
+     [
+      1.8,
+      2.38
+     ],
+     [
+      2.42,
+      2.66
+     ],
+     [
+      2.7,
+      3.16
+     ],
+     [
+      3.3,
+      3.48
+     ],
+     [
+      3.52,
+      3.76
+     ]
+    ]
+   }
+  },
+  "s-q2yxjf:4": {
+   "file": "seg_f77990e132b6.m4a",
+   "dur": 5.189,
+   "cues": [],
+   "digest": "f77990e132b6",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "a8b595e19d7ccb8b97b05d22faaebbd6121f44a32478ae4e78726d475c5fb125",
+   "timing": {
+    "sha256": "ef9ab5f47aa1fe7fd887850022947de19d3d5d94f3006638be493252884880c3",
+    "turns": [
+     [
+      0.0,
+      5.189
+     ]
+    ],
+    "mouth": [
+     [
+      0.06,
+      0.44
+     ],
+     [
+      0.82,
+      1.02
+     ],
+     [
+      1.12,
+      1.18
+     ],
+     [
+      1.56,
+      1.9
+     ],
+     [
+      2.2,
+      2.54
+     ],
+     [
+      2.6,
+      3
+     ],
+     [
+      3.04,
+      3.1
+     ],
+     [
+      3.16,
+      3.24
+     ],
+     [
+      3.54,
+      3.62
+     ],
+     [
+      3.66,
+      3.94
+     ],
+     [
+      4,
+      4.28
+     ],
+     [
+      4.32,
+      4.48
+     ],
+     [
+      4.72,
+      5.02
+     ]
+    ]
+   }
+  },
+  "s-q2yxjf:concl": {
+   "file": "seg_dccdadbe24e6.m4a",
+   "dur": 2.79,
+   "cues": [],
+   "digest": "dccdadbe24e6",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "e4b52931ffafc5484816d7ed848daba9e2cea3225b3d966182f2d70e42d1acb7",
+   "timing": {
+    "sha256": "bde91c586d2dad12955f625589bbd891e32b5e99a85c41a2166f1ae026dd0ff6",
+    "turns": [
+     [
+      0.0,
+      2.79
+     ]
+    ],
+    "mouth": [
+     [
+      0.04,
+      0.14
+     ],
+     [
+      0.18,
+      0.5
+     ],
+     [
+      0.56,
+      0.86
+     ],
+     [
+      0.9,
+      1.06
+     ],
+     [
+      1.12,
+      1.2
+     ],
+     [
+      1.26,
+      1.54
+     ],
+     [
+      1.78,
+      2.14
+     ],
+     [
+      2.28,
+      2.5
+     ],
+     [
+      2.54,
+      2.6
+     ]
+    ]
+   }
+  },
+  "s-5rgngz:0": {
+   "file": "seg_0191e8c2f5b3.m4a",
+   "dur": 0.661,
+   "cues": [],
+   "digest": "0191e8c2f5b3",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "f3cc6cfc94117cce4dbf44a207fad8ea6ff63af7115f77eef9eafb9837b54b17",
+   "timing": {
+    "sha256": "3b048082a75c6e92beefe759cfdf25772478009a545eb07706f3fc4ae73d026d",
+    "turns": [
+     [
+      0.0,
+      0.661
+     ]
+    ],
+    "mouth": [
+     [
+      0.04,
+      0.18
+     ],
+     [
+      0.22,
+      0.5
+     ]
+    ]
+   }
+  },
+  "s-5rgngz:1": {
+   "file": "seg_72934ea338bb.m4a",
+   "dur": 3.853,
+   "cues": [],
+   "digest": "72934ea338bb",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "afc550e1a1a1772adfd14d1923b7dbcecdaf42aa364535abf0481fb4173a6b7d",
+   "timing": {
+    "sha256": "2d7440027866ebac903f837a8766c62d60317faf1b5a1e689b7603b5569f2178",
+    "turns": [
+     [
+      0.0,
+      3.853
+     ]
+    ],
+    "mouth": [
+     [
+      0.06,
+      1.1
+     ],
+     [
+      1.42,
+      2.04
+     ],
+     [
+      2.1,
+      2.48
+     ],
+     [
+      2.62,
+      2.68
+     ],
+     [
+      2.8,
+      3.02
+     ],
+     [
+      3.06,
+      3.42
+     ],
+     [
+      3.48,
+      3.66
+     ],
+     [
+      3.7,
+      3.78
+     ]
+    ]
+   }
+  },
+  "s-5rgngz:2": {
+   "file": "seg_3fb6bd83244c.m4a",
+   "dur": 7.31,
+   "cues": [],
+   "digest": "3fb6bd83244c",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "650d751a0d2a46d380168c0b16ab0eb360f796ba4e91d3f7736a5eef60577e9b",
+   "timing": {
+    "sha256": "103dfeff4304ea9ab81f62ef48962667c70f83191e568213e82e148dd2648dc0",
+    "turns": [
+     [
+      0.0,
+      7.31
+     ]
+    ],
+    "mouth": [
+     [
+      0.14,
+      0.58
+     ],
+     [
+      0.64,
+      0.86
+     ],
+     [
+      1.2,
+      1.26
+     ],
+     [
+      1.32,
+      1.52
+     ],
+     [
+      1.56,
+      1.72
+     ],
+     [
+      1.88,
+      2.4
+     ],
+     [
+      2.44,
+      2.66
+     ],
+     [
+      2.72,
+      3.04
+     ],
+     [
+      3.18,
+      3.5
+     ],
+     [
+      3.82,
+      4.4
+     ],
+     [
+      4.54,
+      4.72
+     ],
+     [
+      4.8,
+      4.94
+     ],
+     [
+      4.98,
+      5.12
+     ],
+     [
+      5.58,
+      5.78
+     ],
+     [
+      5.82,
+      5.92
+     ],
+     [
+      6.1,
+      7.12
+     ],
+     [
+      7.18,
+      7.26
+     ]
+    ]
+   }
+  },
+  "s-5rgngz:3": {
+   "file": "seg_88e703b6aed1.m4a",
+   "dur": 4.528,
+   "cues": [],
+   "digest": "88e703b6aed1",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "2250dcf50820e5fd9050c74b1241bdf7b7554744b16a7bb3bee373ef8c1119a6",
+   "timing": {
+    "sha256": "0bcd0e96b41b08d00e9b90098964e2ee43d969a6738c83aa3681347c67fa627a",
+    "turns": [
+     [
+      0.0,
+      4.528
+     ]
+    ],
+    "mouth": [
+     [
+      0.06,
+      0.64
+     ],
+     [
+      0.8,
+      1.24
+     ],
+     [
+      1.3,
+      1.68
+     ],
+     [
+      1.74,
+      1.88
+     ],
+     [
+      1.94,
+      2.06
+     ],
+     [
+      2.1,
+      2.28
+     ],
+     [
+      2.76,
+      2.86
+     ],
+     [
+      2.92,
+      3.24
+     ],
+     [
+      3.28,
+      3.54
+     ],
+     [
+      3.6,
+      3.72
+     ],
+     [
+      3.82,
+      3.98
+     ],
+     [
+      4.02,
+      4.3
+     ]
+    ]
+   }
+  },
+  "s-5rgngz:concl": {
+   "file": "seg_e5b34c6f09e6.m4a",
+   "dur": 2.553,
+   "cues": [],
+   "digest": "e5b34c6f09e6",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "3b12608a30c08d2586039c8e6d5fe49be565cd3b6510754c6f93a87a2922a22a",
+   "timing": {
+    "sha256": "73cf6fbab759396dff89402cdf7c936239e3ab209fe01efc61fb8f4fb42291a3",
+    "turns": [
+     [
+      0.0,
+      2.553
+     ]
+    ],
+    "mouth": [
+     [
+      0.04,
+      0.48
+     ],
+     [
+      0.52,
+      0.58
+     ],
+     [
+      0.62,
+      0.96
+     ],
+     [
+      1.14,
+      1.22
+     ],
+     [
+      1.26,
+      1.7
+     ],
+     [
+      1.82,
+      1.94
+     ],
+     [
+      2.02,
+      2.2
+     ],
+     [
+      2.24,
+      2.38
+     ]
+    ]
+   }
+  },
+  "s-5b6ccp:0": {
+   "file": "seg_f4ab82adb13c.m4a",
+   "dur": 6.215,
+   "cues": [],
+   "digest": "f4ab82adb13c",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "ab3dd0c44b57acbf1be537c00de6169b2b263ef26d6ca0d24abbe755ff7628ea",
+   "timing": {
+    "sha256": "8782fd4940c3f501780b6e793acbede516cb5350f0ed9a13f6d23db50eac9459",
+    "turns": [
+     [
+      0.0,
+      6.215
+     ]
+    ],
+    "mouth": [
+     [
+      0.04,
+      0.24
+     ],
+     [
+      0.32,
+      0.7
+     ],
+     [
+      0.76,
+      1.22
+     ],
+     [
+      2.04,
+      2.72
+     ],
+     [
+      2.86,
+      2.96
+     ],
+     [
+      3.12,
+      3.5
+     ],
+     [
+      3.56,
+      3.84
+     ],
+     [
+      4.02,
+      4.16
+     ],
+     [
+      4.2,
+      4.54
+     ],
+     [
+      5,
+      5.32
+     ],
+     [
+      5.36,
+      5.5
+     ],
+     [
+      5.54,
+      5.7
+     ],
+     [
+      5.76,
+      5.86
+     ],
+     [
+      5.9,
+      6.04
+     ]
+    ]
+   }
+  },
+  "s-pinbus:0": {
+   "file": "seg_9c374a1e1063.m4a",
+   "dur": 10.485,
+   "cues": [],
+   "digest": "9c374a1e1063",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "eada685846a6dcad4e841b91bb226007eb3aea4e607ea9a4b72b11ceb1be5f98",
+   "timing": {
+    "sha256": "85c439faded22a08bf617b60e09f9a8061701494596c8e432ad503d8ca6d9a0d",
+    "turns": [
+     [
+      0.0,
+      10.485
+     ]
+    ],
+    "mouth": [
+     [
+      0.1,
+      0.28
+     ],
+     [
+      0.32,
+      0.54
+     ],
+     [
+      0.66,
+      0.72
+     ],
+     [
+      0.8,
+      0.94
+     ],
+     [
+      1.36,
+      2.04
+     ],
+     [
+      2.08,
+      2.22
+     ],
+     [
+      2.3,
+      2.46
+     ],
+     [
+      2.5,
+      2.74
+     ],
+     [
+      2.82,
+      2.96
+     ],
+     [
+      4.2,
+      4.56
+     ],
+     [
+      4.6,
+      5.72
+     ],
+     [
+      6.32,
+      6.92
+     ],
+     [
+      7,
+      7.14
+     ],
+     [
+      7.46,
+      7.52
+     ],
+     [
+      7.58,
+      7.88
+     ],
+     [
+      7.98,
+      9.06
+     ],
+     [
+      9.1,
+      9.66
+     ],
+     [
+      9.7,
+      9.94
+     ],
+     [
+      9.98,
+      10.32
+     ]
+    ]
+   }
+  },
+  "s-pinbus:1": {
+   "file": "seg_ac2cbf8e4c2b.m4a",
+   "dur": 15.923,
+   "cues": [],
+   "digest": "ac2cbf8e4c2b",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "aaf306e2cf81f65d7bdb4f0e45f8d33d99338f2ca04e9446aae8422f78c449c0",
+   "timing": {
+    "sha256": "283cdcb0df68d4841ae9241af5ebce2e9f91b3b3906e4ae50fa28ffd21433680",
+    "turns": [
+     [
+      0.0,
+      15.923
+     ]
+    ],
+    "mouth": [
+     [
+      0.08,
+      0.42
+     ],
+     [
+      0.46,
+      0.62
+     ],
+     [
+      0.66,
+      0.74
+     ],
+     [
+      0.78,
+      1.02
+     ],
+     [
+      1.3,
+      1.38
+     ],
+     [
+      1.42,
+      1.76
+     ],
+     [
+      1.8,
+      1.98
+     ],
+     [
+      2.02,
+      2.12
+     ],
+     [
+      2.16,
+      2.34
+     ],
+     [
+      2.52,
+      2.86
+     ],
+     [
+      3.18,
+      3.48
+     ],
+     [
+      3.94,
+      4.32
+     ],
+     [
+      4.44,
+      5
+     ],
+     [
+      5.12,
+      5.4
+     ],
+     [
+      5.48,
+      5.6
+     ],
+     [
+      5.74,
+      6.12
+     ],
+     [
+      6.16,
+      6.3
+     ],
+     [
+      6.4,
+      6.56
+     ],
+     [
+      6.94,
+      7.52
+     ],
+     [
+      7.58,
+      8.22
+     ],
+     [
+      8.44,
+      8.5
+     ],
+     [
+      8.54,
+      9.68
+     ],
+     [
+      9.72,
+      9.82
+     ],
+     [
+      10.28,
+      10.62
+     ],
+     [
+      10.92,
+      11.42
+     ],
+     [
+      11.5,
+      12.28
+     ],
+     [
+      13.34,
+      13.82
+     ],
+     [
+      13.86,
+      14.38
+     ],
+     [
+      14.42,
+      14.5
+     ],
+     [
+      14.74,
+      15.14
+     ],
+     [
+      15.18,
+      15.36
+     ],
+     [
+      15.4,
+      15.74
+     ]
+    ]
+   }
+  },
+  "s-pinbus:2": {
+   "file": "seg_8b5c58d4291e.m4a",
+   "dur": 9.074,
+   "cues": [],
+   "digest": "8b5c58d4291e",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "8bfd5fd526740f27e238b4ccab810d11efe757636ae9c21aa4a9c5106a55c47d",
+   "timing": {
+    "sha256": "6402ad1f1ed820fafb176a940b1b3cd5b765d0e9f93b2cfbbfd7086109a81871",
+    "turns": [
+     [
+      0.0,
+      9.074
+     ]
+    ],
+    "mouth": [
+     [
+      0.06,
+      0.72
+     ],
+     [
+      0.76,
+      0.92
+     ],
+     [
+      1.16,
+      1.24
+     ],
+     [
+      1.28,
+      1.72
+     ],
+     [
+      1.8,
+      2.12
+     ],
+     [
+      2.2,
+      2.28
+     ],
+     [
+      2.36,
+      2.44
+     ],
+     [
+      2.52,
+      2.84
+     ],
+     [
+      2.88,
+      3.7
+     ],
+     [
+      4.14,
+      4.2
+     ],
+     [
+      4.24,
+      4.7
+     ],
+     [
+      4.74,
+      4.98
+     ],
+     [
+      5.08,
+      5.24
+     ],
+     [
+      5.58,
+      5.98
+     ],
+     [
+      6.04,
+      6.28
+     ],
+     [
+      6.42,
+      6.72
+     ],
+     [
+      6.96,
+      7.32
+     ],
+     [
+      7.42,
+      7.94
+     ],
+     [
+      7.98,
+      8.3
+     ],
+     [
+      8.34,
+      8.9
+     ]
+    ]
+   }
+  },
+  "s-pinbus:3": {
+   "file": "seg_eb22c2a29271.m4a",
+   "dur": 10.93,
+   "cues": [],
+   "digest": "eb22c2a29271",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "4709b2c5356ef2c19b83eb167b55858f282f978760fa9d9ade4eb461d65e0190",
+   "timing": {
+    "sha256": "e913ea60afd9e2f9b3a0bc86593816d15e2372fd31b12dff72d6882f910676b3",
+    "turns": [
+     [
+      0.0,
+      10.93
+     ]
+    ],
+    "mouth": [
+     [
+      0.04,
+      0.18
+     ],
+     [
+      0.22,
+      0.5
+     ],
+     [
+      0.54,
+      0.78
+     ],
+     [
+      0.82,
+      1.02
+     ],
+     [
+      1.3,
+      1.76
+     ],
+     [
+      1.82,
+      1.96
+     ],
+     [
+      2,
+      2.08
+     ],
+     [
+      2.18,
+      2.26
+     ],
+     [
+      2.3,
+      3
+     ],
+     [
+      3.06,
+      3.12
+     ],
+     [
+      3.58,
+      3.7
+     ],
+     [
+      3.74,
+      3.92
+     ],
+     [
+      4.02,
+      4.18
+     ],
+     [
+      4.38,
+      4.7
+     ],
+     [
+      4.98,
+      5.6
+     ],
+     [
+      5.64,
+      5.8
+     ],
+     [
+      5.88,
+      5.96
+     ],
+     [
+      6.02,
+      6.1
+     ],
+     [
+      6.16,
+      6.7
+     ],
+     [
+      6.74,
+      6.94
+     ],
+     [
+      7.96,
+      8.78
+     ],
+     [
+      9.12,
+      9.46
+     ],
+     [
+      9.72,
+      10.18
+     ],
+     [
+      10.24,
+      10.34
+     ],
+     [
+      10.38,
+      10.76
+     ]
+    ]
+   }
+  },
+  "s-pinbus:4": {
+   "file": "seg_8dc851b28b92.m4a",
+   "dur": 9.695,
+   "cues": [],
+   "digest": "8dc851b28b92",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "3f97993438f286de1c880bca21376945847f68d157462cc81ac92ac9b1007404",
+   "timing": {
+    "sha256": "a3a4f4d85cd5ccc4dd698a6eab84a2dc5fef6792d5ef79474d7e77b099501dc0",
+    "turns": [
+     [
+      0.0,
+      9.695
+     ]
+    ],
+    "mouth": [
+     [
+      0.08,
+      0.88
+     ],
+     [
+      1.16,
+      1.52
+     ],
+     [
+      1.62,
+      1.9
+     ],
+     [
+      1.94,
+      2
+     ],
+     [
+      2.62,
+      2.7
+     ],
+     [
+      2.74,
+      3.02
+     ],
+     [
+      3.14,
+      3.58
+     ],
+     [
+      3.62,
+      3.8
+     ],
+     [
+      3.84,
+      3.92
+     ],
+     [
+      3.96,
+      4.22
+     ],
+     [
+      4.26,
+      4.9
+     ],
+     [
+      5.14,
+      5.36
+     ],
+     [
+      5.42,
+      6.04
+     ],
+     [
+      6.22,
+      6.4
+     ],
+     [
+      6.98,
+      7.46
+     ],
+     [
+      7.66,
+      7.86
+     ],
+     [
+      7.9,
+      8.48
+     ],
+     [
+      8.54,
+      8.66
+     ],
+     [
+      8.86,
+      9.06
+     ],
+     [
+      9.12,
+      9.52
+     ]
+    ]
+   }
+  },
+  "s-pinbus:concl": {
+   "file": "seg_46c50d7a40ff.m4a",
+   "dur": 3.211,
+   "cues": [],
+   "digest": "46c50d7a40ff",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "8661a5d8a84c420b32c1abc2a0794be8589a444edaa6f163e0af8071454865e2",
+   "timing": {
+    "sha256": "5db801b1752f83b2e7f9fe18de06e195746d72398f8a043798557ef5b8406cd5",
+    "turns": [
+     [
+      0.0,
+      3.211
+     ]
+    ],
+    "mouth": [
+     [
+      0.04,
+      0.5
+     ],
+     [
+      0.54,
+      0.78
+     ],
+     [
+      0.84,
+      1.02
+     ],
+     [
+      1.28,
+      2.04
+     ],
+     [
+      2.18,
+      2.28
+     ],
+     [
+      2.32,
+      2.48
+     ],
+     [
+      2.52,
+      2.72
+     ],
+     [
+      2.82,
+      3.02
+     ]
+    ]
+   }
+  },
+  "s-t3bbmw:0": {
+   "file": "seg_d7a8c066c786.m4a",
+   "dur": 10.979,
+   "cues": [],
+   "digest": "d7a8c066c786",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "87f7720acb9d7271facdc783f82e91d9a3ef26611d7855c96e166913f04f00d0",
+   "timing": {
+    "sha256": "05b83fc65053cfc38d738076185595ef36e66c84d25093b9e4f03bc1ebfa3e87",
+    "turns": [
+     [
+      0.0,
+      10.979
+     ]
+    ],
+    "mouth": [
+     [
+      0.1,
+      0.26
+     ],
+     [
+      0.3,
+      0.54
+     ],
+     [
+      0.58,
+      0.66
+     ],
+     [
+      0.74,
+      0.86
+     ],
+     [
+      1.44,
+      1.7
+     ],
+     [
+      1.74,
+      2.86
+     ],
+     [
+      2.98,
+      3.1
+     ],
+     [
+      3.14,
+      3.64
+     ],
+     [
+      4.68,
+      5.18
+     ],
+     [
+      5.22,
+      5.48
+     ],
+     [
+      5.54,
+      5.72
+     ],
+     [
+      5.92,
+      6.32
+     ],
+     [
+      6.38,
+      6.68
+     ],
+     [
+      6.82,
+      7.22
+     ],
+     [
+      7.26,
+      7.36
+     ],
+     [
+      7.88,
+      7.96
+     ],
+     [
+      8.08,
+      8.36
+     ],
+     [
+      8.54,
+      9.36
+     ],
+     [
+      9.4,
+      9.56
+     ],
+     [
+      9.72,
+      9.78
+     ],
+     [
+      9.86,
+      10.32
+     ],
+     [
+      10.36,
+      10.52
+     ],
+     [
+      10.56,
+      10.62
+     ],
+     [
+      10.74,
+      10.82
+     ]
+    ]
+   }
+  },
+  "s-t3bbmw:1": {
+   "file": "seg_8148c04bb7d0.m4a",
+   "dur": 15.915,
+   "cues": [],
+   "digest": "8148c04bb7d0",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "b244c5149f40abc1844baf3ad05c608f405cae88f8bb0fa4f9a8e63ddb37fb3d",
+   "timing": {
+    "sha256": "6a0f63555567c7e828d0af29f9d32f46146f013d477286153bfb73e27e4f52e0",
+    "turns": [
+     [
+      0.0,
+      15.915
+     ]
+    ],
+    "mouth": [
+     [
+      0.04,
+      0.16
+     ],
+     [
+      0.28,
+      0.6
+     ],
+     [
+      0.8,
+      1.16
+     ],
+     [
+      1.2,
+      1.48
+     ],
+     [
+      1.52,
+      2
+     ],
+     [
+      2.12,
+      2.28
+     ],
+     [
+      2.32,
+      2.4
+     ],
+     [
+      2.46,
+      2.6
+     ],
+     [
+      2.7,
+      2.88
+     ],
+     [
+      3.16,
+      3.36
+     ],
+     [
+      3.42,
+      4.32
+     ],
+     [
+      4.46,
+      4.8
+     ],
+     [
+      5.32,
+      5.42
+     ],
+     [
+      5.46,
+      5.52
+     ],
+     [
+      5.56,
+      5.64
+     ],
+     [
+      5.68,
+      5.74
+     ],
+     [
+      5.8,
+      5.96
+     ],
+     [
+      6.08,
+      6.2
+     ],
+     [
+      6.26,
+      6.64
+     ],
+     [
+      6.68,
+      6.86
+     ],
+     [
+      6.9,
+      7.2
+     ],
+     [
+      7.42,
+      7.9
+     ],
+     [
+      8,
+      8.38
+     ],
+     [
+      9.68,
+      10.1
+     ],
+     [
+      10.48,
+      10.62
+     ],
+     [
+      10.7,
+      11.04
+     ],
+     [
+      11.08,
+      11.58
+     ],
+     [
+      11.86,
+      12.18
+     ],
+     [
+      12.22,
+      13.2
+     ],
+     [
+      13.5,
+      13.84
+     ],
+     [
+      13.88,
+      14.3
+     ],
+     [
+      14.42,
+      15
+     ],
+     [
+      15.12,
+      15.64
+     ],
+     [
+      15.68,
+      15.74
+     ]
+    ]
+   }
+  },
+  "s-t3bbmw:2": {
+   "file": "seg_4ee6a41e1be5.m4a",
+   "dur": 11.929,
+   "cues": [],
+   "digest": "4ee6a41e1be5",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "61e26dc68063da9658a6858e1fe3b3d2370fe2bb461aefa893e2deae66546ca2",
+   "timing": {
+    "sha256": "ae119ef5f20248ef409c6942091f8716aa4d7fcdd1432c4edb11a5a6aec64c92",
+    "turns": [
+     [
+      0.0,
+      11.929
+     ]
+    ],
+    "mouth": [
+     [
+      0.06,
+      1.22
+     ],
+     [
+      1.58,
+      1.88
+     ],
+     [
+      1.92,
+      2.06
+     ],
+     [
+      2.38,
+      2.48
+     ],
+     [
+      2.52,
+      2.86
+     ],
+     [
+      3.2,
+      3.74
+     ],
+     [
+      3.84,
+      4.02
+     ],
+     [
+      4.08,
+      4.2
+     ],
+     [
+      5.34,
+      6.5
+     ],
+     [
+      6.74,
+      7.24
+     ],
+     [
+      8.1,
+      8.8
+     ],
+     [
+      8.98,
+      10.16
+     ],
+     [
+      10.56,
+      10.76
+     ],
+     [
+      10.82,
+      11.5
+     ],
+     [
+      11.54,
+      11.76
+     ]
+    ]
+   }
+  },
+  "s-t3bbmw:3": {
+   "file": "seg_2c52c62e9274.m4a",
+   "dur": 4.249,
+   "cues": [],
+   "digest": "2c52c62e9274",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "3e059c97d0376687a432b4e7f3b8972dcf93abaf0b4abaf42300bed6bc81bbd0",
+   "timing": {
+    "sha256": "c4198dc2214d0d1b40a5c9cc8046162068c3545cec59d2306d3d0261124e89fd",
+    "turns": [
+     [
+      0.0,
+      4.249
+     ]
+    ],
+    "mouth": [
+     [
+      0.04,
+      0.4
+     ],
+     [
+      0.44,
+      1.02
+     ],
+     [
+      1.3,
+      1.82
+     ],
+     [
+      1.86,
+      2.56
+     ],
+     [
+      2.8,
+      3.02
+     ],
+     [
+      3.06,
+      3.74
+     ],
+     [
+      3.86,
+      4.08
+     ]
+    ]
+   }
+  },
+  "s-t3bbmw:4": {
+   "file": "seg_a8068f3a887e.m4a",
+   "dur": 3.71,
+   "cues": [],
+   "digest": "a8068f3a887e",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "de209dfae18c342cbb22ada3babca732c6e0979386c4f03770dfb0db71bc2cc1",
+   "timing": {
+    "sha256": "a0aaf0ba7e98b0faeff27d097b12343a627cd02690914c5657fee1a22694b73f",
+    "turns": [
+     [
+      0.0,
+      3.71
+     ]
+    ],
+    "mouth": [
+     [
+      0.08,
+      0.84
+     ],
+     [
+      1.06,
+      1.28
+     ],
+     [
+      1.34,
+      2.02
+     ],
+     [
+      2.06,
+      2.32
+     ],
+     [
+      2.66,
+      2.94
+     ],
+     [
+      3,
+      3.2
+     ],
+     [
+      3.32,
+      3.52
+     ]
+    ]
+   }
+  },
+  "s-t3bbmw:concl": {
+   "file": "seg_aa3886ac0208.m4a",
+   "dur": 4.126,
+   "cues": [],
+   "digest": "aa3886ac0208",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "2fff8818c7a275eb410b300e67ef1128c63f1d8a990496e245824baf4936a80f",
+   "timing": {
+    "sha256": "461cba84902b8b7aee952066dae5bc1c41242fbc8bfe7341064659a4016d11aa",
+    "turns": [
+     [
+      0.0,
+      4.126
+     ]
+    ],
+    "mouth": [
+     [
+      0.04,
+      1.1
+     ],
+     [
+      1.16,
+      1.6
+     ],
+     [
+      1.64,
+      1.82
+     ],
+     [
+      2.16,
+      2.3
+     ],
+     [
+      2.34,
+      2.72
+     ],
+     [
+      2.76,
+      2.94
+     ],
+     [
+      2.98,
+      3.26
+     ],
+     [
+      3.34,
+      3.58
+     ],
+     [
+      3.66,
+      3.84
+     ],
+     [
+      3.9,
+      3.96
+     ]
+    ]
+   }
+  },
+  "s-qjwxf6:0": {
+   "file": "seg_50e83711b651.m4a",
+   "dur": 8.466,
+   "cues": [],
+   "digest": "50e83711b651",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "49ab48773200344ed9b15916b962bd3186b902eab9d6866c56f6cc0cf5712af8",
+   "timing": {
+    "sha256": "7d044aa92ba249fb65f61e8519433d1c9ffb6c3cff805a0dca40d266f89e50cb",
+    "turns": [
+     [
+      0.0,
+      8.466
+     ]
+    ],
+    "mouth": [
+     [
+      0.12,
+      0.28
+     ],
+     [
+      0.32,
+      0.64
+     ],
+     [
+      0.76,
+      0.94
+     ],
+     [
+      1.24,
+      1.46
+     ],
+     [
+      1.5,
+      1.98
+     ],
+     [
+      2.02,
+      2.08
+     ],
+     [
+      3.18,
+      3.3
+     ],
+     [
+      3.42,
+      3.62
+     ],
+     [
+      3.68,
+      3.86
+     ],
+     [
+      3.9,
+      4.2
+     ],
+     [
+      4.5,
+      5.12
+     ],
+     [
+      5.16,
+      5.22
+     ],
+     [
+      5.26,
+      5.44
+     ],
+     [
+      5.5,
+      5.58
+     ],
+     [
+      5.72,
+      5.82
+     ],
+     [
+      5.94,
+      6.24
+     ],
+     [
+      6.54,
+      6.86
+     ],
+     [
+      7.08,
+      7.64
+     ],
+     [
+      7.7,
+      7.92
+     ],
+     [
+      7.96,
+      8.28
+     ]
+    ]
+   }
+  },
+  "s-qjwxf6:1": {
+   "file": "seg_f3fcb731ef5f.m4a",
+   "dur": 18.28,
+   "cues": [],
+   "digest": "f3fcb731ef5f",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "946e36994f1a94daae39bd72eecb075225bb1eff313fb940aaeee4ed0022fa38",
+   "timing": {
+    "sha256": "1be3bf14e98b240ef1ff40dc2c87c124770e3d319ec2d284b80dd5631ffc2dab",
+    "turns": [
+     [
+      0.0,
+      18.28
+     ]
+    ],
+    "mouth": [
+     [
+      0.06,
+      0.54
+     ],
+     [
+      0.94,
+      1.66
+     ],
+     [
+      1.7,
+      1.9
+     ],
+     [
+      2.2,
+      2.28
+     ],
+     [
+      2.34,
+      2.64
+     ],
+     [
+      2.68,
+      3.18
+     ],
+     [
+      3.52,
+      3.98
+     ],
+     [
+      4.04,
+      4.12
+     ],
+     [
+      4.24,
+      4.9
+     ],
+     [
+      6.1,
+      6.22
+     ],
+     [
+      6.32,
+      6.8
+     ],
+     [
+      6.84,
+      7.18
+     ],
+     [
+      7.56,
+      8.54
+     ],
+     [
+      8.68,
+      8.94
+     ],
+     [
+      9,
+      9.28
+     ],
+     [
+      9.56,
+      9.88
+     ],
+     [
+      9.92,
+      10.02
+     ],
+     [
+      10.12,
+      10.24
+     ],
+     [
+      10.28,
+      10.7
+     ],
+     [
+      10.74,
+      10.82
+     ],
+     [
+      10.86,
+      11.12
+     ],
+     [
+      12.38,
+      12.64
+     ],
+     [
+      12.72,
+      12.86
+     ],
+     [
+      12.9,
+      13.12
+     ],
+     [
+      13.48,
+      14.06
+     ],
+     [
+      14.14,
+      14.26
+     ],
+     [
+      14.3,
+      14.52
+     ],
+     [
+      14.72,
+      15.04
+     ],
+     [
+      15.28,
+      15.7
+     ],
+     [
+      15.8,
+      16.16
+     ],
+     [
+      16.22,
+      16.3
+     ],
+     [
+      16.34,
+      16.46
+     ],
+     [
+      16.74,
+      17.18
+     ],
+     [
+      17.22,
+      17.3
+     ],
+     [
+      17.44,
+      17.56
+     ],
+     [
+      17.62,
+      18.1
+     ]
+    ]
+   }
+  },
+  "s-qjwxf6:2": {
+   "file": "seg_67150c41f0b5.m4a",
+   "dur": 3.693,
+   "cues": [],
+   "digest": "67150c41f0b5",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "43975cdf5dba75cae0e0e9c7bb034f4e2423a9792ec4e5d655cee4446a9f646b",
+   "timing": {
+    "sha256": "9a2180d8e22bb5a984d0bb4985fbefa3f9f870818ae53d087c2d77d35a05b3a9",
+    "turns": [
+     [
+      0.0,
+      3.693
+     ]
+    ],
+    "mouth": [
+     [
+      0.04,
+      0.4
+     ],
+     [
+      0.44,
+      0.86
+     ],
+     [
+      1.2,
+      1.28
+     ],
+     [
+      1.32,
+      1.64
+     ],
+     [
+      1.72,
+      1.78
+     ],
+     [
+      1.82,
+      2.08
+     ],
+     [
+      2.12,
+      2.6
+     ],
+     [
+      2.72,
+      2.84
+     ],
+     [
+      3.06,
+      3.54
+     ]
+    ]
+   }
+  },
+  "s-qjwxf6:3": {
+   "file": "seg_35679cd7f405.m4a",
+   "dur": 13.789,
+   "cues": [],
+   "digest": "35679cd7f405",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "a89d7683b60d9c1634ef0deb97065c87ccec00a356d997c745cfae87da5a3c9f",
+   "timing": {
+    "sha256": "2c24b46bc6cacad7a1dd43f367ec1e7f9e7b052cfac7178a2a6a514b27af1bc8",
+    "turns": [
+     [
+      0.0,
+      13.789
+     ]
+    ],
+    "mouth": [
+     [
+      0.04,
+      0.14
+     ],
+     [
+      0.18,
+      1
+     ],
+     [
+      1.06,
+      1.38
+     ],
+     [
+      1.7,
+      1.86
+     ],
+     [
+      1.94,
+      2.22
+     ],
+     [
+      2.48,
+      3
+     ],
+     [
+      3.04,
+      3.32
+     ],
+     [
+      3.42,
+      3.76
+     ],
+     [
+      3.8,
+      3.9
+     ],
+     [
+      4.32,
+      4.9
+     ],
+     [
+      4.98,
+      5.08
+     ],
+     [
+      5.14,
+      5.24
+     ],
+     [
+      5.38,
+      5.5
+     ],
+     [
+      5.64,
+      5.8
+     ],
+     [
+      5.88,
+      5.94
+     ],
+     [
+      6.06,
+      6.3
+     ],
+     [
+      6.34,
+      6.56
+     ],
+     [
+      6.74,
+      6.88
+     ],
+     [
+      6.94,
+      7.08
+     ],
+     [
+      7.2,
+      7.38
+     ],
+     [
+      7.72,
+      8.04
+     ],
+     [
+      8.1,
+      8.16
+     ],
+     [
+      8.2,
+      8.64
+     ],
+     [
+      8.7,
+      8.78
+     ],
+     [
+      8.96,
+      9.16
+     ],
+     [
+      9.26,
+      9.64
+     ],
+     [
+      10.52,
+      10.86
+     ],
+     [
+      11.18,
+      11.56
+     ],
+     [
+      11.6,
+      11.68
+     ],
+     [
+      11.72,
+      11.9
+     ],
+     [
+      11.96,
+      12.06
+     ],
+     [
+      12.2,
+      13.12
+     ],
+     [
+      13.16,
+      13.62
+     ]
+    ]
+   }
+  },
+  "s-qjwxf6:4": {
+   "file": "seg_339f4f70d240.m4a",
+   "dur": 6.424,
+   "cues": [],
+   "digest": "339f4f70d240",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "a42ee1d97c2080440d3fe92aaba2402d56ed20be95053c065d41d26f15f38831",
+   "timing": {
+    "sha256": "238badd55c379d6a5a66e8a74ed289e57cea69cdd1a72353d46fc3ca32dd105b",
+    "turns": [
+     [
+      0.0,
+      6.424
+     ]
+    ],
+    "mouth": [
+     [
+      0.06,
+      0.86
+     ],
+     [
+      1.14,
+      1.28
+     ],
+     [
+      1.32,
+      2.06
+     ],
+     [
+      2.26,
+      2.68
+     ],
+     [
+      2.74,
+      2.88
+     ],
+     [
+      3.34,
+      3.42
+     ],
+     [
+      3.46,
+      3.78
+     ],
+     [
+      3.92,
+      4
+     ],
+     [
+      4.04,
+      4.32
+     ],
+     [
+      4.36,
+      4.62
+     ],
+     [
+      4.66,
+      4.84
+     ],
+     [
+      5.06,
+      5.26
+     ],
+     [
+      5.32,
+      6.22
+     ],
+     [
+      6.28,
+      6.36
+     ]
+    ]
+   }
+  },
+  "s-qjwxf6:concl": {
+   "file": "seg_876f1abd6e7f.m4a",
+   "dur": 3.117,
+   "cues": [],
+   "digest": "876f1abd6e7f",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "b532fb3dde6de6b7c124732263f30fcc3b1ba458b7d6f49db0e8ca0e3e0b2c03",
+   "timing": {
+    "sha256": "0abfc7d1342d26b5c61fa5b67dc572806bacf003db4466cc61d57d4426ebc6c2",
+    "turns": [
+     [
+      0.0,
+      3.117
+     ]
+    ],
+    "mouth": [
+     [
+      0.06,
+      0.52
+     ],
+     [
+      0.56,
+      0.86
+     ],
+     [
+      1.16,
+      1.24
+     ],
+     [
+      1.28,
+      1.58
+     ],
+     [
+      1.62,
+      2.1
+     ],
+     [
+      2.2,
+      2.3
+     ],
+     [
+      2.34,
+      2.4
+     ],
+     [
+      2.52,
+      2.94
+     ]
+    ]
+   }
+  },
+  "s-z567zz:0": {
+   "file": "seg_e6452170fa39.m4a",
+   "dur": 6.797,
+   "cues": [],
+   "digest": "e6452170fa39",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "98df1a87f5c7a6aaeb2b2cc977e3d961b6e78ce748ea4f295da5fa2f7730d6b3",
+   "timing": {
+    "sha256": "b2deb6a99db2aa6c1ea08c7d809d289e5106dac65a8c527efb2496ba73d0494c",
+    "turns": [
+     [
+      0.0,
+      6.797
+     ]
+    ],
+    "mouth": [
+     [
+      0.1,
+      0.26
+     ],
+     [
+      0.3,
+      0.64
+     ],
+     [
+      0.8,
+      0.94
+     ],
+     [
+      1.6,
+      1.7
+     ],
+     [
+      1.74,
+      1.92
+     ],
+     [
+      1.96,
+      2.16
+     ],
+     [
+      2.2,
+      2.46
+     ],
+     [
+      2.52,
+      2.7
+     ],
+     [
+      2.74,
+      2.9
+     ],
+     [
+      2.94,
+      3.12
+     ],
+     [
+      3.16,
+      3.24
+     ],
+     [
+      3.36,
+      3.54
+     ],
+     [
+      4.34,
+      4.46
+     ],
+     [
+      4.5,
+      5.06
+     ],
+     [
+      5.18,
+      5.44
+     ],
+     [
+      5.58,
+      6.02
+     ],
+     [
+      6.06,
+      6.28
+     ],
+     [
+      6.34,
+      6.44
+     ]
+    ]
+   }
+  },
+  "s-z567zz:1": {
+   "file": "seg_ae4a4f43c9ea.m4a",
+   "dur": 5.579,
+   "cues": [],
+   "digest": "ae4a4f43c9ea",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "ddf00fdc1258f4824157b81c412d6ac235d1cc1678d6d8a1987c8869f24c443c",
+   "timing": {
+    "sha256": "7c152e735cd64f3dcab9c8622e2a2aa797a90395a030d81fcd7f7a10e04d2d78",
+    "turns": [
+     [
+      0.0,
+      5.579
+     ]
+    ],
+    "mouth": [
+     [
+      0.04,
+      0.46
+     ],
+     [
+      0.52,
+      0.84
+     ],
+     [
+      1.16,
+      1.34
+     ],
+     [
+      1.38,
+      1.62
+     ],
+     [
+      1.82,
+      1.92
+     ],
+     [
+      2.04,
+      2.52
+     ],
+     [
+      2.56,
+      3.42
+     ],
+     [
+      3.46,
+      3.54
+     ],
+     [
+      3.88,
+      4.2
+     ],
+     [
+      4.32,
+      4.44
+     ],
+     [
+      4.48,
+      4.62
+     ],
+     [
+      4.66,
+      4.88
+     ],
+     [
+      4.92,
+      5
+     ],
+     [
+      5.06,
+      5.2
+     ],
+     [
+      5.3,
+      5.4
+     ]
+    ]
+   }
+  },
+  "s-z567zz:2": {
+   "file": "seg_334d42b17a50.m4a",
+   "dur": 5.362,
+   "cues": [],
+   "digest": "334d42b17a50",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "ce33daa8b23b4e3bbb86786454b1aa032b536aa82d482f9dba7e3de8b1ffc196",
+   "timing": {
+    "sha256": "c265fea26c0956bdfa2eef19bf7a07608ca4d870e614089c59c9adcb2955b10e",
+    "turns": [
+     [
+      0.0,
+      5.362
+     ]
+    ],
+    "mouth": [
+     [
+      0.04,
+      0.38
+     ],
+     [
+      0.42,
+      0.48
+     ],
+     [
+      0.52,
+      0.86
+     ],
+     [
+      1.16,
+      1.36
+     ],
+     [
+      1.4,
+      1.64
+     ],
+     [
+      1.76,
+      2.2
+     ],
+     [
+      2.24,
+      2.42
+     ],
+     [
+      2.5,
+      2.86
+     ],
+     [
+      2.9,
+      3
+     ],
+     [
+      3.48,
+      3.76
+     ],
+     [
+      3.8,
+      4
+     ],
+     [
+      4.12,
+      4.64
+     ],
+     [
+      4.7,
+      5
+     ],
+     [
+      5.04,
+      5.2
+     ]
+    ]
+   }
+  },
+  "s-z567zz:3": {
+   "file": "seg_8d1112378987.m4a",
+   "dur": 8.405,
+   "cues": [],
+   "digest": "8d1112378987",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "833155a69ae28c812ffd101947eca5393466fedd31508bfe02477116dd0d42e8",
+   "timing": {
+    "sha256": "83b17bcb70a84e89f2c9cc73cd5f3500329700e3546b0b6f0f8cc9810a853ccc",
+    "turns": [
+     [
+      0.0,
+      8.405
+     ]
+    ],
+    "mouth": [
+     [
+      0.04,
+      0.42
+     ],
+     [
+      0.48,
+      0.72
+     ],
+     [
+      0.76,
+      1.06
+     ],
+     [
+      1.12,
+      1.54
+     ],
+     [
+      1.98,
+      2.16
+     ],
+     [
+      2.22,
+      2.44
+     ],
+     [
+      2.5,
+      2.9
+     ],
+     [
+      2.94,
+      3.02
+     ],
+     [
+      3.06,
+      3.34
+     ],
+     [
+      3.44,
+      3.54
+     ],
+     [
+      4.16,
+      4.7
+     ],
+     [
+      4.78,
+      5.14
+     ],
+     [
+      5.2,
+      5.34
+     ],
+     [
+      5.4,
+      5.48
+     ],
+     [
+      6.3,
+      6.46
+     ],
+     [
+      6.5,
+      6.8
+     ],
+     [
+      6.96,
+      7.16
+     ],
+     [
+      7.22,
+      7.38
+     ],
+     [
+      7.5,
+      7.98
+     ],
+     [
+      8.02,
+      8.24
+     ]
+    ]
+   }
+  },
+  "s-z567zz:4": {
+   "file": "seg_ad6c80325220.m4a",
+   "dur": 6.959,
+   "cues": [],
+   "digest": "ad6c80325220",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "428871b61d8cf86f3769ec0070da0c10999d295777d9939119445f097d5f0105",
+   "timing": {
+    "sha256": "732e424e5acfcb80f512af256f2baa9198d50725658f43ad22b0b59b49849666",
+    "turns": [
+     [
+      0.0,
+      6.959
+     ]
+    ],
+    "mouth": [
+     [
+      0.04,
+      0.4
+     ],
+     [
+      0.44,
+      0.82
+     ],
+     [
+      0.9,
+      1.02
+     ],
+     [
+      1.06,
+      1.18
+     ],
+     [
+      1.54,
+      2.22
+     ],
+     [
+      2.28,
+      2.84
+     ],
+     [
+      2.92,
+      3.16
+     ],
+     [
+      3.22,
+      3.38
+     ],
+     [
+      3.82,
+      4
+     ],
+     [
+      4.04,
+      4.46
+     ],
+     [
+      4.5,
+      4.92
+     ],
+     [
+      5.24,
+      5.3
+     ],
+     [
+      5.46,
+      6.58
+     ],
+     [
+      6.62,
+      6.8
+     ]
+    ]
+   }
+  },
+  "s-z567zz:5": {
+   "file": "seg_f1e135f4a2fa.m4a",
+   "dur": 7.248,
+   "cues": [],
+   "digest": "f1e135f4a2fa",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "109bc4763f0d919181d4b553f3bbbd55fe5476089acadec61a1d5f9a1a81ea44",
+   "timing": {
+    "sha256": "2ca17482ae19fe8f806abea789fa5a9101caf025f967c78ce786827b20388af4",
+    "turns": [
+     [
+      0.0,
+      7.248
+     ]
+    ],
+    "mouth": [
+     [
+      0.04,
+      0.42
+     ],
+     [
+      0.46,
+      1.04
+     ],
+     [
+      1.28,
+      1.62
+     ],
+     [
+      1.66,
+      1.88
+     ],
+     [
+      1.98,
+      2.3
+     ],
+     [
+      2.36,
+      2.7
+     ],
+     [
+      2.78,
+      2.94
+     ],
+     [
+      3.48,
+      3.88
+     ],
+     [
+      3.98,
+      4.16
+     ],
+     [
+      4.38,
+      4.46
+     ],
+     [
+      4.64,
+      4.78
+     ],
+     [
+      5,
+      5.18
+     ],
+     [
+      5.22,
+      5.94
+     ],
+     [
+      6.04,
+      6.16
+     ],
+     [
+      6.24,
+      6.36
+     ],
+     [
+      6.4,
+      6.46
+     ],
+     [
+      6.52,
+      7.12
+     ]
+    ]
+   }
+  },
+  "s-z567zz:concl": {
+   "file": "seg_f36db345f814.m4a",
+   "dur": 4.587,
+   "cues": [],
+   "digest": "f36db345f814",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "0fa36d2ecdf571d00aafa890a395b3fda89836c92dc5fd6f112e4cdab388e023",
+   "timing": {
+    "sha256": "69006c54a0f5d37fc8efd914fc5f6ebb8a11fcc569e7769c18af6b894c2c6933",
+    "turns": [
+     [
+      0.0,
+      4.587
+     ]
+    ],
+    "mouth": [
+     [
+      0.02,
+      0.7
+     ],
+     [
+      1.04,
+      1.16
+     ],
+     [
+      1.2,
+      1.64
+     ],
+     [
+      1.76,
+      1.92
+     ],
+     [
+      1.96,
+      2.02
+     ],
+     [
+      2.08,
+      2.18
+     ],
+     [
+      2.38,
+      2.58
+     ],
+     [
+      2.62,
+      3.04
+     ],
+     [
+      3.08,
+      3.24
+     ],
+     [
+      3.36,
+      3.9
+     ],
+     [
+      3.98,
+      4.36
+     ],
+     [
+      4.46,
+      4.54
+     ]
+    ]
+   }
+  },
+  "s-mxpbz7:0": {
+   "file": "seg_d0ec88da682e.m4a",
+   "dur": 15.232,
+   "cues": [],
+   "digest": "d0ec88da682e",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "614fabfc82bd0885737b14d733418d16494ad24d13087931f99110a32de6e2ce",
+   "timing": {
+    "sha256": "fa250174bf80b3c01b11d762affebac421c26f2073031fc1c01ffebf7d8d9a0f",
+    "turns": [
+     [
+      0.0,
+      15.232
+     ]
+    ],
+    "mouth": [
+     [
+      0.1,
+      0.26
+     ],
+     [
+      0.3,
+      0.56
+     ],
+     [
+      0.6,
+      0.7
+     ],
+     [
+      0.78,
+      0.9
+     ],
+     [
+      1.48,
+      2.04
+     ],
+     [
+      2.28,
+      2.44
+     ],
+     [
+      3.36,
+      3.48
+     ],
+     [
+      3.52,
+      3.76
+     ],
+     [
+      4.04,
+      4.16
+     ],
+     [
+      4.32,
+      4.58
+     ],
+     [
+      4.62,
+      4.74
+     ],
+     [
+      5.18,
+      5.66
+     ],
+     [
+      5.7,
+      5.82
+     ],
+     [
+      6.3,
+      6.4
+     ],
+     [
+      6.44,
+      7.24
+     ],
+     [
+      7.64,
+      7.84
+     ],
+     [
+      7.88,
+      8.3
+     ],
+     [
+      8.36,
+      8.44
+     ],
+     [
+      8.48,
+      8.64
+     ],
+     [
+      8.92,
+      8.98
+     ],
+     [
+      9.02,
+      9.4
+     ],
+     [
+      9.58,
+      9.76
+     ],
+     [
+      9.84,
+      10
+     ],
+     [
+      10.2,
+      10.26
+     ],
+     [
+      11.64,
+      12.24
+     ],
+     [
+      12.28,
+      12.5
+     ],
+     [
+      12.7,
+      12.98
+     ],
+     [
+      13.02,
+      13.3
+     ],
+     [
+      13.34,
+      13.64
+     ],
+     [
+      13.86,
+      14.1
+     ],
+     [
+      14.14,
+      14.68
+     ],
+     [
+      14.74,
+      14.86
+     ],
+     [
+      14.9,
+      15.06
+     ]
+    ]
+   }
+  },
+  "s-mxpbz7:1": {
+   "file": "seg_4fc2d85410ce.m4a",
+   "dur": 5.795,
+   "cues": [],
+   "digest": "4fc2d85410ce",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "abb67e1308814051b844a8403101d7c1a03f6359a573be0d5b7ec606a0a7b968",
+   "timing": {
+    "sha256": "653ae361d2952b97967856db684c42d31803d56e74022e175ff7cf0508ca0722",
+    "turns": [
+     [
+      0.0,
+      5.795
+     ]
+    ],
+    "mouth": [
+     [
+      0.06,
+      0.18
+     ],
+     [
+      0.22,
+      0.5
+     ],
+     [
+      0.56,
+      1.24
+     ],
+     [
+      1.5,
+      1.86
+     ],
+     [
+      1.9,
+      2.16
+     ],
+     [
+      2.22,
+      2.88
+     ],
+     [
+      3.22,
+      3.42
+     ],
+     [
+      3.46,
+      3.66
+     ],
+     [
+      3.72,
+      3.9
+     ],
+     [
+      3.94,
+      4
+     ],
+     [
+      4.08,
+      4.52
+     ],
+     [
+      4.58,
+      4.96
+     ],
+     [
+      5.04,
+      5.62
+     ]
+    ]
+   }
+  },
+  "s-mxpbz7:2": {
+   "file": "seg_323965d67127.m4a",
+   "dur": 8.919,
+   "cues": [],
+   "digest": "323965d67127",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "3196a75b78788a7c58c945bf1cdeff62c0e4a8cd407bb2fd5c4a5beda6370b9c",
+   "timing": {
+    "sha256": "3b4a7b25bc7c8632a8e5ddf6f45fa2e660c8f307dd9ff212c9d5a8eb14529820",
+    "turns": [
+     [
+      0.0,
+      8.919
+     ]
+    ],
+    "mouth": [
+     [
+      0.06,
+      0.34
+     ],
+     [
+      0.38,
+      1.04
+     ],
+     [
+      1.26,
+      1.72
+     ],
+     [
+      1.86,
+      1.94
+     ],
+     [
+      2.18,
+      2.32
+     ],
+     [
+      2.38,
+      2.68
+     ],
+     [
+      2.72,
+      3.46
+     ],
+     [
+      3.52,
+      3.66
+     ],
+     [
+      3.7,
+      3.82
+     ],
+     [
+      3.86,
+      4.1
+     ],
+     [
+      4.18,
+      4.3
+     ],
+     [
+      4.34,
+      4.5
+     ],
+     [
+      4.56,
+      4.72
+     ],
+     [
+      5.24,
+      5.94
+     ],
+     [
+      6.26,
+      6.88
+     ],
+     [
+      7.04,
+      7.2
+     ],
+     [
+      7.26,
+      7.38
+     ],
+     [
+      7.62,
+      8.08
+     ],
+     [
+      8.18,
+      8.34
+     ],
+     [
+      8.44,
+      8.7
+     ],
+     [
+      8.78,
+      8.86
+     ]
+    ]
+   }
+  },
+  "s-mxpbz7:concl": {
+   "file": "seg_b71263faccca.m4a",
+   "dur": 3.683,
+   "cues": [],
+   "digest": "b71263faccca",
+   "engine": "irodori",
+   "recipe": {
+    "engine": "irodori",
+    "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+    "voice": {
+     "expert": "bob",
+     "novice": "alice"
+    },
+    "seed": null,
+    "dictionary": "97e68c938e29",
+    "processing": "trim=True/-45dB/0.05;norm=-20.0/-1.5/11.0;pause_ms=350"
+   },
+   "kind": "tts",
+   "inputHash": "21d279ffc5323d1f9c01bc24b74f68c94f36adfe6b1f46b172ac0f56500ee818",
+   "timing": {
+    "sha256": "176520ca114f03f7df0041534587c639e0e70c1e6ace3d91acfea1a9957e7777",
+    "turns": [
+     [
+      0.0,
+      3.683
+     ]
+    ],
+    "mouth": [
+     [
+      0.06,
+      0.76
+     ],
+     [
+      1.08,
+      1.28
+     ],
+     [
+      1.32,
+      1.72
+     ],
+     [
+      1.76,
+      2.04
+     ],
+     [
+      2.12,
+      2.22
+     ],
+     [
+      2.32,
+      2.38
+     ],
+     [
+      2.44,
+      2.86
+     ],
+     [
+      2.94,
+      3.14
+     ],
+     [
+      3.18,
+      3.46
+     ],
+     [
+      3.54,
+      3.62
+     ]
+    ]
+   }
+  }
+ }
+}

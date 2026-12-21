@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="ja" data-theme="default">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>売上の止まり方から、欠品を早期に検知する</title>
+<!--
+  学会発表（本編約 10 分）の見本。研究・店・研究者・数字はすべて架空。
+  数は scripts/simulate.py（乱数の種を固定）の出力 data/*.json から。付録 A5 の表（SVG）は data/stores-table.svg をそのまま貼ったもの。
+  置き場所：スライドには問い・規則・結果の数・結論だけ。理由と図の読み方は台本。導出と細かい表は付録の章（「ご質問」の目次から飛ぶ）。
+-->
+</head>
+<body>
+<div id="stage">
+
+<section class="slide cover noconcl static" id="s-evfywa">
+  <div class="venue">架空の学会の発表（研究・店・数字はすべて架空）</div>
+  <h1>売上の止まり方から、欠品を早期に検知する</h1>
+  <div class="au">A 大学　経営工学研究室</div>
+</section>
+
+<section class="slide" id="s-2prlln">
+  <h2>欠品は、棚を見て初めて分かる</h2>
+  <div class="body">
+    <p>架空の食品スーパー 20 店で、巡回だけで欠品を検知すると</p>
+    <m-kpi style="height:300px" aria-label="棚の巡回は 1 日 3 回。欠品から検知まで平均 2.2 時間。機会損失は 1 店 1 日 80 個（架空）">
+      <script type="application/json">{{JSON:kpi.json}}</script>
+    </m-kpi>
+  </div>
+  <div class="concl"><span>検知までの時間が、そのまま機会損失になる</span></div>
+</section>
+
+<section class="slide" data-bookmark="位置づけ" id="s-62qrf4">
+  <h2>この研究の位置づけ</h2>
+  <div class="body">
+    <m-matrix style="height:420px" aria-label="研究の位置づけの表。行は使うデータ（棚の画像、POS の売上）、列は検知の時点（巡回・日次の照合、巡回より早期）。棚の画像で巡回のときに検知するのが [2]、棚の画像で早期に検知するのが [1] と [3]、POS の売上で日次の照合で検知するのが [4]。POS の売上で早期に検知するのが本研究">
+      <script type="application/json">{"kind": "cross",
+        "rows": {"axis": "使うデータ", "values": ["棚の画像", "POS の売上"]},
+        "cols": {"axis": "検知の時点", "values": ["巡回・日次の照合", "巡回より早期"]},
+        "cells": [
+          [["[2]"], ["[1]", "[3]"]],
+          [["[4]"], {"self": "販売間隔の伸びで、早期に検知する"}]
+        ]}</script>
+    </m-matrix>
+  </div>
+  <div class="concl"><span>カメラなしで、巡回を待たずに検知する</span></div>
+</section>
+
+<section class="slide" id="s-nmezuq">
+  <h2>2 つの問い</h2>
+  <div class="body">
+    <m-cards style="height:340px" aria-label="2 つの問い：問い 1 は POS の売上だけで欠品を巡回より早期に検知できるか、問い 2 は誤検知はどれだけ出るか、何で決まるか">
+      <script type="application/json">{"cards": [
+        {"n": "1", "title": "早期に検知できるか", "text": "POS の売上だけで、欠品を巡回より早期に検知できるか"},
+        {"n": "2", "title": "誤検知はどれだけか", "text": "誤検知はどれだけ出るか。何で決まるか", "tone": "emph"}
+      ]}</script>
+    </m-cards>
+  </div>
+  <div class="concl"><span>早さと誤検知の両方を、数で示す</span></div>
+</section>
+
+<section class="slide sec noconcl static" id="s-omvwdi">
+  <h1>方法</h1>
+</section>
+
+<section class="slide" id="s-4dzocu">
+  <h2>架空の 20 店・4 週間のデータ</h2>
+  <div class="body">
+    <m-cards style="height:300px" aria-label="データの 4 枚：架空の食品スーパー 20 店、各店 20 品（1 時間に 3〜30 個売れる品）、4 週間（うち 7 日は客の少ない日）、巡回は 1 日 3 回（9 時・12 時・18 時）">
+      <script type="application/json">{{JSON:data-cards.json}}</script>
+    </m-cards>
+    <p class="note" data-step="5">数はすべてシミュレーションの出力（乱数の種は固定）</p>
+  </div>
+  <div class="concl"><span>同じ乱数で、巡回だけと通知ありを比べる</span></div>
+</section>
+
+<section class="slide" id="s-dle257">
+  <h2>棚が空くと、その品だけ売れなくなる</h2>
+  <div class="body">
+    <m-curves xr="[9,21]" yr="[0,150]" xt="[9,12,15,18,21]" yt="[0,50,100,150]" xl="時刻（時）" yl="累積販売数（個）" style="height:380px" aria-label="ある店の 1 日の累積販売数（架空）。品 B と品 C は 1 日を通して伸びる。品 A は 13 時 46 分に欠品して平らになり、18 時の巡回で補充されてから再び伸びる">
+      <script type="application/json">{{JSON:cumulative.json}}</script>
+    </m-curves>
+  </div>
+  <div class="concl"><span>売上の止まり方が、欠品の手がかりになる</span></div>
+</section>
+
+<section class="slide" id="s-qcrkjf">
+  <h2>販売間隔が閾値を超えたら通知する</h2>
+  <div class="body">
+    <m-flow size="30" style="height:300px" aria-label="3 つの段階：POS の売上を 1 分ごとに集計する、品ごとに販売間隔を計測する、いつもの間隔の k 倍を超えたら通知する">
+      <script type="application/json">{"nodes": [
+        {"id": "a", "label": "POS の売上を\n1 分ごとに集計", "x": 10, "y": 60, "w": 340, "h": 160, "step": 1},
+        {"id": "b", "label": "品ごとに\n販売間隔を計測", "x": 422, "y": 60, "w": 340, "h": 160, "step": 2, "tone": "term"},
+        {"id": "c", "label": "いつもの間隔の\nk 倍を超えたら通知", "x": 834, "y": 60, "w": 340, "h": 160, "step": 3, "tone": "emph"}
+      ], "edges": [
+        {"from": "a", "to": "b"}, {"from": "b", "to": "c"}
+      ]}</script>
+    </m-flow>
+    <p class="note" data-step="4">例：k = 10。いつも 3 分おきに売れる品が、30 分売れなければ通知</p>
+  </div>
+  <div class="concl"><span>規則は 1 つ。決めるのは閾値 k だけ</span></div>
+</section>
+
+<section class="slide" id="s-j5ru52">
+  <h2>誤検知の回数は、閾値 k で決まる</h2>
+  <div class="body">
+    <m-curves xr="[7,14]" yr="[0,3]" xt="[7,8,9,10,11,12,13,14]" yt="[0,1,2,3]" xl="閾値 k" yl="誤検知（回／店・日）" style="height:330px" aria-label="閾値 k と、1 店 1 日あたりの誤検知の回数の理論の曲線（架空の 20 店の販売数から）。通常の日は販売数×e^(−k)、客の少ない日は販売数×0.8×e^(−0.8k)。k = 10 で通常の日 0.13 回、客の少ない日 0.78 回">
+      <script type="application/json">{{JSON:false-k.json}}</script>
+    </m-curves>
+    <p data-step="1">通常の日：販売数 × \(e^{-k}\)（導出は付録 A1）</p>
+  </div>
+  <div class="concl"><span>k = 10 なら、通常の日は 1 店 1 日 0.13 回</span></div>
+</section>
+
+<section class="slide sec noconcl static" id="s-vpj6e4">
+  <h1>結果</h1>
+</section>
+
+<section class="slide" id="s-hyaxym">
+  <h2>欠品から検知までの時間</h2>
+  <div class="body">
+    <m-boxplot build="whole" xr="[0,6]" xt="[0,1,2,3,4,5,6]" xl="欠品から検知まで（時間）" unit=" 時間" digits="1" style="height:330px" aria-label="欠品から検知までの時間の箱ひげ図（架空の 20 店・4 週間）。巡回だけは中央値 2.0 時間、巡回＋通知は中央値 0.7 時間">
+      <script type="application/json">{{JSON:delay-box.json}}</script>
+    </m-boxplot>
+    <p class="note" data-step="3">平均は 2.24 時間から 0.94 時間に。欠品の 68 % を通知で検知</p>
+  </div>
+  <div class="concl"><span>中央値は 2.0 時間から 0.7 時間に短縮</span></div>
+</section>
+
+<section class="slide" id="s-w7nhgw">
+  <h2>機会損失は 3 分の 1 に</h2>
+  <div class="body">
+    <m-bars orient="h" unit=" 個" digits="1" style="height:300px" aria-label="1 店 1 日あたりの機会損失（売り逃しの数、架空）。巡回だけは 79.6 個、巡回＋通知は 26.9 個">
+      <script type="application/json">{{JSON:lost.json}}</script>
+    </m-bars>
+    <p class="note" data-step="3">1 店 1 日あたりの売り逃しの数（架空の 20 店・4 週間）</p>
+  </div>
+  <div class="concl"><span>機会損失は 1 日 79.6 個から 26.9 個に減少</span></div>
+</section>
+
+<section class="slide" id="s-rptlbl">
+  <h2>よく売れる品ほど、早く検知できる</h2>
+  <div class="body">
+    <m-scatter xr="[0,25]" yr="[0,250]" xt="[0,5,10,15,20,25]" yt="[0,50,100,150,200,250]" xl="いつもの販売間隔（分）" yl="検知まで（分）" style="height:380px" aria-label="品ごとの、いつもの販売間隔と、通知で検知したときの検知までの平均時間の散布図（通常の日、架空）。点は理論の直線（検知まで＝販売間隔の 9 倍）の近くに並び、間隔の長い品では線より下に出る">
+      <script type="application/json">{{JSON:scatter.json}}</script>
+    </m-scatter>
+  </div>
+  <div class="concl"><span>検知までの時間は、販売間隔の約 9 倍</span></div>
+</section>
+
+<section class="slide" id="s-ki3uzi">
+  <h2>誤検知の多くは、客の少ない日</h2>
+  <div class="body">
+    <m-ctable size="34" style="height:380px" aria-label="通知の分割表（架空の 20 店・4 週間）。通常の日 21 日：欠品だった 819 回、誤検知 59 回。客の少ない日 7 日：欠品だった 308 回、誤検知 104 回">
+      <script type="application/json">{{JSON:ctable.json}}</script>
+    </m-ctable>
+  </div>
+  <div class="concl"><span>誤検知は、客の少ない日に 1 日あたり 5.3 倍</span></div>
+</section>
+
+<section class="slide" id="s-flehot">
+  <h2>近い研究の答えと比べる</h2>
+  <div class="body">
+    <m-contrast style="height:440px" aria-label="問いごとに、近い研究の答えと本研究の答えを並べる。POS の売上だけで欠品を検知できるか：近い研究 [4] は日次の照合で翌日に検知、本研究は平均 0.94 時間で検知。誤検知はどれだけ出るか：POS では不明、棚の画像なら少ない [1]。本研究は通知の 13 %（架空の 20 店・4 週間）">
+      <script type="application/json">{"kind": "answers", "heads": ["問い", "近い研究", "本研究"], "rows": [
+        {"q": "POS の売上だけで\n欠品を検知できるか", "before": {"text": "日次の照合で翌日に検知", "by": "[4]"}, "after": "平均 0.94 時間で検知", "basis": "販売間隔の伸び"},
+        {"q": "誤検知は\nどれだけ出るか", "before": {"unknown": true, "near": "棚の画像なら少ない [1]"}, "after": "通知の 13 %", "basis": "架空の 20 店・4 週間"}
+      ]}</script>
+    </m-contrast>
+  </div>
+  <div class="concl"><span>POS の売上だけで、巡回より早期に検知できた</span></div>
+</section>
+
+<section class="slide" id="s-q2yxjf">
+  <h2>限界と次の課題</h2>
+  <div class="body">
+    <m-cards style="height:360px" aria-label="限界の 3 枚と次の課題：客の少ない日は誤検知が増える、時間帯による客数の変動はモデルに入れていない、データはシミュレーション、次は天気・曜日・時間帯でいつもの間隔を補正する">
+      <script type="application/json">{"cards": [
+        {"n": "1", "title": "客の少ない日", "text": "販売間隔が伸び、誤検知が増える"},
+        {"n": "2", "title": "時間帯の変動", "text": "客数の変動はモデルに入れていない"},
+        {"n": "3", "title": "シミュレーション", "text": "実店舗での検証はこれから"},
+        {"n": "次", "title": "次の課題", "text": "天気・曜日・時間帯で、いつもの間隔を補正", "tone": "emph"}
+      ]}</script>
+    </m-cards>
+  </div>
+  <div class="concl"><span>いつもの間隔の補正が、次の課題</span></div>
+</section>
+
+<section class="slide" id="s-5rgngz">
+  <h2>まとめ</h2>
+  <div class="body">
+    <m-cards style="height:360px" aria-label="まとめの 3 枚：POS の売上だけで巡回より早期に欠品を検知した、機会損失は 3 分の 1 に（79.6 個から 26.9 個）、誤検知は通知の 13 % で客の少ない日に多い">
+      <script type="application/json">{"cards": [
+        {"n": "1", "title": "POS だけで", "text": "巡回より早期に欠品を検知"},
+        {"n": "2", "title": "機会損失 1/3", "text": "1 日 79.6 個から 26.9 個に", "tone": "emph"},
+        {"n": "3", "title": "誤検知 13 %", "text": "客の少ない日に多い"}
+      ]}</script>
+    </m-cards>
+  </div>
+  <div class="concl"><span>カメラを置かずに、機会損失を減らせる</span></div>
+</section>
+
+<section class="slide noconcl static" id="s-5b6ccp">
+  <h2>ご質問をお受けします</h2>
+  <div class="body">
+    <p class="sub">付録（押すとそのスライドへ）</p>
+    <m-menu cols="3" size="28" style="--mm-h:120px;--mm-gap:14px" aria-label="付録の目次">
+      <a href="#s-pinbus" data-icon="A1" data-sub="指数分布から">誤検知の確率</a>
+      <a href="#s-t3bbmw" data-icon="A2" data-sub="間隔が不ぞろいなとき">巡回の待ち時間</a>
+      <a href="#s-qjwxf6" data-icon="A3" data-sub="遅れ × 販売速度">通知の遅れと機会損失</a>
+      <a href="#s-z567zz" data-icon="A4" data-sub="6〜14 倍の表">閾値 k を変えると</a>
+      <a href="#s-mxpbz7" data-icon="A5" data-sub="20 店の表">店ごとの結果</a>
+    </m-menu>
+    <p class="note">研究・店・研究者・数字は、すべて架空</p>
+  </div>
+</section>
+
+<section class="slide" id="s-pinbus">
+  <h2>付録：誤検知の確率の導出</h2>
+  <div class="body">
+    <p>客が独立に来るとき、販売間隔 \(X\) は指数分布（\(\lambda\)：いつもの販売速度）</p>
+    <div class="big" data-step="1">\[ P\!\left(X \gt \tfrac{k}{\lambda}\right) = \int_{k/\lambda}^{\infty} \lambda e^{-\lambda x}\,dx = e^{-k} \]</div>
+    <p data-step="2">1 日の誤検知 ≈ 1 日の販売数 \(n\) × \(e^{-k}\)</p>
+    <p data-step="3">客の少ない日（速度 \(0.8\lambda\)）は \(0.8\,n\,e^{-0.8k}\)</p>
+    <p class="note" data-step="4">シミュレーション：\(k = 3\) で 0.048（理論 0.050）</p>
+  </div>
+  <div class="concl"><span>客の少ない日は、同じ k でも誤検知が増える</span></div>
+</section>
+
+<section class="slide" id="s-t3bbmw">
+  <h2>付録：巡回で検知するまでの平均時間</h2>
+  <div class="body">
+    <p>巡回の間隔 \(g_1, \dots, g_m\)、欠品は営業時間の中で一様に起きる</p>
+    <div class="big" data-step="1">\[ \text{平均の待ち時間} = \frac{\sum_i g_i^2}{2 \sum_i g_i} \]</div>
+    <p data-step="2">本研究：間隔 3・6・3 時間 → \(\dfrac{9 + 36 + 9}{24} = 2.25\) 時間</p>
+    <p data-step="3">等間隔（4・4・4 時間）なら 2.0 時間</p>
+    <p class="note" data-step="4">シミュレーション：2.24 時間</p>
+  </div>
+  <div class="concl"><span>間隔が不ぞろいなほど、待ち時間は長い</span></div>
+</section>
+
+<section class="slide" id="s-qjwxf6">
+  <h2>付録：通知の遅れと機会損失</h2>
+  <div class="body">
+    <p>欠品の時点で、最後の販売からの経過時間 \(A\) は指数分布</p>
+    <div class="big" data-step="1">\[ E[D] = E\!\left[\tfrac{k}{\lambda} - \min\!\left(A, \tfrac{k}{\lambda}\right)\right] = \frac{k - 1 + e^{-k}}{\lambda} \]</div>
+    <p data-step="2">\(k = 10\)：遅れはいつもの間隔の約 9 倍</p>
+    <p data-step="3">機会損失の期待値 \(= \lambda \times E[D] \approx 9\) 個（＋補充の 10 分の分）</p>
+    <p class="note" data-step="4">シミュレーション：9.07 倍（よく売れる品、通常の日）</p>
+  </div>
+  <div class="concl"><span>通知の遅れは、いつもの間隔の約 9 倍</span></div>
+</section>
+
+<section class="slide" data-bookmark="付録" id="s-z567zz">
+  <h2>付録：閾値 k を変えたとき</h2>
+  <div class="body">
+    <m-ctable size="32" style="height:430px" aria-label="閾値 k を 6・8・10・12・14 倍に変えたときの、通知の数、うち誤検知の割合、検知までの平均時間、1 店 1 日の機会損失（架空の 20 店・4 週間）">
+      <script type="application/json">{{JSON:k-table.json}}</script>
+    </m-ctable>
+  </div>
+  <div class="concl"><span>k = 10 は、誤検知と早さの釣り合いで選んだ</span></div>
+</section>
+
+<section class="slide" id="s-mxpbz7">
+  <h2>付録：店ごとの結果</h2>
+  <div class="body">
+    <m-scroll style="height:440px" aria-label="店ごとの結果の表（架空の 20 店・4 週間）。欠品の数、通知の数、誤検知の割合、検知までの時間（巡回だけ → 通知あり）、1 日の機会損失（巡回だけ → 通知あり）">
+      <svg viewBox="0 0 1100 936" width="1100" height="936" role="img" aria-label="店ごとの結果の表">
+        <g style="font-size:26px;fill:var(--fg)">
+          <g style="font-weight:bold"><text x="20" y="32" text-anchor="start">店</text><text x="230" y="32" text-anchor="end">欠品</text><text x="350" y="32" text-anchor="end">通知</text><text x="500" y="32" text-anchor="end">誤検知</text><text x="770" y="32" text-anchor="end">検知まで（時間）</text><text x="1080" y="32" text-anchor="end">機会損失（個／日）</text></g>
+          <line x1="0" y1="44" x2="1100" y2="44" style="stroke:var(--line);stroke-width:2"/>
+          <g><text x="20" y="76" text-anchor="start">1 号店</text><text x="230" y="76" text-anchor="end">98</text><text x="350" y="76" text-anchor="end">58</text><text x="500" y="76" text-anchor="end">9 %</text><text x="770" y="76" text-anchor="end">2.3 → 1.4</text><text x="1080" y="76" text-anchor="end">48 → 26</text></g>
+          <g><text x="20" y="120" text-anchor="start">2 号店</text><text x="230" y="120" text-anchor="end">82</text><text x="350" y="120" text-anchor="end">73</text><text x="500" y="120" text-anchor="end">12 %</text><text x="770" y="120" text-anchor="end">2.4 → 0.8</text><text x="1080" y="120" text-anchor="end">96 → 29</text></g>
+          <g><text x="20" y="164" text-anchor="start">3 号店</text><text x="230" y="164" text-anchor="end">80</text><text x="350" y="164" text-anchor="end">51</text><text x="500" y="164" text-anchor="end">12 %</text><text x="770" y="164" text-anchor="end">2.0 → 1.1</text><text x="1080" y="164" text-anchor="end">56 → 22</text></g>
+          <g><text x="20" y="208" text-anchor="start">4 号店</text><text x="230" y="208" text-anchor="end">79</text><text x="350" y="208" text-anchor="end">74</text><text x="500" y="208" text-anchor="end">22 %</text><text x="770" y="208" text-anchor="end">2.2 → 0.8</text><text x="1080" y="208" text-anchor="end">81 → 28</text></g>
+          <g><text x="20" y="252" text-anchor="start">5 号店</text><text x="230" y="252" text-anchor="end">114</text><text x="350" y="252" text-anchor="end">90</text><text x="500" y="252" text-anchor="end">8 %</text><text x="770" y="252" text-anchor="end">2.3 → 0.9</text><text x="1080" y="252" text-anchor="end">112 → 40</text></g>
+          <g><text x="20" y="296" text-anchor="start">6 号店</text><text x="230" y="296" text-anchor="end">48</text><text x="350" y="296" text-anchor="end">37</text><text x="500" y="296" text-anchor="end">16 %</text><text x="770" y="296" text-anchor="end">2.2 → 1.1</text><text x="1080" y="296" text-anchor="end">37 → 14</text></g>
+          <g><text x="20" y="340" text-anchor="start">7 号店</text><text x="230" y="340" text-anchor="end">83</text><text x="350" y="340" text-anchor="end">55</text><text x="500" y="340" text-anchor="end">11 %</text><text x="770" y="340" text-anchor="end">2.3 → 1.1</text><text x="1080" y="340" text-anchor="end">66 → 23</text></g>
+          <g data-scroll-step="1"><text x="20" y="384" text-anchor="start">8 号店</text><text x="230" y="384" text-anchor="end">85</text><text x="350" y="384" text-anchor="end">76</text><text x="500" y="384" text-anchor="end">14 %</text><text x="770" y="384" text-anchor="end">2.4 → 0.8</text><text x="1080" y="384" text-anchor="end">105 → 30</text></g>
+          <g><text x="20" y="428" text-anchor="start">9 号店</text><text x="230" y="428" text-anchor="end">78</text><text x="350" y="428" text-anchor="end">68</text><text x="500" y="428" text-anchor="end">10 %</text><text x="770" y="428" text-anchor="end">2.1 → 0.8</text><text x="1080" y="428" text-anchor="end">82 → 29</text></g>
+          <g><text x="20" y="472" text-anchor="start">10 号店</text><text x="230" y="472" text-anchor="end">116</text><text x="350" y="472" text-anchor="end">80</text><text x="500" y="472" text-anchor="end">9 %</text><text x="770" y="472" text-anchor="end">2.2 → 0.9</text><text x="1080" y="472" text-anchor="end">99 → 35</text></g>
+          <g><text x="20" y="516" text-anchor="start">11 号店</text><text x="230" y="516" text-anchor="end">76</text><text x="350" y="516" text-anchor="end">60</text><text x="500" y="516" text-anchor="end">10 %</text><text x="770" y="516" text-anchor="end">2.1 → 0.9</text><text x="1080" y="516" text-anchor="end">78 → 26</text></g>
+          <g><text x="20" y="560" text-anchor="start">12 号店</text><text x="230" y="560" text-anchor="end">79</text><text x="350" y="560" text-anchor="end">71</text><text x="500" y="560" text-anchor="end">14 %</text><text x="770" y="560" text-anchor="end">2.4 → 0.9</text><text x="1080" y="560" text-anchor="end">91 → 29</text></g>
+          <g><text x="20" y="604" text-anchor="start">13 号店</text><text x="230" y="604" text-anchor="end">63</text><text x="350" y="604" text-anchor="end">45</text><text x="500" y="604" text-anchor="end">18 %</text><text x="770" y="604" text-anchor="end">2.0 → 0.9</text><text x="1080" y="604" text-anchor="end">46 → 19</text></g>
+          <g><text x="20" y="648" text-anchor="start">14 号店</text><text x="230" y="648" text-anchor="end">75</text><text x="350" y="648" text-anchor="end">58</text><text x="500" y="648" text-anchor="end">12 %</text><text x="770" y="648" text-anchor="end">2.1 → 0.9</text><text x="1080" y="648" text-anchor="end">67 → 23</text></g>
+          <g data-scroll-step="2"><text x="20" y="692" text-anchor="start">15 号店</text><text x="230" y="692" text-anchor="end">70</text><text x="350" y="692" text-anchor="end">57</text><text x="500" y="692" text-anchor="end">16 %</text><text x="770" y="692" text-anchor="end">2.2 → 0.8</text><text x="1080" y="692" text-anchor="end">82 → 23</text></g>
+          <g><text x="20" y="736" text-anchor="start">16 号店</text><text x="230" y="736" text-anchor="end">122</text><text x="350" y="736" text-anchor="end">69</text><text x="500" y="736" text-anchor="end">3 %</text><text x="770" y="736" text-anchor="end">2.4 → 1.4</text><text x="1080" y="736" text-anchor="end">73 → 34</text></g>
+          <g><text x="20" y="780" text-anchor="start">17 号店</text><text x="230" y="780" text-anchor="end">69</text><text x="350" y="780" text-anchor="end">58</text><text x="500" y="780" text-anchor="end">19 %</text><text x="770" y="780" text-anchor="end">2.2 → 0.6</text><text x="1080" y="780" text-anchor="end">85 → 23</text></g>
+          <g><text x="20" y="824" text-anchor="start">18 号店</text><text x="230" y="824" text-anchor="end">90</text><text x="350" y="824" text-anchor="end">65</text><text x="500" y="824" text-anchor="end">12 %</text><text x="770" y="824" text-anchor="end">2.0 → 0.9</text><text x="1080" y="824" text-anchor="end">84 → 28</text></g>
+          <g><text x="20" y="868" text-anchor="start">19 号店</text><text x="230" y="868" text-anchor="end">87</text><text x="350" y="868" text-anchor="end">86</text><text x="500" y="868" text-anchor="end">13 %</text><text x="770" y="868" text-anchor="end">2.4 → 0.7</text><text x="1080" y="868" text-anchor="end">130 → 35</text></g>
+          <g><text x="20" y="912" text-anchor="start">20 号店</text><text x="230" y="912" text-anchor="end">74</text><text x="350" y="912" text-anchor="end">59</text><text x="500" y="912" text-anchor="end">19 %</text><text x="770" y="912" text-anchor="end">2.2 → 0.8</text><text x="1080" y="912" text-anchor="end">74 → 22</text></g>
+        </g>
+      </svg>
+    </m-scroll>
+  </div>
+  <div class="concl"><span>どの店でも、検知までの時間と機会損失が減った</span></div>
+</section>
+
+</div>
+</body>
+</html>

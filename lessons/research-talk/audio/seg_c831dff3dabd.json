@@ -1,0 +1,38 @@
+{
+ "dur": 0.645,
+ "cues": [],
+ "voice": {
+  "engine": "irodori",
+  "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+  "expert": "bob.wav",
+  "novice": "alice.wav",
+  "norm": "-20.0/-1.5/11.0",
+  "pause_ms": 350,
+  "trim": "True/-45dB/0.05",
+  "yomi": "97e68c938e29"
+ },
+ "tts": [
+  [
+   "結果です。"
+  ]
+ ],
+ "turns": [
+  [
+   0.0,
+   0.645
+  ]
+ ],
+ "m4a": {
+  "sha256": "6e037a569cbd437f4c5d2068ddfd726f5387faf233d35c733831b56fba4a3eb1",
+  "mouth": [
+   [
+    0.04,
+    0.16
+   ],
+   [
+    0.26,
+    0.46
+   ]
+  ]
+ }
+}
