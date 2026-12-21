@@ -1,0 +1,1 @@
+[{"label":"通常の日","f":"2897.1 * exp(-x)","tone":"term","step":1,"labelAt":7},{"label":"客の少ない日","f":"2897.1 * 0.8 * exp(-0.8 * x)","tone":"emph","step":2,"labelAt":11.5,"anchor":"above"},{"label":"k = 10","pts":[[10,0],[10,3]],"tone":"fg","dash":true,"step":3,"anchor":"right","ly":2.6}]
