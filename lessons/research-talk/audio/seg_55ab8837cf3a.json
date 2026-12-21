@@ -1,0 +1,58 @@
+{
+ "dur": 2.141,
+ "cues": [],
+ "voice": {
+  "engine": "irodori",
+  "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+  "expert": "bob.wav",
+  "novice": "alice.wav",
+  "norm": "-20.0/-1.5/11.0",
+  "pause_ms": 350,
+  "trim": "True/-45dB/0.05",
+  "yomi": "97e68c938e29"
+ },
+ "tts": [
+  [
+   "本研究は けい を十にしました。"
+  ]
+ ],
+ "turns": [
+  [
+   0.0,
+   2.141
+  ]
+ ],
+ "m4a": {
+  "sha256": "2570c9bc7ad41bae3c3bb2f0480e5534e5ed649e454b84dabc58e7aec9c60456",
+  "mouth": [
+   [
+    0.04,
+    0.2
+   ],
+   [
+    0.24,
+    0.4
+   ],
+   [
+    0.48,
+    0.74
+   ],
+   [
+    0.96,
+    1.32
+   ],
+   [
+    1.38,
+    1.7
+   ],
+   [
+    1.76,
+    1.9
+   ],
+   [
+    2.02,
+    2.08
+   ]
+  ]
+ }
+}

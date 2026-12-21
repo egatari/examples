@@ -1,0 +1,54 @@
+{
+ "dur": 3.039,
+ "cues": [],
+ "voice": {
+  "engine": "irodori",
+  "model": "mlx-community/Irodori-TTS-v5-Small-fp16",
+  "expert": "bob.wav",
+  "novice": "alice.wav",
+  "norm": "-20.0/-1.5/11.0",
+  "pause_ms": 350,
+  "trim": "True/-45dB/0.05",
+  "yomi": "97e68c938e29"
+ },
+ "tts": [
+  [
+   "まず、ぽす の売上を一分ごとに集計します。"
+  ]
+ ],
+ "turns": [
+  [
+   0.0,
+   3.039
+  ]
+ ],
+ "m4a": {
+  "sha256": "003bd12aa927d18e624124e0ba89b50a9580bcb9cc80a29529d9768bbce1b5bd",
+  "mouth": [
+   [
+    0.04,
+    0.34
+   ],
+   [
+    0.64,
+    1.5
+   ],
+   [
+    1.68,
+    1.74
+   ],
+   [
+    1.9,
+    2.52
+   ],
+   [
+    2.58,
+    2.72
+   ],
+   [
+    2.76,
+    2.88
+   ]
+  ]
+ }
+}
