@@ -1,21 +1,21 @@
 {
   "v": 1,
-  "note": "画面の写しの記録。Egatari Studio の編集アプリの試験の撮影（--shots ほか）から取った。test が scripts/ のものは、再生専用に組んだこの見本をプレーヤーで撮った。どの画像も 256 色に減らしてある（sha256 は減らした後のもの）。0.6.20 の 3 枚は 0.6.20-rc.3（16b4b40b）で撮った。rc.3 と 0.6.20 の間で編集アプリ・プレーヤーの差はなく、表示は同じ",
+  "note": "画面の写しの記録。Egatari Studio の編集アプリの試験の撮影（--shots ほか）から取った。test が scripts/ のものは、再生専用に組んだこの見本をプレーヤーで撮った。どの画像も 256 色に減らしてある（sha256 は減らした後のもの）",
   "shots": [
     {
       "file": "images/welcome.png",
       "test": "tools/test-app.mjs --shots",
-      "app": "Egatari Studio 0.6.22 (8907716b)",
-      "taken": "2026-11-30",
+      "app": "Egatari Studio 0.7.0 (f84408eb)",
+      "taken": "2026-12-24",
       "usedIn": "article/00-preface.md — Studio でできること",
       "label": "fig-welcome",
-      "sha256": "c098958c95446de8867121fbc56322434cb6ca15c5d251925f0174455b3c0bd6"
+      "sha256": "73428d393c315ab4b77bd31f6ad5555c3989221e0cb7161269ce9bbb3321f5a8"
     },
     {
       "file": "images/new-page.png",
       "test": "tools/test-app.mjs --shots",
-      "app": "Egatari Studio 0.6.22 (8907716b)",
-      "taken": "2026-11-30",
+      "app": "Egatari Studio 0.7.0 (f84408eb)",
+      "taken": "2026-12-24",
       "usedIn": "article/01.md — 新規作成：何をどれだけ作るかを書く",
       "label": "fig-new-page",
       "sha256": "91bf24760488fc70b2a33a78da650cc582ad4eee16b6226fa375c006fd236eb6"
@@ -23,17 +23,17 @@
     {
       "file": "images/new-content.png",
       "test": "tools/test-app.mjs --shots",
-      "app": "Egatari Studio 0.6.22 (8907716b)",
-      "taken": "2026-11-30",
+      "app": "Egatari Studio 0.7.0 (f84408eb)",
+      "taken": "2026-12-24",
       "usedIn": "article/01.md — 新規作成：何をどれだけ作るかを書く",
       "label": "fig-new-content",
-      "sha256": "e9a4b56b3bd2a8381d76d7692c0d58df5b8bdd3dde5ded56f389109e88da3bed"
+      "sha256": "f1ab9a2471816fa3d53f022d2b56e6fb3834ae39b0ff75527677154e9a6f176e"
     },
     {
       "file": "images/new-outline.png",
       "test": "tools/test-app.mjs --shots",
-      "app": "Egatari Studio 0.6.22 (8907716b)",
-      "taken": "2026-11-30",
+      "app": "Egatari Studio 0.7.0 (f84408eb)",
+      "taken": "2026-12-24",
       "usedIn": "article/01.md — 構成案を見て、直してもらう",
       "label": "fig-new-outline",
       "sha256": "b0d8f7fdf4b7b86f19445294886d62042e33af07fbf34b37f5557403ea0defd4"
@@ -41,218 +41,218 @@
     {
       "file": "images/outline-progress.png",
       "test": "tools/test-app.mjs --shots",
-      "app": "Egatari Studio 0.6.22 (8907716b)",
-      "taken": "2026-11-30",
+      "app": "Egatari Studio 0.7.0 (f84408eb)",
+      "taken": "2026-12-24",
       "usedIn": "article/01.md — 構成案を見て、直してもらう",
       "label": "fig-outline-progress",
-      "sha256": "6f460e02b2e0adfd379b7175319ff407c6f102d2d57199568dad763b3d01b849"
+      "sha256": "b0e27ce66ec49ed4df2068e476d0d8d1be40207f79e754ede2a298ed89d2ce4f"
     },
     {
       "file": "images/check.png",
       "test": "tools/test-app.mjs --shots",
-      "app": "Egatari Studio 0.6.22 (8907716b)",
-      "taken": "2026-11-30",
+      "app": "Egatari Studio 0.7.0 (f84408eb)",
+      "taken": "2026-12-24",
       "usedIn": "article/02.md — 品質チェックを見る",
       "label": "fig-check",
-      "sha256": "ba8f7f093bcf4fef6ec90752f986bf02f029e53b22f187fddb98c455ac3afc68"
+      "sha256": "5a6db870fb75a6b62cfeccdf6447c2f6aa1e7d99615649e8a5d965947b79f2a2"
     },
     {
       "file": "images/editing.png",
       "test": "tools/test-app.mjs --shots",
-      "app": "Egatari Studio 0.6.22 (8907716b)",
-      "taken": "2026-11-30",
+      "app": "Egatari Studio 0.7.0 (f84408eb)",
+      "taken": "2026-12-24",
       "usedIn": "article/02.md — 品質チェックを見る",
       "label": "fig-editing",
-      "sha256": "df3b3a8ff47ba8a7a812688f9e2f86fdb1294135782a8b4d76c8c4f716790042"
+      "sha256": "f30720b1583729cc1044d072c1116b406d3adf3e688065c932dfa421281db0df"
     },
     {
       "file": "images/comment.png",
       "test": "tools/test-app.mjs --shots",
-      "app": "Egatari Studio 0.6.22 (8907716b)",
-      "taken": "2026-11-30",
+      "app": "Egatari Studio 0.7.0 (f84408eb)",
+      "taken": "2026-12-24",
       "usedIn": "article/02.md — コメントを付けて、あとで直す",
       "label": "fig-comment",
-      "sha256": "52847e5a9228acad239fb8b9aba5e21a6e02d6d8abe52f5a72485e3b33cbc8b5"
+      "sha256": "b82472bfed5ea68e8a677b01788744e171aba263030c5bef40aca1166750a1ce"
     },
     {
       "file": "images/slides-panel.png",
       "test": "tools/test-app.mjs --shots",
-      "app": "Egatari Studio 0.6.22 (8907716b)",
-      "taken": "2026-11-30",
+      "app": "Egatari Studio 0.7.0 (f84408eb)",
+      "taken": "2026-12-24",
       "usedIn": "article/02.md — スライドを足す・消す・並べ替える",
       "label": "fig-slides-panel",
-      "sha256": "35dd625246c46aacdb860657943bd8bebd8829f883e13c2778541113f85f200d"
+      "sha256": "847ab93927cbbacf2c1706430cf0334341c75db947884c7d5fe08d769bd892d8"
     },
     {
       "file": "images/narration.png",
       "test": "tools/test-app.mjs --shots",
-      "app": "Egatari Studio 0.6.22 (8907716b)",
-      "taken": "2026-11-30",
+      "app": "Egatari Studio 0.7.0 (f84408eb)",
+      "taken": "2026-12-24",
       "usedIn": "article/03.md — 台本：ステップごとに話す言葉",
       "label": "fig-narration",
-      "sha256": "179524ab8c496f5be48a91868b5f4dd070cbac508943c03b9116fd32b5a461f7"
+      "sha256": "302867d44545d8169c1c454d50fd31399dab76d0940021546e7ebc3f2bd3fcab"
     },
     {
       "file": "images/audio-panel-1280.png",
       "test": "tools/test-app-audio.mjs --shots",
-      "app": "Egatari Studio 0.6.22 (8907716b)",
-      "taken": "2026-11-30",
+      "app": "Egatari Studio 0.7.0 (f84408eb)",
+      "taken": "2026-12-24",
       "usedIn": "article/03.md — 音声のパネル：AI 音声をこの PC で作る・録音・クラウドで作る",
       "label": "fig-audio-panel",
-      "sha256": "31964e310c238a51e48505a91b12c5ca729455f6637a582cb4fa0e49739e740d"
+      "sha256": "89e3661520f63465964d01c1554d0e1f51e1bb7ddde6e41d22f6b0c3abc7ff16"
     },
     {
       "file": "images/check-reading-1280.png",
       "test": "tools/test-app-copyshot.mjs --shots",
-      "app": "Egatari Studio 0.6.22 (8907716b)",
-      "taken": "2026-11-30",
+      "app": "Egatari Studio 0.7.0 (f84408eb)",
+      "taken": "2026-12-24",
       "usedIn": "article/03.md — 読み方を付ける",
       "label": "fig-check-reading",
-      "sha256": "7ae216c596824a9971f6107942f5014d0beda75a8c6ded469b7f2802860ae2f4"
+      "sha256": "35965bc2dced93353b29654df4e3dfde4f78e740070b9adceb7d7c8c1f23f710"
     },
     {
       "file": "images/audio-stale-1280.png",
       "test": "tools/test-app-audio.mjs --shots",
-      "app": "Egatari Studio 0.6.22 (8907716b)",
-      "taken": "2026-11-30",
+      "app": "Egatari Studio 0.7.0 (f84408eb)",
+      "taken": "2026-12-24",
       "usedIn": "article/03.md — 音声の更新が必要なとき",
       "label": "fig-audio-stale",
-      "sha256": "4261b9bbe2a051920c33e285982550244ef7e2f297490e7e387b44ac8cbf6059"
+      "sha256": "b50d6c75b5b91e6661aa7b494a4786452743278c96f01a151b9adee94835a0e2"
     },
     {
       "file": "images/book-reader-1280.png",
       "test": "tools/test-app-book.mjs --shots",
-      "app": "Egatari Studio 0.6.22 (8907716b)",
-      "taken": "2026-11-30",
+      "app": "Egatari Studio 0.7.0 (f84408eb)",
+      "taken": "2026-12-24",
       "usedIn": "article/04.md — 本文の窓とスライドを行き来する",
       "label": "fig-book-reader",
-      "sha256": "a5531de473b755af124d2834b644072cf779b51b44a191ca91af2177205bcabd"
+      "sha256": "0f80eb4df02cf49b3fe84f8e012b1a2959886d50cdf2cb4f528d57c81d109a53"
     },
     {
       "file": "images/portable-save-menu.png",
       "test": "tools/test-app.mjs --shots",
-      "app": "Egatari Studio 0.6.22 (8907716b)",
-      "taken": "2026-11-30",
+      "app": "Egatari Studio 0.7.0 (f84408eb)",
+      "taken": "2026-12-24",
       "usedIn": "article/05.md — Egatari ファイルとして保存する",
       "label": "fig-save-menu",
-      "sha256": "52ef8d32e8bc827c7c20d1640cc7896cad4347743dfc3bdaa7b4b082947b8268"
+      "sha256": "cd2e722b08ad1a4e7364761810b775d07b6400154fb16691ceb32dfea73496fd"
     },
     {
       "file": "images/portable-rights.png",
       "test": "tools/test-app.mjs --shots",
-      "app": "Egatari Studio 0.6.22 (8907716b)",
-      "taken": "2026-11-30",
+      "app": "Egatari Studio 0.7.0 (f84408eb)",
+      "taken": "2026-12-24",
       "usedIn": "article/05.md — 権利の表示",
       "label": "fig-rights",
-      "sha256": "ea677faa6bf9ebdfddf4c2837b1366e5017ced94525926b08816050e495cad1b"
+      "sha256": "d697c09e6d7b811b96408882e6e99ac77c00c6209c3ec182df32ec5c2a663ce7"
     },
     {
       "file": "images/mp4-dialog-1280.png",
       "test": "tools/test-app-mp4.mjs --shots",
-      "app": "Egatari Studio 0.6.22 (8907716b)",
-      "taken": "2026-11-30",
+      "app": "Egatari Studio 0.7.0 (f84408eb)",
+      "taken": "2026-12-24",
       "usedIn": "article/05.md — 動画にする",
       "label": "fig-mp4",
-      "sha256": "fa81b94e43de9dc2abb1f96fa9914c100ffdd569820fe9f944ad8de684d0eebb"
+      "sha256": "834888e5ac2688a933cdf4eb574fdf57891c3c77241b7ab5765193466b543c29"
     },
     {
       "file": "images/presenter.png",
       "test": "tools/test-app.mjs --shots",
-      "app": "Egatari Studio 0.6.20 (93800817)",
-      "taken": "2026-11-25",
+      "app": "Egatari Studio 0.7.0 (f84408eb)",
+      "taken": "2026-12-24",
       "usedIn": "article/05.md — 発表する：発表者ビューとしおり",
       "label": "fig-presenter",
-      "sha256": "a8954ca306d58f4c27fe74168a8631184d34097c8ca0436920f36247b5c59f29"
+      "sha256": "dd692a73a234fd728a69dc4d6ddf49125a506af2b44c6cd9a6fe4f92fbfc35fc"
     },
     {
       "file": "images/bookmark-bar-1280.png",
       "test": "tools/test-app-bookmark.mjs --shots（しおりの名前を「付録」にした写しで流した）",
-      "app": "Egatari Studio 0.6.20 (93800817)",
-      "taken": "2026-11-25",
+      "app": "Egatari Studio 0.7.0 (f84408eb)",
+      "taken": "2026-12-24",
       "usedIn": "article/05.md — 発表する：発表者ビューとしおり",
       "label": "fig-bookmark-bar",
-      "sha256": "c39f11bfda8905674b3dc45200f47b17121a025ad3bfce66a21ad1d5cc357734"
+      "sha256": "bced36ab3e01334b2a8d976a5b2829f8ed7d6910a2bea6d628e9bb22e14bcd19"
     },
     {
       "file": "images/bookmark-back-1280.png",
       "test": "tools/test-app-bookmark.mjs --shots（しおりの名前を「付録」にした写しで流した）",
-      "app": "Egatari Studio 0.6.20 (93800817)",
-      "taken": "2026-11-25",
+      "app": "Egatari Studio 0.7.0 (f84408eb)",
+      "taken": "2026-12-24",
       "usedIn": "article/05.md — 発表する：発表者ビューとしおり",
       "label": "fig-bookmark-back",
-      "sha256": "2ae9b4814431160ad1a0656e5bed770201579a7f929927024a56e958fd052959"
+      "sha256": "d51e7f34de09ca1fc371e1afae8780434ff42e94b187d9e7f49d792612311ced"
     },
     {
       "file": "images/book-readin-1280.png",
       "test": "scripts/readin-shot.mjs（この見本の再生専用、7 枚目のステップ 3）",
-      "app": "Egatari Studio 0.6.18 (6dead43c)",
-      "taken": "2026-11-22",
+      "app": "Egatari Studio 0.7.0 (f84408eb)",
+      "taken": "2026-12-24",
       "usedIn": "article/04.md — 本文の窓とスライドを行き来する",
       "label": "fig-book-readin",
-      "sha256": "048b874bb9b43a748d7b335d03880ef48979594c04d4eeb630d819d38b027733"
+      "sha256": "3ace2271abc99d7eca1161a8ad5a60061e04ae0255b5d1efd0e06ef2fdf0d569"
     },
     {
       "file": "images/license-ask.png",
-      "test": "tools/test-app-file-info.mjs（1 段目の窓だけを切り出した）",
-      "app": "Egatari Studio 0.6.22 (8907716b)",
-      "taken": "2026-11-30",
+      "test": "tools/test-app-file-info.mjs（1 段目のウィンドウだけを撮る写しで流した）",
+      "app": "Egatari Studio 0.7.0 (f84408eb)",
+      "taken": "2026-12-24",
       "usedIn": "article/05.md — 権利の表示",
       "label": "fig-license-ask",
       "sha256": "e1a32a016dbc52ccfde2195246e8246deb486af9cb11cb06ec26813d0de2c774"
     },
     {
       "file": "images/license-terms.png",
-      "test": "tools/test-app-file-info.mjs（2 段目で名前の欄に架空の A 高校 国語科を入れて 1 枚足して撮る行を足した写しで流し、窓だけを切り出した）",
-      "app": "Egatari Studio 0.6.22 (8907716b)",
-      "taken": "2026-11-30",
+      "test": "tools/test-app-file-info.mjs（2 段目で名前の欄に架空の A 高校 国語科を入れ、ウィンドウだけを撮る写しで流した）",
+      "app": "Egatari Studio 0.7.0 (f84408eb)",
+      "taken": "2026-12-24",
       "usedIn": "article/05.md — 権利の表示",
       "label": "fig-license-terms",
       "sha256": "8be83c2fad6075629b27756e6a9ed0ce165fe204a12633d0a3ce50f70bbe77df"
     },
     {
       "file": "images/file-info-panel.png",
-      "test": "tools/test-app-file-info.mjs（同上。キャンセルで欄を戻した直後に 1 枚足して撮り、パネルだけを切り出した）",
-      "app": "Egatari Studio 0.6.19 (54556538)",
-      "taken": "2026-11-24",
+      "test": "tools/test-app-file-info.mjs（キャンセルで欄を戻した直後に、作成者と著作権の表示に架空の A 高校 国語科を入れて 1 枚撮る行を足した写しで流し、パネルだけを切り出した）",
+      "app": "Egatari Studio 0.7.0 (f84408eb)",
+      "taken": "2026-12-24",
       "usedIn": "article/05.md — 権利の表示",
       "label": "fig-file-info",
-      "sha256": "9b1a98d9c7d1d62297dd4e652b7aa6dfc8f4627dadb2d09b2adba397fa72fec3"
+      "sha256": "7b01cba7b510fca483728f2d8d7430b92cbcf4eb32bbb9381d8becb357041437"
     },
     {
       "file": "images/scorm-dialog.png",
-      "test": "tools/test-app-scorm.mjs（dialog-ja.png から窓だけを切り出した）",
-      "app": "Egatari Studio 0.6.19 (54556538)",
-      "taken": "2026-11-24",
+      "test": "tools/test-app-scorm.mjs（日本語のウィンドウだけを撮る写しで流した）",
+      "app": "Egatari Studio 0.7.0 (f84408eb)",
+      "taken": "2026-12-24",
       "usedIn": "article/05.md — LMS に載せる（SCORM）",
       "label": "fig-scorm",
-      "sha256": "0a26fdf63b298af4b763b11cb371b98a9fa8f8a7c72d6984e55dd50936fdb0a3"
+      "sha256": "3c2f5bbc92dd291f423b8f51648c0ab0129929aa42dc5d22295733e5fbe3f491"
     },
     {
       "file": "images/image-insert.png",
-      "test": "tools/test-app-image-insert.mjs（出すステップを選んだ所で 1 枚撮る行を足した写しで流し、窓だけを切り出した）",
-      "app": "Egatari Studio 0.6.19 (54556538)",
-      "taken": "2026-11-24",
+      "test": "tools/test-app-image-insert.mjs（出すステップを選んだ所でウィンドウだけを撮る行を足した写しで流した）",
+      "app": "Egatari Studio 0.7.0 (f84408eb)",
+      "taken": "2026-12-24",
       "usedIn": "article/02.md — 画像を入れる",
       "label": "fig-image-insert",
-      "sha256": "17527d145a988e79b28533adb3bfc33571df65026b6dce2739fcac8bb26fd39c"
+      "sha256": "e9cba607bb1d7cbc1daf11fe70503f958f140c45d49a13479186e6cdd103b2c4"
     },
     {
       "file": "images/find-replace.png",
-      "test": "tools/test-app-undo.mjs（次へで移った所で 1 枚撮る行を足した写しで流し、窓だけを切り出した）",
-      "app": "Egatari Studio 0.6.19 (54556538)",
-      "taken": "2026-11-24",
+      "test": "tools/test-app-undo.mjs（次へで移った所でウィンドウだけを撮る行を足した写しで流した）",
+      "app": "Egatari Studio 0.7.0 (f84408eb)",
+      "taken": "2026-12-24",
       "usedIn": "article/02.md — 検索と置換",
       "label": "fig-find-replace",
-      "sha256": "a9a51398b2fda338e54f35d8dc216b4a356643ba31a2e532ea02b0684cb36ff8"
+      "sha256": "4f0d5844efe9434c89d03019dd3f1982251e3471915e5183c5f3ed9170dcb057"
     },
     {
       "file": "images/source-line.png",
       "test": "tools/test-app-undo.mjs（出典の行を挿入した所で 1 枚撮る行を足した写しで流し、プレビューだけを切り出した）",
-      "app": "Egatari Studio 0.6.19 (54556538)",
-      "taken": "2026-11-24",
+      "app": "Egatari Studio 0.7.0 (f84408eb)",
+      "taken": "2026-12-24",
       "usedIn": "article/02.md — 画像を入れる",
       "label": "fig-source-line",
-      "sha256": "26f7eec0ed93d83552f65dcc7af04e13f39f3f9654d850aa26a2b47a9e64ea61"
+      "sha256": "4c81176c5ffefab9d099d68fa8362b04dc50c0da399816310a7018415fe02206"
     }
   ]
 }
